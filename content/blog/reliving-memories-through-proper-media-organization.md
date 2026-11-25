@@ -4,6 +4,7 @@ description: Organizing media such as photos and videos can bring back cherished
 image: /images/digital-media-2023/image-collection.png
 alt: Managing my unwieldy pictures collection
 postDate: 2023-02-06
+topic: self-hosting
 tags:
   - personal
   - technology
@@ -11,7 +12,7 @@ tags:
 
 ## Capturing life's moments
 
-We make priceless memories as life progresses, and these are the ones we want to keep forever. They can be minor, everyday occurrences or significant, life-altering occasions that serve as a reminder of who we were, what we've been through, and what we've learned. They are really valuable and can make us feel sad, happy, or nostalgic.
+We make priceless memories as life progresses, and these are the ones we want to keep forever. They can be everyday moments or life-altering occasions. Either way, they remind us of who we were and what we've been through, and looking back at them can make us happy, sad or both.
 
 Unfortunately, our memory is fallible and we can only remember so much. Despite our innate limitations, we have continually sought to immortalize moments of significance. From cave paintings to digital photos and videos, we have come a long way.
 
@@ -19,9 +20,9 @@ Photos and videos help us not just to remember the events, but the associated em
 
 ## Why organize digital media?
 
-With ubiquitous camera technology, capturing memories is easier, but revisiting them can be a challenge. A disorganized and huge photo and video collection can leave us with a sense of dread. Proper organization of digital media serves as a safeguard for our precious memories, ensuring that they remain a constant source of comfort and inspiration.
+Now that we always have a camera with us, capturing memories is easier, but revisiting them can be a challenge. A large, disorganized photo and video collection can leave us with a sense of dread. When it's organized, we can find the memories we want to go back to.
 
-Like many people of our generation, I have amassed a large personal collection of photos and videos. I had to find a solution that enabled me to effortlessly navigate through the vast collection of my cherished moments.
+Like many people of our generation, I have amassed a large personal collection of photos and videos. I had to find a way to browse through it without getting lost.
 
 ## Considerations for a solution
 
@@ -40,7 +41,7 @@ After investing a lot of time trying to figure out what works for me, the workfl
 1. Import
 2. Culling
 3. Organization
-4. Editing and enhancing
+4. Editing
 5. Cloud Backup
 
 I go to steps 1 to 5, mostly in a sequence when importing new media. Occasionally, I look back at my digiKam collections and perform the steps from 2 to 5.
@@ -100,11 +101,11 @@ To make it easier to find pictures and videos, I add metadata to them. I use dig
   <figcaption>digiKam sidebar showing its prominent features</figcaption>
 </figure>
 
-#### 4. Editing and enhancing
+#### 4. Editing
 
-Editing pictures is a crucial aspect of preserving and reliving memories. By fine-tuning and refining the images, we bring out the best qualities and features that make each moment special. Moreover, editing can also help eliminate distractions, adjust lighting, and enhance overall image quality. Ultimately, the process of editing pictures is an art that helps preserve and elevate the beauty of our memories.
+Editing helps bring out what made a moment special. I can crop out distractions or fix the lighting, so that the picture looks closer to how I remember the moment.
 
-digiKam has a powerful editing tool called "Image Editor" where I mostly perform the following tasks:
+digiKam has an editing tool called "Image Editor" where I mostly perform the following tasks:
 - Crop images to improve composition
 - Rotate and flip images
 - Adjust exposure, contrast, saturation, color balance, and white balance
@@ -124,10 +125,9 @@ Even though I chose local storage as the main destination for my media, I still 
 
 Any pictures and videos that I take from my cellphone are automatically uploaded to Google Photos once I join a WiFi network. I selectively upload pictures and videos from my GoPro or drone to conserve cloud storage space, uploading directly to Google Photos from digiKam.
 
-<!-- write a conclusion -->
 ## Conclusion
 
-Organizing digital media is crucial for safeguarding our memories and revisiting our experiences. With the right tools, it can be an effortless process that helps us remember and share our precious moments. However, it is important to remember that without the right mindset and discipline, even sophisticated tools are not of much value.
+Organizing my photos and videos makes it easier to revisit my memories and share them with others. digiKam helps a lot with that, but it still takes discipline. No tool is of much use if I don't keep up with sorting and tagging what I import.
 
 ### Future work
 

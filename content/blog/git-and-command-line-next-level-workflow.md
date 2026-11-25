@@ -2,10 +2,11 @@
 title: "Git and the command-line: Take your workflow to the next level"
 description: Some tips on how to improve your Git productivity using the command-line
 image: /images/git-and-command-line/programmer.png
-alt: Supercharge your Git-workflow
+alt: Improve your Git workflow
 postDate: 2022-12-18
 seo:
   description: "Four Git command-line tips: aliases for common commands, typo auto-correction, faster branch checkout with fzf, and the Git Interactive Rebase Tool."
+topic: command-line
 tags:
   - programming
   - developer productivity
@@ -15,7 +16,7 @@ tags:
 Git is a version control system that helps developers track changes to their code and collaborate with others on software projects. It allows developers to easily switch between different versions of their code and work on different features in parallel without affecting the main codebase.
 
 ## Why use the command-line?
-Although there are many GUI Git applications, using git from the command-line allows you to configure and streamline it to your workflow rather than being constrained by the interfaces of the GUI. It will also force you to understand more of how git works and since it's a tool that developers need to use often, I'd say it's not a bad motivation. You can still use the GUI for taking care of the more complex tasks until you get more familiar with using the command-line.
+Although there are many GUI Git applications, using git from the command-line lets you configure it to fit your workflow, without the limits of a GUI's interface. It will also force you to understand more of how git works and since it's a tool that developers need to use often, I'd say it's not a bad motivation. You can still use the GUI for taking care of the more complex tasks until you get more familiar with using the command-line.
 
 ## Tips to improve your workflow
 
@@ -158,7 +159,7 @@ git_checkout_branch() {
 
 Then when you run the command `git_checkout_branch` in the terminal, you will be presented with the branches in the repo and can type part of the branch name to get the branch name you want. Pressing enter on the selected branch will switch the current branch to that branch.
 
-You can, of course, add this as an alias instead of having to type the whole command.
+You can add this as an alias instead of having to type the whole command.
 
 ```bash
 alias gco='git_checkout_branch'
@@ -173,7 +174,7 @@ If you already know the branch name and don't want to be presented with a list o
 
 ### 4\. Using Git Interactive Rebase Tool
 
-Although rebase and interactive rebase can seem like a scary concepts in the beginning, after you get used to it, they can be powerful tools to organize history in a Git repo. It can be useful in a variety of situations, including:
+Although rebase and interactive rebase can seem like scary concepts in the beginning, after you get used to it, they can be powerful tools to organize history in a Git repo. They can be useful for:
 
 <ul class="list">
   <li>Combining multiple commits into one</li>
@@ -197,7 +198,7 @@ You can view the [documentation](https://mitmaro.github.io/git-interactive-rebas
 
 ## Conclusion
 
-Trying one or more of the above tips can help you become more productive with git. But as with any new workflow, it takes time to get used to it. So it might be good to start with one or two of the aforementioned tips and then move on to trying the others.
+Trying one or more of the above tips can help you become more productive with git. But as with any new workflow, it takes time to get used to it. So it might be good to start with one or two of these tips and then move on to trying the others.
 
 <hr>
 

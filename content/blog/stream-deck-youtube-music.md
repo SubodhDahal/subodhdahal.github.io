@@ -4,9 +4,10 @@ description: "How I turned my neglected Stream Deck into a useful tool for contr
 image: /images/stream-deck/stream-deck-bg.png
 alt: Finding new usages for my Stream Deck
 postDate: 2025-06-07
+topic: command-line
 tags:
   - productivity
-  - Developer Productivity
+  - developer productivity
   - automation
   - home-office
 ---
@@ -16,7 +17,7 @@ Stream Deck is a customizable control panel with LCD buttons that trigger comput
 
 Since I didn't have any specific use for it, it sat in storage for months until I recently decided to give it another chance. This time with a focused approach.
 
-Instead of trying to automate everything at once, I focused on solving one specific daily annoyance: controlling music without breaking my workflow. This targeted approach made me actually use the Stream Deck regularly.
+Instead of trying to automate everything at once, I focused on solving one specific daily annoyance: controlling music without breaking my workflow. With this targeted approach, I started using the Stream Deck regularly.
 
 ## Setting up music controls
 
@@ -24,7 +25,7 @@ My initial challenge was simple: I wanted to control YouTube Music without switc
 
 While mapping Stream Deck buttons to Mac's multimedia keys for basic playback (play/pause, next, previous) was easy, I also needed a way to like or dislike songs to curate my collection effectively.
 
-I use the unofficial [YouTube Music Desktop App](https://github.com/th-ch/youtube-music) which offers an API server plugin for controlling the app. However, there was a catch: Stream Deck couldn't directly execute terminal commands on Mac, and bash scripts weren't working. After some research, I found that I need to create Automator apps to execute the terminal commands. Not the most straightforward solution, but it works.
+I use the unofficial [YouTube Music Desktop App](https://github.com/th-ch/youtube-music) which offers an API server plugin for controlling the app. However, there was a catch: Stream Deck couldn't directly execute terminal commands on Mac, and bash scripts weren't working. After some research, I found that I need to create Automator apps to execute the terminal commands. A bit of a detour, but it works.
 
 Here's how I set it up:
 

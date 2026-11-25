@@ -4,6 +4,7 @@ description: From new adventures and memories to lessons learned and personal gr
 image: /images/2022-in-review/looking-back.png
 alt: My 2022 in review
 postDate: 2022-12-31
+topic: hiking-photography
 tags:
   - personal
   - travel
@@ -34,9 +35,9 @@ Along the way, I met a cast of intriguing characters and took time to reflect on
   <figcaption>A map of Europe with the countries I traveled to in 2022 marked in blue</figcaption>
 </figure>
 
-I embarked on a journey that took me to 10 countries, 8 of which were new to me. From the beautiful beaches of Greece and the wide landscapes of Norway, to the charming streets of Belgium and the historic sites of Poland, I was constantly in awe of the diverse cultures and landscapes I encountered. In Italy, I marveled at the ancient architecture and savored the delicious cuisine. I also visited the smallest country in the world, Vatican City and marveled at the beauty of St. Peter's Basilica. In Estonia, I was struck by the country's natural beauty and rich history, and in Finland, I was fascinated by the unique blend of modern and traditional culture.
+My trips took me to 10 countries, 8 of which were new to me. From the beautiful beaches of Greece and the wide landscapes of Norway, to the charming streets of Belgium and the historic sites of Poland, I was constantly in awe of the diverse cultures and landscapes I encountered. In Italy, I marveled at the ancient architecture and savored the delicious cuisine. I also visited the smallest country in the world, Vatican City and marveled at the beauty of St. Peter's Basilica. In Estonia, I was struck by the country's natural beauty and rich history, and in Finland, I was fascinated by the unique blend of modern and traditional culture.
 
-And even though I've visited Switzerland and Austria before, I always find something new and exciting to discover in these beautiful countries. Along the way, I also explored countless charming towns and villages throughout Germany.
+And even though I've visited Switzerland and Austria before, I always find something new and exciting to discover in these beautiful countries. Along the way, I also explored many charming towns and villages throughout Germany.
 
 All these experiences made this year one of the most memorable and rewarding travel experiences of my life.
 <!-- create a slideshow/collage of top pictures from these trips -->
@@ -68,7 +69,7 @@ Hiking has allowed me to disconnect from the stresses of daily life and reconnec
 
 The most memorable hikes of the year were: to Zugspitze 🇩🇪, in the Black Forest 🇩🇪, in the Saxon Switzerland National Park 🇩🇪, and in Sognsvann 🇳🇴.
 
-Climbing to the top of Zugspitze, the highest mountain in Germany, proved to be a formidable challenge.The steep and rocky path halfway up the mountain was difficult, and the weather near the top was bad enough that we had to stop just a few hundred meters from the summit. However, the views along the way and the feeling of accomplishment made it all worth it.
+Climbing to the top of Zugspitze, the highest mountain in Germany, proved to be a formidable challenge. The steep and rocky path halfway up the mountain was difficult, and the weather near the top was bad enough that we had to stop just a few hundred meters from the summit. However, the views along the way and the feeling of accomplishment made up for it.
 
 I was able to build a strong connection with my friends who accompanied me during these hikes as we bonded over the shared experience of exploring the beautiful nature these regions have to offer.
 
@@ -76,7 +77,7 @@ Hiking has become a passion of mine and I look forward to continuing to explore 
 
 ### A night to remember: Iron Maiden in concert
 
-I was able to realize a long time desire of mine this year by seeing one of my favorite bands Iron Maiden live in concert. The thrill of hearing the songs I love performed live was an incredible. Despite the age of the band members, they delivered an electric performance and were able to make the 50,000 people present in the venue chant in unison.
+I was able to realize a long time desire of mine this year by seeing one of my favorite bands Iron Maiden live in concert. The thrill of hearing the songs I love performed live was incredible. Despite the age of the band members, they delivered an electric performance and were able to make the 50,000 people present in the venue chant in unison.
 
 It was an unforgettable event that I will always cherish.
 
@@ -84,14 +85,14 @@ It was an unforgettable event that I will always cherish.
 In addition to my travels, hikes and fun events, this year has also brought its share of challenges and growth in my professional life.
 
 ### Stepping into a new role: Overcoming challenges and finding success
-As a seasoned Software Engineer with almost a decade of experience under my belt, I thought I had seen it all. But when I accepted the role of Software Engineering Team Lead at [Laserhub GmbH](https://laserhub.com/), I quickly realized that I had a lot to learn. Not only was this a promotion, but it also required me to approach things in a new way and shed some of my old habits.
+As a seasoned Software Engineer with almost a decade of experience under my belt, I thought I had seen it all. But when I accepted the role of Software Engineering Team Lead at [Laserhub GmbH](https://laserhub.com/), I quickly realized that I had a lot to learn. It was a promotion, and it also required me to approach things in a new way and let go of some of my old habits.
 
 I'd be lying if I said it has been easy. There have been a lot of challenges, but I've been enjoying it so far and learning to see things from a new perspective. With the help of the wonderful people I work with, I have been able to grow a lot in this role.
 
 ## Resilience in adversity: Struggles of those close to me in 2022
-In February of this year, a war broke out in Ukraine, causing me great concern for the safety of my colleagues and their loved ones living there. Despite my fears, they are fortunately able to remain safe, but they still have to cope with the ongoing effects of the war. I am in awe of their strength and resilience as they continue to live their lives as normally as possible, despite the challenges they face. I can only hope that the situation will improve and that peace will be restored in the near future.
+In February of this year, a war broke out in Ukraine, causing me great concern for the safety of my colleagues and their loved ones living there. Despite my fears, they are fortunately able to remain safe, but they still have to cope with the ongoing effects of the war. I am in awe of their strength and resilience as they continue to live their lives as normally as possible. I can only hope that the situation will improve and that peace will be restored in the near future.
 
-## Personal key takeaways from 2022
+## What I learned in 2022
 <ul class="list">
   <li>We are all works in progress. Who we were yesterday is not who we are today, and who we are today is not who we will be tomorrow.</li>
   <li>There is always the potential for growth and learning, and we should always be open to new knowledge and opportunities for self-improvement.</li>

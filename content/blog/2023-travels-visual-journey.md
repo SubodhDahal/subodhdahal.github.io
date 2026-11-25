@@ -6,6 +6,7 @@ alt: My 2023 in review
 postDate: 2024-01-01
 seo:
   description: "Travel photos from 2023 across Nepal, Croatia, France, Germany, Monaco, Hungary, the Netherlands and Spain, from Plitvice Lakes to Montserrat."
+topic: hiking-photography
 tags:
   - personal
   - travel
@@ -14,7 +15,7 @@ tags:
 
 ## My 2023 travels: A visual journey
 
-Yet another year has passed. I've been lucky enough to travel to some amazing places, meet some amazing people and make wonderful memories. Here are some of my favourite pictures from my travels in 2023.
+Yet another year has passed. I've been lucky enough to travel to some amazing places, meet great people and make wonderful memories. Here are some of my favorite pictures from my travels in 2023.
 
 ## Nepal 🇳🇵
 
