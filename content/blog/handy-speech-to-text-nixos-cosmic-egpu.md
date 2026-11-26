@@ -18,7 +18,7 @@ tags:
 
 I installed [Handy](https://github.com/cjpais/Handy), an offline speech-to-text app, on NixOS and pressed the shortcut. The tray icon stayed a hand and nothing happened. During onboarding the shortcut did fire and Handy copied the transcript to the clipboard, but the transcript never appeared in the onboarding textbox. After onboarding, nothing worked at all.
 
-For context, here's my setup: NixOS with kernel 6.18, COSMIC on Wayland, Handy 0.10.1 with the `parakeet-unified-en-0.6b` model, and an RTX 3060 Ti in a Thunderbolt enclosure (see [the eGPU hotplug post](/blog/razer-core-x-egpu-hotplug-nixos)).
+For context, here's my setup: NixOS with kernel 6.18, COSMIC on Wayland, Handy 0.10.1 with the `parakeet-unified-en-0.6b` model, and an RTX 3060 Ti in a Thunderbolt enclosure (see [the eGPU hotplug post](/blog/razer-core-x-egpu-hotplug-nixos/)).
 
 ## Intel was 5x slower than the eGPU, but slow still works
 
@@ -91,4 +91,4 @@ The check matters, because index 2 doesn't exist without the eGPU. It is also ha
 
 Handy now types into COSMIC windows from a compositor shortcut, hears the right microphone, and runs on the eGPU.
 
-I haven't timed live dictation on the eGPU, so the numbers above come from the file benchmark. In daily use it feels instant.
+The numbers above come from the file benchmark. I haven't timed live dictation on the eGPU, but in daily use it feels instant.
