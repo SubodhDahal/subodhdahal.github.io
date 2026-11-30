@@ -16,9 +16,35 @@ export default defineNuxtConfig({
   site: {
     url: "https://subodhdahal.com",
     name: "Subodh Dahal",
-    description: "Personal website and blog of Subodh Dahal",
+    // Also the summary line of /llms.txt.
+    description:
+      "Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams and stays close to the code. He writes about engineering leadership, applied AI, self-hosting and NixOS.",
     defaultLocale: "en",
     trailingSlash: true,
+  },
+
+  // nuxt-ai-ready (bundled with @nuxtjs/seo) generates /llms.txt,
+  // /llms-full.txt and a .md twin of every page. This puts the professional
+  // profile first so agents start there. Keep facts in step with work.yaml.
+  aiReady: {
+    llmsTxt: {
+      notes: [
+        "Engineering manager at IU International University of Applied Sciences, leading product engineering teams. Previously a team lead at Laserhub, joining as one of its first engineers, and co-founder of a web agency in Kathmandu.",
+        "Works on applied AI in production: LLM features and agentic coding workflows with Claude Code.",
+      ],
+      sections: [
+        {
+          title: "Profile",
+          links: [
+            {
+              title: "Work",
+              href: "https://subodhdahal.com/work.md",
+              description: "Experience, how he leads, skills and education",
+            },
+          ],
+        },
+      ],
+    },
   },
 
   experimental: {
