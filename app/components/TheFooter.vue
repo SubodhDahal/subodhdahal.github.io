@@ -4,6 +4,7 @@
   >
     <IconWordmark class="h-10 w-auto text-secondary-800 dark:text-secondary-100" />
     <nav aria-label="Footer" class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
+      <NuxtLink to="/work/" class="link-underline">Work</NuxtLink>
       <NuxtLink to="/blog/" class="link-underline">Blog</NuxtLink>
       <NuxtLink to="/library/" class="link-underline">Library</NuxtLink>
       <NuxtLink to="/photography/" class="link-underline">Photography</NuxtLink>

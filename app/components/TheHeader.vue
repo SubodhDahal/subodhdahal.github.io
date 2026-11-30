@@ -29,6 +29,13 @@
       >
         <li>
           <NuxtLink
+            to="/work/"
+            :class="['nav-link', { 'is-active': isWorkActive }]">
+            Work
+          </NuxtLink>
+        </li>
+        <li>
+          <NuxtLink
             to="/blog/"
             :class="['nav-link', { 'is-active': isBlogActive }]">
             Blog
@@ -100,6 +107,14 @@
             <ul>
               <li class="mb-5">
                 <NuxtLink
+                  to="/work/"
+                  :class="['nav-link text-lg', { 'is-active': isWorkActive }]"
+                  @click="isMobileNavOpen = false">
+                  Work
+                </NuxtLink>
+              </li>
+              <li class="mb-5">
+                <NuxtLink
                   to="/blog/"
                   :class="['nav-link text-lg', { 'is-active': isBlogActive }]"
                   @click="isMobileNavOpen = false">
@@ -169,6 +184,7 @@ const normalizedPath = computed(() => {
 const isBlogActive = computed(() => normalizedPath.value === '/blog' || normalizedPath.value.startsWith('/blog/'));
 const isLibraryActive = computed(() => normalizedPath.value === '/library' || normalizedPath.value.startsWith('/library/'));
 const isPhotographyActive = computed(() => normalizedPath.value === '/photography');
+const isWorkActive = computed(() => normalizedPath.value === '/work');
 const isToolsActive = computed(() => normalizedPath.value === '/tools' || normalizedPath.value.startsWith('/tools/'));
 
 const isMobileNavOpen = ref(false);

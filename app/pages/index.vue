@@ -6,25 +6,30 @@
 
       <div class="container relative">
         <!-- Two Column Layout -->
-        <div class="md:flex md:items-center md:justify-between md:gap-12 min-h-[65vh] py-12">
+        <div class="md:flex md:items-center md:justify-between md:gap-12 min-h-[60vh] py-14">
           <!-- Left Column: Content -->
           <div class="w-full md:w-3/5 space-y-6">
             <div class="animate-fade-in space-y-5">
               <h1 class="heading">
                 Hi! I'm <NuxtLink to="/#about" class="hover-highlight">Subodh Dahal</NuxtLink>
               </h1>
-              <h2 class="font-serif text-2xl md:text-3xl font-bold text-secondary-800 dark:text-secondary-50 leading-tight tracking-tight">
-                Engineering Manager
-              </h2>
-              <p class="font-sans text-sm md:text-base text-secondary-500 dark:text-secondary-400">
-                From Bhaktapur <span aria-hidden="true">🇳🇵</span><span class="mx-2 text-secondary-300 dark:text-secondary-600" aria-hidden="true">·</span>Based in Stuttgart <span aria-hidden="true">🇩🇪</span>
+              <p class="font-serif text-3xl md:text-4xl font-bold text-secondary-800 dark:text-secondary-50 leading-tight tracking-tight">
+                {{ work?.headline }}
               </p>
-              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-1 max-w-xl font-serif italic text-base md:text-lg text-secondary-600 dark:text-secondary-200">
-                <li>Software Engineer</li>
-                <li>Engineering Leader</li>
-                <li>Automation Enthusiast</li>
-                <li>Photographer &amp; Explorer</li>
-              </ul>
+              <p class="font-serif text-lg md:text-xl text-secondary-600 dark:text-secondary-200 leading-relaxed max-w-xl">
+                {{ work?.intro }}
+              </p>
+              <p class="font-sans text-sm md:text-base text-secondary-500 dark:text-secondary-400">
+                From Bhaktapur<span class="mx-2 text-secondary-300 dark:text-secondary-600" aria-hidden="true">·</span>Based in Stuttgart
+              </p>
+              <p class="flex flex-wrap gap-x-8 font-sans text-base md:text-lg">
+                <NuxtLink to="/work/" class="link-hit text-primary-700 dark:text-primary-300">
+                  <span class="link-underline">My work</span><span aria-hidden="true">&nbsp;→</span>
+                </NuxtLink>
+                <NuxtLink to="/#contact" class="link-hit text-primary-700 dark:text-primary-300">
+                  <span class="link-underline">Get in touch</span><span aria-hidden="true">&nbsp;→</span>
+                </NuxtLink>
+              </p>
             </div>
 
             <!-- Social Links -->
@@ -36,8 +41,7 @@
           <!-- Right Column: Image -->
           <div class="w-1/2 md:w-1/3 mx-auto md:mx-0 mt-8 md:mt-0 animate-fade-in">
             <div class="relative group">
-              <div class="absolute inset-0 bg-gradient-to-br from-primary-500/20 to-transparent rounded-full transform -rotate-6 transition-transform duration-500 group-hover:rotate-0"></div>
-              <img
+                            <img
                 src="/images/me.jpg"
                 alt="Subodh Dahal"
                 width="320"
@@ -50,46 +54,37 @@
         </div>
       </div>
 
-      <!-- Scroll Indicator -->
-      <!-- Desktop only: on phones the portrait sits at the bottom of the
-           hero, so the cue would land on top of it. -->
-      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 scroll-cue hidden md:block">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-secondary-400 dark:text-secondary-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-        </svg>
-      </div>
     </div>
-    <div class="bg-white dark:bg-secondary-800 pt-20 pb-16">
+    <HomeSelectedWork v-if="work" :items="work.highlights" />
+    <HomeHowILead v-if="work" :items="work.principles" />
+    <div class="bg-white dark:bg-secondary-800 pt-20 pb-4">
       <div class="container">
         <div class="mb-8">
           <h2 class="text-3xl font-serif font-bold text-center text-secondary-800 dark:text-secondary-100">
-            Recent Articles
+            Recent writing
           </h2>
           <div class="w-24 h-1 bg-primary-500 mx-auto mt-4"></div>
         </div>
-        <div class="mb-2">
-          <BlogPosts content="blog" :tags="[]" :quantity="5" :showDescription="false" />
-          <div class="text-center mt-2">
-            <NuxtLink
-              to="/blog/"
-              class="link-underline inline-block text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 rounded"
-            >
-              View All Articles
-              <span aria-hidden="true"> →</span>
-            </NuxtLink>
-          </div>
+        <BlogPosts content="blog" :tags="[]" :quantity="3" :showDescription="false" />
+        <div class="text-center mt-2">
+          <NuxtLink to="/blog/" class="link-hit text-primary-700 dark:text-primary-300">
+            <span class="link-underline">All articles</span><span aria-hidden="true">&nbsp;→</span>
+          </NuxtLink>
         </div>
       </div>
     </div>
+    <HomeOutsideWork />
     <AboutSection />
+    <GetInTouch />
   </div>
 </template>
 
 <script setup lang="ts">
-const title: string = 'Subodh Dahal: software, self-hosting, automation and photography'
-const description: string = 'Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.'
+const title: string = 'Subodh Dahal: engineering leader who still ships'
+const description: string = 'Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.'
 const image: string = '/images/me.jpg'
 const path: string = '/'
+const { data: work } = await useWork()
 useHead({
   title,
   link: [
@@ -125,14 +120,15 @@ useSeoMeta({
   font-family: 'Newsreader', Georgia, serif;
   font-weight: 700;
   @apply text-secondary-700 dark:text-secondary-50;
-  font-size: 3rem;
+  font-size: 2.75rem;
   line-height: 1.05;
+  text-wrap: balance;
   letter-spacing: -0.02em;
 }
 
 @media (min-width: 768px) {
   .heading {
-    font-size: 4.5rem;
+    font-size: 4rem;
   }
 }
 
@@ -175,21 +171,6 @@ useSeoMeta({
   opacity: 0;
 }
 
-.scroll-cue {
-  animation: scrollCue 2.4s ease-in-out infinite;
-}
-
-@keyframes scrollCue {
-  0%,
-  100% {
-    transform: translate(-50%, 0);
-    opacity: 0.6;
-  }
-  50% {
-    transform: translate(-50%, -6px);
-    opacity: 1;
-  }
-}
 
 .background-pattern {
   background-image: url('/images/bg.png');

@@ -1,0 +1,132 @@
+# Professional profile shown on the home page and /work/.
+#
+# Hand-written on purpose: this is a public, role-neutral version of the
+# master CV (professional-cv/content/subodh/Subodh_CV.yaml + evidence.md).
+# Rules for this file:
+#   - Every fact must exist in the master CV or evidence.md. Nothing new.
+#   - No result metrics (percentages, speed-ups, uptime, epic counts).
+#     Context numbers (team sizes, company growth, years) are fine.
+#   - IU details stay qualitative.
+# When a fact changes in the CV repo, check it here too.
+
+headline: Engineering leader who still ships.
+intro: >-
+  I lead product and platform teams and stay close to the code. I co-founded a
+  web agency in Kathmandu, helped grow a German startup from 10 to 140 people,
+  and now manage engineers at IU International University of Applied Sciences.
+
+# Home page "Selected work" cards: qualitative, one line each.
+highlights:
+  - title: An AI recommender in production
+    text: Turned the idea of an LLM-based study-program recommender into a production A/B test, shaping it with stakeholders before we built it. It helps prospective students find a study program from their interests and life goals.
+    org: IU
+  - title: An AI agent in the delivery loop
+    text: Built a Jira-to-Claude workflow where a labelled ticket becomes a tested pull request with a review app, and a blast-radius policy decides who merges.
+    org: IU
+  - title: A team built and kept
+    text: Hired and onboarded a new team, then led a merged remote team across four countries and kept it together through a company restructuring.
+    org: Laserhub
+  - title: One of the first engineers
+    text: Helped build the technical foundation of a startup as it grew from 10 to 140 people, working directly with the founders.
+    org: Laserhub
+
+# Home page "How I lead". Draft wording: Subodh to approve or rewrite.
+principles:
+  - title: Measure first, then change things
+    text: Before changing how a team works, I want to know where it stands. At IU I built my team's first delivery baseline, then moved us to smaller work items.
+  - title: Plan for the date you can keep
+    text: When a launch date isn't safe, I bring a plan that is. A phased rollout reached full traffic with no rollback, where a single big launch would have gone out unfinished.
+  - title: Grow people into ownership
+    text: I coach with written growth paths and honest reviews. One engineer went from avoiding production to running it on their own. Another was promoted to senior.
+  - title: Stay close to the code
+    text: I still build. Recent work includes a caching layer, a database major-version upgrade and a move from GitLab to GitHub with a redesigned CI/CD pipeline.
+
+experience:
+  - company: IU International University of Applied Sciences
+    location: Remote
+    roles:
+      - title: Engineering Manager
+        start: "2024"
+        end: Present
+    summary: Leading a product engineering team in the Marketing Technology domain at Germany's largest university, a private, state-recognised university with online, dual and campus study.
+    points:
+      - Led four engineering teams over two years, mostly one at a time as restructures reshaped them, with three to five engineers at once, across AI products, enrollment flows and a multi-domain content platform.
+      - Led the team that owned the tech side when several teams rebuilt the marketing platform, and proposed the phased A/B rollout that reached full traffic with no rollback.
+      - Turned the idea of an LLM-based study-program recommender into a production A/B test, shaping it with stakeholders before we built it.
+      - Built a Jira-to-Claude agent workflow that turns a labelled ticket into a tested pull request with a review app.
+      - Stayed hands-on with a response-caching layer, a MongoDB major-version upgrade, reliability fixes on an LLM service, and a GitLab-to-GitHub migration with a CI/CD redesign.
+      - Coached engineers through written growth paths, including engineers new to AI who went on to deliver AI features in production.
+
+  - company: Laserhub
+    location: Stuttgart, Germany
+    roles:
+      - title: Software Engineering Team Lead
+        start: "2022"
+        end: "2024"
+      - title: Senior Software Engineer
+        start: "2021"
+        end: "2022"
+      - title: Software Engineer
+        start: "2020"
+        end: "2021"
+      - title: Full-stack Developer (Working Student)
+        start: "2018"
+        end: "2020"
+    summary: An online B2B platform for buying custom metal parts, which matches each order to a manufacturer in its producer network. Joined as one of the first engineers when the company had about 10 people. It grew to 140.
+    points:
+      - Built a new team of three, writing the job descriptions and interview stages with another team lead, and planned the onboarding that had them deploying to production on their own.
+      - Took over the merged team of six full-stack engineers, remote across four European countries, with a PM, QA engineer and designer.
+      - Kept the team together through a company restructuring, and made the successful promotion case for one of my hires.
+      - Led CI/CD work that made deployments faster and more frequent, and automated more of how the platform allocated customer orders to manufacturing partners.
+      - Earlier, worked directly with the founders and built product and back-office features with Node.js, Vue.js and MySQL.
+
+  - company: Nerd Platoon
+    location: Bhaktapur, Nepal
+    roles:
+      - title: Senior Software Engineer
+        start: "2016"
+        end: "2017"
+    summary: The Nepal office of a Canadian company that built and ran high-traffic websites, doing client work and in-house products.
+    points:
+      - Mentored junior engineers and automated internal workflows.
+
+  - company: Neolinx
+    location: Kathmandu, Nepal
+    roles:
+      - title: Senior Web Developer
+        start: "2014"
+        end: "2016"
+    summary: A Kathmandu software agency building web and mobile products for international clients.
+    points:
+      - Led the technical side of websites and interactive magazines for international clients.
+
+  - company: StrongCode Labs
+    location: Kathmandu, Nepal
+    roles:
+      - title: Co-founder and Web Developer
+        start: "2012"
+        end: "2014"
+    summary: A web development agency building web products for local clients, with some in-house product offerings.
+    points:
+      - Co-founded the agency and delivered client projects from concept to launch.
+
+skills:
+  - label: Leadership
+    items: Coaching and mentoring, hiring and onboarding, delivery management, roadmap planning, cross-functional work
+  - label: Backend and platform
+    items: Python, Node.js, TypeScript, PHP and Laravel, FastAPI, REST APIs, system design, CI/CD with GitHub Actions
+  - label: Cloud and data
+    items: AWS, Kubernetes, Terraform, Docker, PostgreSQL, MySQL, MongoDB, Datadog
+  - label: Frontend
+    items: Vue.js, Tailwind CSS, headless CMS, Core Web Vitals, accessibility, A/B testing and feature flags
+  - label: Applied AI
+    items: LLM integration, agentic coding workflows with Claude Code, LangChain, CrewAI
+
+education:
+  - degree: M.Sc. Information Engineering
+    school: Fachhochschule Kiel, Germany
+    note: Thesis on outlier detection in medical images with variational autoencoders.
+  - degree: B.E. Computer Engineering
+    school: Tribhuvan University, Nepal
+
+languages: English (full professional), German (limited working), Nepali (native)

@@ -79,6 +79,43 @@ export default defineContentConfig({
         schemaOrg: defineSchemaOrgSchema(),
       })
     }),
+    // Professional profile for the home page and /work/. Hand-written,
+    // role-neutral and metric-free; see the header comment in work.yaml.
+    work: defineCollection({
+      type: 'data',
+      source: 'work.yaml',
+      schema: z.object({
+        headline: z.string(),
+        intro: z.string(),
+        highlights: z.array(z.object({
+          title: z.string(),
+          text: z.string(),
+          org: z.string(),
+        })),
+        principles: z.array(z.object({
+          title: z.string(),
+          text: z.string(),
+        })),
+        experience: z.array(z.object({
+          company: z.string(),
+          location: z.string(),
+          roles: z.array(z.object({
+            title: z.string(),
+            start: z.string(),
+            end: z.string(),
+          })),
+          summary: z.string().optional(),
+          points: z.array(z.string()),
+        })),
+        skills: z.array(z.object({ label: z.string(), items: z.string() })),
+        education: z.array(z.object({
+          degree: z.string(),
+          school: z.string(),
+          note: z.string().optional(),
+        })),
+        languages: z.string(),
+      })
+    }),
     // /photography/: preview-sized, marked photos written by
     // scripts/photos.mjs. Array order is the hanging order on the wall.
     photography: defineCollection({

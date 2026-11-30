@@ -1,7 +1,7 @@
 <script setup>
 const description =
-  "Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.";
-const ogTitle = "Subodh Dahal: software, self-hosting, automation and photography";
+  "Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.";
+const ogTitle = "Subodh Dahal: engineering leadership and applied AI";
 const mySite = "https://subodhdahal.com";
 
 useHead({
@@ -75,13 +75,41 @@ useSchemaOrg([
     url: mySite,
     description: description,
   }),
+  // The one Person node for the whole site (@id <site>/#identity). Other
+  // pages point at it with { "@id": ".../#identity" } instead of declaring
+  // their own, so search engines and AI assistants see a single entity.
+  // Facts here must match content/work.yaml.
   definePerson({
     name: "Subodh Dahal",
     url: mySite,
-    image: "/images/me.jpg",
+    image: `${mySite}/images/me.jpg`,
+    description:
+      "Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.",
     jobTitle: "Engineering Manager",
+    worksFor: {
+      "@type": "CollegeOrUniversity",
+      name: "IU International University of Applied Sciences",
+    },
+    alumniOf: [
+      { "@type": "CollegeOrUniversity", name: "Fachhochschule Kiel" },
+      { "@type": "CollegeOrUniversity", name: "Tribhuvan University" },
+    ],
     homeLocation: { "@type": "Place", name: "Stuttgart, Germany" },
-    knowsAbout: ["Software engineering", "Automation", "Self-hosting", "NixOS", "Photography"],
+    knowsLanguage: ["English", "German", "Nepali"],
+    knowsAbout: [
+      "Engineering leadership",
+      "Engineering management",
+      "Applied AI",
+      "LLM integration",
+      "Agentic coding workflows",
+      "Software engineering",
+      "Platform engineering",
+      "CI/CD",
+      "Automation",
+      "Self-hosting",
+      "NixOS",
+      "Photography",
+    ],
     sameAs: [
       "https://github.com/SubodhDahal",
       "https://www.linkedin.com/in/subodhdahal",
