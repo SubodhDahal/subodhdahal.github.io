@@ -32,6 +32,8 @@ Codeberg
 Proxmox
 Tailscale
 Logseq
+Zechner
+outliner
 Nuxt
 Vue
 JSZip
@@ -223,3 +225,4 @@ nixpkgs
 (?i)nixos
 Repology
 Hyprland
+Xander

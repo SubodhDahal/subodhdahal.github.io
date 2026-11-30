@@ -142,6 +142,9 @@ const { data } = await useAsyncData(uniqueKey, () =>
   queryCollection("blog").where("path", "=", path).first(),
 );
 article.value = unref(data);
+if (!article.value) {
+  throw createError({ statusCode: 404, statusMessage: "Post not found", fatal: true });
+}
 
 // Related posts (top 3 by tag overlap, excluding the current article)
 const { getRelatedArticles } = useArticles();
