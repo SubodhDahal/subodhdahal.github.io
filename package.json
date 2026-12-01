@@ -25,7 +25,7 @@
     "@types/node": "^26.6.6",
     "better-sqlite3": "^13.2.0",
     "feed": "^6.0.0",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "nuxt-og-image": "^7.0.7",
     "satori": "^0.47.1",
     "tailwindcss": "^4.3.5",
