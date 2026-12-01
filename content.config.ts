@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync } from 'node:fs'
 import { defineCollection, defineContentConfig, z } from '@nuxt/content'
 import {
   defineOgImageSchema,
@@ -6,10 +7,26 @@ import {
   defineSitemapSchema,
 } from '@nuxtjs/seo/content'
 
+// Posts with `published: false` in their front matter are drafts: visible in
+// `nuxt dev`, left out of production builds entirely. Excluding them from the
+// collection (not filtering queries) also keeps them out of the sitemap, feed,
+// llms.txt and prerendered routes.
+function draftPosts(): string[] {
+  if (process.env.NODE_ENV !== 'production') return []
+  const dir = new URL('./content/blog/', import.meta.url)
+  return readdirSync(dir)
+    .filter((file) => file.endsWith('.md'))
+    .filter((file) => {
+      const frontMatter = readFileSync(new URL(file, dir), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)
+      return /^published:\s*false\s*$/m.test(frontMatter?.[1] ?? '')
+    })
+    .map((file) => `blog/${file}`)
+}
+
 export default defineContentConfig({
   collections: {
     blog: defineCollection({
-      source: "blog/*.md",
+      source: { include: "blog/*.md", exclude: draftPosts() },
       type: "page",
       schema: z.object({
         title: z.string(),
