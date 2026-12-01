@@ -2,11 +2,11 @@
 title: "Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow"
 description: Use GNU Stow and Git to keep config files in sync across Linux and macOS. Keep them in one repo with full history, and set up new machines in minutes.
 image: /images/configuration-management-across-os.jpg
-alt: Supercharge your Dotfiles workflow
+alt: Manage your dotfiles across operating systems
 postDate: 2025-01-12
 seo:
   title: "Sync dotfiles across Linux and macOS with GNU Stow and Git"
-topic: command-line
+topic: declarative-infrastructure
 tags:
   - developer productivity
 ---
