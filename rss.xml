@@ -4,12 +4,25 @@
         <title>Subodh Dahal</title>
         <link>https://subodhdahal.com/</link>
         <description>Personal website and blog of Subodh Dahal</description>
-        <lastBuildDate>Thu, 26 Nov 2026 12:51:23 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 15:25:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Copyright 2026 Subodh Dahal</copyright>
         <atom:link href="https://subodhdahal.com/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Agent guardrails for rules that depend on environment state]]></title>
+            <link>https://subodhdahal.com/blog/agent-guardrails-environment-state/</link>
+            <guid isPermaLink="false">https://subodhdahal.com/blog/agent-guardrails-environment-state/</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.]]></description>
+            <content:encoded><![CDATA[<p>Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.</p>
+<p><a href="https://subodhdahal.com/blog/agent-guardrails-environment-state/">Read the full post on subodhdahal.com →</a></p>]]></content:encoded>
+            <author>Subodh Dahal</author>
+            <category>applied ai</category>
+            <category>developer productivity</category>
+            <category>automation</category>
+        </item>
         <item>
             <title><![CDATA[Why I let AI agents change my OS only through Nix]]></title>
             <link>https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai/</link>

@@ -4,14 +4,14 @@ description: "Impressum (legal notice) for subodhdahal.com."
 canonical_url: "https://subodhdahal.com/impressum/"
 meta:
   "og:description": "Impressum (legal notice) for subodhdahal.com."
-  "og:image": "https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png"
+  "og:image": "https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png"
   "og:image:height": "600"
   "og:image:type": image/png
   "og:image:width": "1200"
   "og:title": Impressum
-  "twitter:description": "Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal."
-  "twitter:image": "https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png"
-  "twitter:title": "Subodh Dahal: software, self-hosting, automation and photography"
+  "twitter:description": "Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on."
+  "twitter:image": "https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png"
+  "twitter:title": "Subodh Dahal: engineering leadership and applied AI"
 ---
 
 > Index of every page on this site: [llms.txt](https://subodhdahal.com/llms.txt)
@@ -37,7 +37,7 @@ meta:
 </dl>
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/impressum/#webpage","@type":"WebPage","description":"Impressum (legal notice) for subodhdahal.com.","name":"Impressum","url":"https://subodhdahal.com/impressum/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/impressum/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/impressum/#webpage","@type":"WebPage","description":"Impressum (legal notice) for subodhdahal.com.","name":"Impressum","url":"https://subodhdahal.com/impressum/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/impressum/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
 
 ## Sitemap

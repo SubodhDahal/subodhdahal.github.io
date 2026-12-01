@@ -89,7 +89,7 @@ With Nix, the agent's changes show up as a diff in my config repository. I read 
 
 Here's a real one. My [eGPU only worked if I timed switching it on against booting the laptop](https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/), and in November 2026 I asked Claude to fix it. The fix touched one file, `egpu.nix`, with 20 lines added and 2 removed. It replaced a kernel parameter that reserved a 4-gigabyte memory window the firmware could never place with smaller windows that fit, and it added a udev rule to create the `/dev/nvidia` device node when the driver binds to a hotplugged card. The commit message explains both changes, so future me knows why they're there.
 
-The more interesting commit came the same day. While we were in that file, the agent noticed `pcie_aspm=off` in my kernel parameters. My laptop's firmware already tells the kernel it doesn't support power management on PCIe links (ASPM), so the kernel turns it off anyway and the flag did nothing. I had added it in December 2025, during my first round of eGPU troubleshooting, and forgotten about it. That's exactly the kind of leftover fix I used to lose track of on Fedora. This time the flag was one line in a file I could read, a commit told me when it arrived, and removing it took a one-line diff.
+The more interesting commit came the same day. While we were in that file, the agent noticed `pcie_aspm=off` in my kernel parameters. My laptop's firmware already tells the kernel it doesn't support power management on PCIe links (ASPM). The kernel turns it off on its own, and the flag did nothing. I had added it in December 2025, during my first round of eGPU troubleshooting, and forgotten about it. That's exactly the kind of leftover fix I used to lose track of on Fedora. This time the flag was one line in a file I could read, a commit told me when it arrived, and removing it took a one-line diff.
 
 ### Rolling back to a previous NixOS generation
 
@@ -126,7 +126,7 @@ NixOS has no `/lib` or `/usr/lib`, so programs built for other distributions fai
 
 ### Old generations fill the disk unless you clean them up
 
-Each generation keeps its packages around, and builds leave leftovers, so the Nix store grows with every rebuild. Mine had filled 84% of my disk.
+Each generation keeps its packages around, and builds leave leftovers. The Nix store grows with every rebuild, and mine had filled 84% of my disk.
 
 My config runs the garbage collector weekly, so I thought I had this handled. While researching this post, I found out why I still had 128 generations: the job had been failing every week, before it collected anything.
 

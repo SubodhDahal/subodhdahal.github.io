@@ -1,38 +1,47 @@
 # Subodh Dahal
 
-> Personal website and blog of Subodh Dahal
+> Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams and stays close to the code. He writes about engineering leadership, applied AI, self-hosting and NixOS.
 
 Canonical Origin: https://subodhdahal.com/
+
+**Notes:**
+
+Engineering manager at IU International University of Applied Sciences, leading product engineering teams. Previously a team lead at Laserhub, joining as one of its first engineers, and co-founder of a web agency in Kathmandu.
+
+Works on applied AI in production: LLM features and agentic coding workflows with Claude Code.
 
 ## LLM Resources
 
 - [Full Content](https://subodhdahal.com/llms-full.txt): Complete page content in markdown format.
 
+## Profile
+
+- [Work](https://subodhdahal.com/work.md): Experience, how he leads, skills and education
+
 ---
 
-- **Page:** Subodh Dahal: software, self-hosting, automation and photography
+- **Page:** Subodh Dahal: engineering leader who still ships
 - **Source:** https://subodhdahal.com/
-- **Description:** Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.
+- **Description:** Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.
 
 ```yaml
 meta:
-  og:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
   og:image:height: "600"
   og:image:type: image/png
   og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
 ```
 
 # Hi! I'm [Subodh Dahal](https://subodhdahal.com/#about)
 
-## **Engineering Manager **
+**Engineering leader who still ships.**
 
-From Bhaktapur 🇳🇵·Based in Stuttgart 🇩🇪
+I lead product and platform teams and stay close to the code. I co-founded a web agency in Kathmandu, helped grow a German startup from 10 to 140 people, and now manage engineers at IU International University of Applied Sciences.
 
-- Software Engineer
-- Engineering Leader
-- Automation Enthusiast
-- Photographer & Explorer
+From Bhaktapur·Based in Stuttgart
+
+[My work →](https://subodhdahal.com/work/) [Get in touch →](https://subodhdahal.com/#contact)
 
 - [LinkedIn](https://www.linkedin.com/in/subodhdahal)
 - [Xing](https://www.xing.com/profile/Subodh_Dahal)
@@ -43,133 +52,88 @@ From Bhaktapur 🇳🇵·Based in Stuttgart 🇩🇪
 
 ![Subodh Dahal](https://subodhdahal.com/images/me.jpg)
 
-## **Recent Articles **
+## **Selected work **
 
+- ### **An AI recommender in production**
+
+  Turned the idea of an LLM-based study-program recommender into a production A/B test, shaping it with stakeholders before we built it. It helps prospective students find a study program from their interests and life goals.
+
+  IU
+- ### **An AI agent in the delivery loop**
+
+  Built a Jira-to-Claude workflow where a labelled ticket becomes a tested pull request with a review app, and a blast-radius policy decides who merges.
+
+  IU
+- ### **A team built and kept**
+
+  Hired and onboarded a new team, then led a merged remote team across four countries and kept it together through a company restructuring.
+
+  Laserhub
+- ### **One of the first engineers**
+
+  Helped build the technical foundation of a startup as it grew from 10 to 140 people, working directly with the founders.
+
+  Laserhub
+
+[More about my work →](https://subodhdahal.com/work/)
+
+## **How I lead **
+
+- ### **Measure first, then change things**
+
+  Before changing how a team works, I want to know where it stands. At IU I built my team's first delivery baseline, then moved us to smaller work items.
+- ### **Plan for the date you can keep**
+
+  When a launch date isn't safe, I bring a plan that is. A phased rollout reached full traffic with no rollback, where a single big launch would have gone out unfinished.
+- ### **Grow people into ownership**
+
+  I coach with written growth paths and honest reviews. One engineer went from avoiding production to running it on their own. Another was promoted to senior.
+- ### **Stay close to the code**
+
+  I still build. Recent work includes a caching layer, a database major-version upgrade and a move from GitLab to GitHub with a redesigned CI/CD pipeline.
+
+## **Recent writing **
+
+- [<h2>**Agent guardrails for rules that depend on environment state**</h2>**applied ai****developer productivity****automation****Dec 1, 2026**](https://subodhdahal.com/blog/agent-guardrails-environment-state/)
 - [<h2>**Why I let AI agents change my OS only through Nix**</h2>**nixos****nix****nix-darwin****ai****developer productivity****Nov 26, 2026**](https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai/)
 - [<h2>**A browser tool that puts every carousel photo on the same white mat, like a gallery print**</h2>**tools****instagram****photography****Nov 25, 2026**](https://subodhdahal.com/blog/instagram-carousel-padding-tool/)
-- [<h2>**Getting Handy speech-to-text to type on NixOS and COSMIC, and to use my eGPU**</h2>**troubleshooting****nixos****cosmic****wayland****speech-to-text****egpu****Nov 19, 2026**](https://subodhdahal.com/blog/handy-speech-to-text-nixos-cosmic-egpu/)
-- [<h2>**Getting a Razer Core X eGPU to work after login on NixOS, without timing the boot**</h2>**troubleshooting****nixos****egpu****thunderbolt****nvidia****linux****Nov 18, 2026**](https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/)
-- [<h2>**Stop stashing half-finished work: use Git worktrees and Worktrunk**</h2>**git****worktrees****worktrunk****developer productivity****command line****workflow****Aug 16, 2026**](https://subodhdahal.com/blog/worktrees-with-worktrunk/)
 
-[View All Articles →](https://subodhdahal.com/blog/)
+[All articles →](https://subodhdahal.com/blog/)
 
-## **About Me **
+## **Outside work **
 
-***More than a decade building different kinds of software, from web systems to products at scale. As an Engineering Manager, I help engineers grow while still writing code with the team. ***
+*I photograph mountains and old cities, run a homelab, and keep a shelf of books worth passing on. *
 
-*My work spans people, delivery, technical quality, cross-functional alignment, and organizational clarity. *
+- [![Snow-covered Himalayan peaks rising above dense forest](https://subodhdahal.com/_ipx/f_webp&s_600x450/images/photography/chitwan-snow-peaks-600.webp)<h3>**Photography** →</h3>
 
-*I co-founded a web agency in Nepal, then moved into product engineering for international clients. I joined a German startup for customer-facing and backoffice products, where the team scaled from a dozen to 100+ people; now I lead an engineering team at a large German Edutech company. *
+  Treks in Nepal and travels through Europe.](https://subodhdahal.com/photography/)
+- [![Illustration from a post about self-hosting a git forge](https://subodhdahal.com/_ipx/f_webp&s_600x450/images/self-hosting-git-forge.png)<h3>**Blog** →</h3>
 
-*I also run a small homelab, tinkering with self-hosted services and automation pipelines. *
+  Self-hosting, NixOS, the command line and trail reports.](https://subodhdahal.com/blog/)
+- [![Cover of Deep Work by Cal Newport](https://subodhdahal.com/_ipx/f_webp/images/library/deep-work.jpg)<h3>**Library** →</h3>
 
-*In my free time, I like being outdoors and photographing the beauty of nature and the world. *
+  Books I recommend, and why each one stayed with me.](https://subodhdahal.com/library/)
 
-```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/#webpage","@type":"WebPage","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","name":"Subodh Dahal: software, self-hosting, automation and photography","url":"https://subodhdahal.com/","about":{"@id":"https://subodhdahal.com/#identity"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/#about","@type":"ProfilePage","dateCreated":"2020-01-01T00:00:00+05:45","url":"https://subodhdahal.com/#about","mainEntity":{"@type":"Person","name":"Subodh Dahal","alternateName":"subodhdahal","description":"Engineering Manager and Software Engineer. Writes about software engineering, automation, photography, and travel.","image":"https://subodhdahal.com/images/me.jpg","url":"https://subodhdahal.com/#about","sameAs":["https://github.com/subodhdahal","https://www.linkedin.com/in/subodhdahal","https://x.com/subodhdahal"]}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
-```
+## **About me **
 
----
+***I grew up in Bhaktapur and have been drawn to computers since I was a kid, because the possibilities seemed endless. That curiosity took me from a web agency I co-founded in Kathmandu to a master's in Kiel, where I studied machine learning, and into product engineering in Germany. ***
 
-- **Page:** Library: books I recommend · Subodh Dahal
-- **Source:** https://subodhdahal.com/library
-- **Description:** Books I have read and recommend, with a short note on why each one earned its place.
+*These days I lead engineering teams. What keeps me going is seeing how the work changes things for the people who use it, and helping engineers take full responsibility for what they build. *
 
-```yaml
-meta:
-  og:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
-  og:image:height: "600"
-  og:image:type: image/png
-  og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
-```
+*I believe companies that build on open source should give back where they can. We only grow by standing on the shoulders of giants. At home I run a small homelab to try things out and to keep tinkering. *
+
+*Away from the screen, I hike, travel, and photograph the mountains and cities I pass through. *
+
+## **Get in touch **
+
+*Happy to talk about engineering leadership, platform work or applied AI. Email is the quickest way to reach me. *
+
+- [sbdhdahal@gmail.com](mailto:sbdhdahal@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/subodhdahal)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/library/#webpage","description":"Books I have read and recommend, with a short note on why each one earned its place.","name":"Library: books I recommend","url":"https://subodhdahal.com/library/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/library/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/library/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/library/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Library","item":"https://subodhdahal.com/library/","position":2}]},{"@id":"https://subodhdahal.com/library/#/schema/item-list/1","@type":"ItemList","name":"Books Subodh Dahal recommends","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"Player Piano","author":{"@type":"Person","name":"Kurt Vonnegut Jr."},"image":"https://subodhdahal.complayer-piano.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"Brave New World","author":{"@type":"Person","name":"Aldous Huxley"},"image":"https://subodhdahal.combrave-new-world.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"Dune","author":{"@type":"Person","name":"Frank Herbert"},"image":"https://subodhdahal.comdune.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":4,"item":{"@type":"Book","name":"Factfulness","author":{"@type":"Person","name":"Hans Rosling, Anna Rosling Rönnlund, and Ola Rosling"},"image":"https://subodhdahal.comfactfulness.jpg","genre":["Non-fiction"]}},{"@type":"ListItem","position":5,"item":{"@type":"Book","name":"Atomic Habits","author":{"@type":"Person","name":"James Clear"},"image":"https://subodhdahal.comatomic-habits.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":6,"item":{"@type":"Book","name":"Stillness Is the Key","author":{"@type":"Person","name":"Ryan Holiday"},"image":"https://subodhdahal.comstillness-is-the-key.jpg","genre":["Self-help","Philosophy"]}},{"@type":"ListItem","position":7,"item":{"@type":"Book","name":"Indistractable","author":{"@type":"Person","name":"Nir Eyal"},"image":"https://subodhdahal.comindistractable.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":8,"item":{"@type":"Book","name":"Show Your Work","author":{"@type":"Person","name":"Austin Kleon"},"image":"https://subodhdahal.comshow-your-work.jpg","genre":["Self-help","Creativity"]}},{"@type":"ListItem","position":9,"item":{"@type":"Book","name":"Deep Work","author":{"@type":"Person","name":"Cal Newport"},"image":"https://subodhdahal.comdeep-work.jpg","genre":["Self-help"]}}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/#webpage","@type":"WebPage","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","name":"Subodh Dahal: engineering leader who still ships","url":"https://subodhdahal.com/","about":{"@id":"https://subodhdahal.com/#identity"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/#about","@type":"ProfilePage","dateCreated":"2020-01-01T00:00:00+05:45","url":"https://subodhdahal.com/#about","mainEntity":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
-
----
-
-- **Page:** Getting Handy speech-to-text to type on NixOS and COSMIC, and to use my eGPU
-- **Source:** https://subodhdahal.com/blog/handy-speech-to-text-nixos-cosmic-egpu
-- **Description:** Handy's shortcut did nothing, and after I fixed that, nothing got typed. A Wayland shortcut, a microphone, the paste method and an autostart file caused it, and the GPU did not.
-
-I installed [Handy](https://github.com/cjpais/Handy), an offline speech-to-text app, on NixOS and pressed the shortcut. The tray icon stayed a hand and nothing happened. During onboarding the shortcut did fire and Handy copied the transcript to the clipboard, but the transcript never appeared in the onboarding textbox. After onboarding, nothing worked at all.
-
-For context, here's my setup: NixOS with kernel 6.18, COSMIC on Wayland, Handy 0.10.1 with the `parakeet-unified-en-0.6b` model, and an RTX 3060 Ti in a Thunderbolt enclosure (see [the eGPU hotplug post](https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/)).
-
-## Intel was 5x slower than the eGPU, but slow still works
-
-Initially I suspected the issue to be with my Intel iGPU. I thought it was so slow in converting speech to text that it ran into a timeout. So I benchmarked with `handy -f clip.wav --json --repeat 3`, which transcribes a file without the shortcut or microphone. My session had `VK_LOADER_DRIVERS_SELECT=*intel*` set, so Handy only saw the Intel iGPU. For a 2.3 second clip, Intel took about 930 ms and the RTX 3060 Ti about 173 ms. Live in the app on Intel, 7 seconds of audio took 16.5 seconds. That is slow, but slow still produces text, and I was getting none.
-
-## The real causes, in the order I hit them
-
-### The global shortcut only fires in XWayland windows
-
-Handy registers its shortcut through X11, which on Wayland only receives keys while an XWayland window has focus. That is why it worked during onboarding, when Handy's own window had focus.
-
-The fix is to let the compositor own the shortcut and call Handy's CLI. On COSMIC, custom shortcuts live in `~/.config/cosmic/com.system76.CosmicSettings.Shortcuts/v1/custom`. Bind a key to this `Spawn` action:
-
-```text
-Spawn("handy --toggle-transcription")
-```
-
-### The default microphone clipped at full scale
-
-With the shortcut working, I still got an empty result, and Handy's log said `0 voiced`. The default source was the laptop's built-in input. I recorded each source and measured it:
-
-```bash
-parecord --device=<source-name> test.wav
-ffmpeg -i test.wav -af volumedetect -f null - 2>&1 | grep mean_volume
-```
-
-The built-in input read a mean of about -0.6 dB, pinned at full scale. Switching the default to the Logitech BRIO fixed it:
-
-```bash
-pactl set-default-source <brio-source-name>
-```
-
-### Pasting can't reach Wayland-native windows
-
-Now Handy transcribed correctly but typed nothing, just like in onboarding, where the clipboard got the text and the textbox didn't. It pastes with Shift+Insert through XWayland, which can't reach Wayland-native windows (the same boundary as the shortcut).
-
-COSMIC accepts virtual-keyboard input, so `wtype` can type directly. I added `wtype` to the FHS environment that wraps Handy, then set these in `~/.local/share/com.pais.handy/settings_store.json`:
-
-```json
-{
-  "paste_method": "direct",
-  "typing_tool": "wtype"
-}
-```
-
-### Handy picked the wrong GPU
-
-Live dictation was still slow. Handy's log showed it bound to my internal GTX 1050 Ti, not the eGPU:
-
-```text
-ggml_vulkan: Found 3 Vulkan devices: Intel UHD 630, GTX 1050 Ti, RTX 3060 Ti
-bound backend 'Vulkan1', bound device 'NVIDIA GeForce GTX 1050 Ti'
-```
-
-With the accelerator on `auto`, ggml enumerates every Vulkan device itself and takes the first discrete GPU. The AppImage's Vulkan library honors `GGML_VK_VISIBLE_DEVICES`, so I wrapped the Nix package to set it only when the eGPU is plugged in:
-
-```bash
-if lspci -D -d 10de: -mm | grep -E 'VGA|3D' | grep -qv '0000:01:00.0'; then
-  export GGML_VK_VISIBLE_DEVICES=${GGML_VK_VISIBLE_DEVICES:-2}
-fi
-```
-
-The check matters, because index 2 doesn't exist without the eGPU. It is also hardcoded to ggml's device order. The log now shows `bound device 'NVIDIA GeForce RTX 3060 Ti'`.
-
-### Direct typing arrives one word at a time
-
-`paste_method: "direct"` types through `wtype`, so text trickles in. Set Paste Method to Clipboard (`ctrl_v`) in Handy's Advanced settings to paste it all at once.
-
-## Conclusion
-
-Handy now types into COSMIC windows from a compositor shortcut, hears the right microphone, and runs on the eGPU.
-
-I haven't timed live dictation on the eGPU, so the numbers above come from the file benchmark. In daily use it feels instant.
 
 ---
 
@@ -195,7 +159,7 @@ meta:
   Put portrait and landscape photos on one white canvas with an even border so Instagram doesn't crop your carousel. Runs in your browser.](https://subodhdahal.com/tools/instagram-carousel/)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/tools/#webpage","description":"Free, small browser-based tools I built for myself. They run on your device, with no upload and no sign-up.","name":"Free browser tools","url":"https://subodhdahal.com/tools/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/tools/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/tools/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/tools/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Free browser tools","item":"https://subodhdahal.com/tools/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/tools/#webpage","description":"Free, small browser-based tools I built for myself. They run on your device, with no upload and no sign-up.","name":"Free browser tools","url":"https://subodhdahal.com/tools/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/tools/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/tools/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/tools/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Free browser tools","item":"https://subodhdahal.com/tools/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
 
 ---
@@ -206,11 +170,11 @@ meta:
 
 ```yaml
 meta:
-  og:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
   og:image:height: "600"
   og:image:type: image/png
   og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
 ```
 
 # **Impressum**
@@ -234,7 +198,7 @@ meta:
 </dl>
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/impressum/#webpage","@type":"WebPage","description":"Impressum (legal notice) for subodhdahal.com.","name":"Impressum","url":"https://subodhdahal.com/impressum/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/impressum/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/impressum/#webpage","@type":"WebPage","description":"Impressum (legal notice) for subodhdahal.com.","name":"Impressum","url":"https://subodhdahal.com/impressum/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/impressum/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
 
 ---
@@ -245,11 +209,11 @@ meta:
 
 ```yaml
 meta:
-  og:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
   og:image:height: "600"
   og:image:type: image/png
   og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
 ```
 
 # **Datenschutzerklärung**
@@ -378,7 +342,134 @@ You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (A
 **Last updated: November 2026**
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/privacy/#webpage","@type":"WebPage","description":"How subodhdahal.com handles personal data: hosting, cookieless analytics and your rights under the GDPR.","name":"Datenschutzerklärung / Privacy policy","url":"https://subodhdahal.com/privacy/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/privacy/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/privacy/#webpage","@type":"WebPage","description":"How subodhdahal.com handles personal data: hosting, cookieless analytics and your rights under the GDPR.","name":"Datenschutzerklärung / Privacy policy","url":"https://subodhdahal.com/privacy/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/privacy/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+```
+
+---
+
+- **Page:** Library: books I recommend · Subodh Dahal
+- **Source:** https://subodhdahal.com/library
+- **Description:** Books I have read and recommend, with a short note on why each one earned its place.
+
+```yaml
+meta:
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+  og:image:height: "600"
+  og:image:type: image/png
+  og:image:width: "1200"
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+```
+
+```json
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/library/#webpage","description":"Books I have read and recommend, with a short note on why each one earned its place.","name":"Library: books I recommend","url":"https://subodhdahal.com/library/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/library/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/library/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/library/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Library","item":"https://subodhdahal.com/library/","position":2}]},{"@id":"https://subodhdahal.com/library/#/schema/item-list/1","@type":"ItemList","name":"Books Subodh Dahal recommends","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"Player Piano","author":{"@type":"Person","name":"Kurt Vonnegut Jr."},"image":"https://subodhdahal.complayer-piano.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"Brave New World","author":{"@type":"Person","name":"Aldous Huxley"},"image":"https://subodhdahal.combrave-new-world.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"Dune","author":{"@type":"Person","name":"Frank Herbert"},"image":"https://subodhdahal.comdune.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":4,"item":{"@type":"Book","name":"Factfulness","author":{"@type":"Person","name":"Hans Rosling, Anna Rosling Rönnlund, and Ola Rosling"},"image":"https://subodhdahal.comfactfulness.jpg","genre":["Non-fiction"]}},{"@type":"ListItem","position":5,"item":{"@type":"Book","name":"Atomic Habits","author":{"@type":"Person","name":"James Clear"},"image":"https://subodhdahal.comatomic-habits.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":6,"item":{"@type":"Book","name":"Stillness Is the Key","author":{"@type":"Person","name":"Ryan Holiday"},"image":"https://subodhdahal.comstillness-is-the-key.jpg","genre":["Self-help","Philosophy"]}},{"@type":"ListItem","position":7,"item":{"@type":"Book","name":"Indistractable","author":{"@type":"Person","name":"Nir Eyal"},"image":"https://subodhdahal.comindistractable.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":8,"item":{"@type":"Book","name":"Show Your Work","author":{"@type":"Person","name":"Austin Kleon"},"image":"https://subodhdahal.comshow-your-work.jpg","genre":["Self-help","Creativity"]}},{"@type":"ListItem","position":9,"item":{"@type":"Book","name":"Deep Work","author":{"@type":"Person","name":"Cal Newport"},"image":"https://subodhdahal.comdeep-work.jpg","genre":["Self-help"]}}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+```
+
+---
+
+- **Page:** Work: Subodh Dahal, engineering manager · Subodh Dahal
+- **Source:** https://subodhdahal.com/work
+- **Description:** Experience, skills and education of Subodh Dahal, an engineering manager who leads product and platform teams and stays close to the code.
+
+```yaml
+meta:
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+  og:image:height: "600"
+  og:image:type: image/png
+  og:image:width: "1200"
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+```
+
+## **Experience**
+
+1. ### **IU International University of Applied Sciences**
+
+   Remote
+   - **Engineering Manager**2024–Present
+
+   *Leading a product engineering team in the Marketing Technology domain at Germany's largest university, a private, state-recognised university with online, dual and campus study.*
+   - Led four engineering teams over two years, mostly one at a time as restructures reshaped them, with three to five engineers at once, across AI products, enrollment flows and a multi-domain content platform.
+   - Led the team that owned the tech side when several teams rebuilt the marketing platform, and proposed the phased A/B rollout that reached full traffic with no rollback.
+   - Turned the idea of an LLM-based study-program recommender into a production A/B test, shaping it with stakeholders before we built it.
+   - Built a Jira-to-Claude agent workflow that turns a labelled ticket into a tested pull request with a review app.
+   - Stayed hands-on with a response-caching layer, a MongoDB major-version upgrade, reliability fixes on an LLM service, and a GitLab-to-GitHub migration with a CI/CD redesign.
+   - Coached engineers through written growth paths, including engineers new to AI who went on to deliver AI features in production.
+2. ### **Laserhub**
+
+   Stuttgart, Germany
+   - **Software Engineering Team Lead**2022–2024
+   - **Senior Software Engineer**2021–2022
+   - **Software Engineer**2020–2021
+   - **Full-stack Developer (Working Student)**2018–2020
+
+   *An online B2B platform for buying custom metal parts, which matches each order to a manufacturer in its producer network. Joined as one of the first engineers when the company had about 10 people. It grew to 140.*
+   - Built a new team of three, writing the job descriptions and interview stages with another team lead, and planned the onboarding that had them deploying to production on their own.
+   - Took over the merged team of six full-stack engineers, remote across four European countries, with a PM, QA engineer and designer.
+   - Kept the team together through a company restructuring, and made the successful promotion case for one of my hires.
+   - Led CI/CD work that made deployments faster and more frequent, and automated more of how the platform allocated customer orders to manufacturing partners.
+   - Earlier, worked directly with the founders and built product and back-office features with Node.js, Vue.js and MySQL.
+3. ### **Nerd Platoon**
+
+   Bhaktapur, Nepal
+   - **Senior Software Engineer**2016–2017
+
+   *The Nepal office of a Canadian company that built and ran high-traffic websites, doing client work and in-house products.*
+   - Mentored junior engineers and automated internal workflows.
+4. ### **Neolinx**
+
+   Kathmandu, Nepal
+   - **Senior Web Developer**2014–2016
+
+   *A Kathmandu software agency building web and mobile products for international clients.*
+   - Led the technical side of websites and interactive magazines for international clients.
+5. ### **StrongCode Labs**
+
+   Kathmandu, Nepal
+   - **Co-founder and Web Developer**2012–2014
+
+   *A web development agency building web products for local clients, with some in-house product offerings.*
+   - Co-founded the agency and delivered client projects from concept to launch.
+
+## **Skills**
+
+<dl>
+
+<dt>**Leadership**</dt>
+<dd>Coaching and mentoring, hiring and onboarding, delivery management, roadmap planning, cross-functional work</dd>
+
+<dt>**Backend and platform**</dt>
+<dd>Python, Node.js, TypeScript, PHP and Laravel, FastAPI, REST APIs, system design, CI/CD with GitHub Actions</dd>
+
+<dt>**Cloud and data**</dt>
+<dd>AWS, Kubernetes, Terraform, Docker, PostgreSQL, MySQL, MongoDB, Datadog</dd>
+
+<dt>**Frontend**</dt>
+<dd>Vue.js, Tailwind CSS, headless CMS, Core Web Vitals, accessibility, A/B testing and feature flags</dd>
+
+<dt>**Applied AI**</dt>
+<dd>LLM integration, agentic coding workflows with Claude Code, LangChain, CrewAI</dd></dl>
+
+## **Education**
+
+- **M.Sc. Information Engineering**
+
+  Fachhochschule Kiel, Germany
+
+  *Thesis on outlier detection in medical images with variational autoencoders.*
+- **B.E. Computer Engineering**
+
+  Tribhuvan University, Nepal
+
+**Languages:** English (full professional), German (limited working), Nepali (native)
+
+## **Get in touch **
+
+*Want the full CV, or to talk about a team or a problem? Email me and I'll send a current copy. *
+
+- [sbdhdahal@gmail.com](mailto:sbdhdahal@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/subodhdahal)
+
+```json
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/work/#webpage","description":"Experience, skills and education of Subodh Dahal, an engineering manager who leads product and platform teams and stays close to the code.","name":"Work: Subodh Dahal, engineering manager","url":"https://subodhdahal.com/work/","@type":["WebPage","ProfilePage"],"breadcrumb":{"@id":"https://subodhdahal.com/work/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"mainEntity":{"@id":"https://subodhdahal.com/#identity"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/work/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/work/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Work","item":"https://subodhdahal.com/work/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
 
 ---
@@ -397,8 +488,113 @@ meta:
 ```
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/photography/#webpage","description":"Photos from Nepal and trips around Europe, hung as small previews on one wall.","name":"Photography","url":"https://subodhdahal.com/photography/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/photography/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/photography/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/photography/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Photography","item":"https://subodhdahal.com/photography/","position":2}]},{"@id":"https://subodhdahal.com/photography/#/schema/image-gallery/1","@type":"ImageGallery","description":"Photos from Nepal and trips around Europe, hung as small previews on one wall.","name":"Photography by Subodh Dahal","url":"https://subodhdahal.com/photography/","image":[{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/st-bartholomae-koenigssee-1200.webp","name":"St. Bartholomä","caption":"St. Bartholomä, Königssee, Germany · 2026","contentLocation":{"@type":"Place","name":"Königssee, Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":801},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/chitwan-snow-peaks-1200.webp","name":"Snow above the jungle","caption":"Snow above the jungle, Chitwan, Nepal · 2026","contentLocation":{"@type":"Place","name":"Chitwan, Nepal"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/trajans-column-1200.webp","name":"Trajan's Column","caption":"Trajan's Column, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":899},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/lichtenstein-castle-1200.webp","name":"Castle in the mist","caption":"Castle in the mist, Lichtenstein Castle, Germany · 2025","contentLocation":{"@type":"Place","name":"Lichtenstein Castle, Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":900,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/bee-on-scabious-1200.webp","name":"Visitor","caption":"Visitor, Germany · 2026","contentLocation":{"@type":"Place","name":"Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/tower-bridge-1200.webp","name":"Tower Bridge","caption":"Tower Bridge, London, England · 2026","contentLocation":{"@type":"Place","name":"London, England"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":802},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/chitwan-morning-light-1200.webp","name":"Morning light","caption":"Morning light, Chitwan, Nepal · 2026","contentLocation":{"@type":"Place","name":"Chitwan, Nepal"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/palma-cathedral-1200.webp","name":"La Seu","caption":"La Seu, Palma, Mallorca · 2025","contentLocation":{"@type":"Place","name":"Palma, Mallorca"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":900},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/autumn-pair-1200.webp","name":"Yellow and orange","caption":"Yellow and orange, Germany · 2026","contentLocation":{"@type":"Place","name":"Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/colosseum-1200.webp","name":"Colosseum","caption":"Colosseum, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":899},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/buckingham-palace-gates-1200.webp","name":"Palace gates","caption":"Palace gates, London, England · 2026","contentLocation":{"@type":"Place","name":"London, England"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":801,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/palma-palms-1200.webp","name":"Palms on the seafront","caption":"Palms on the seafront, Palma, Mallorca · 2025","contentLocation":{"@type":"Place","name":"Palma, Mallorca"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":900},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/chitwan-old-tree-1200.webp","name":"The old tree","caption":"The old tree, Chitwan, Nepal · 2026","contentLocation":{"@type":"Place","name":"Chitwan, Nepal"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":857,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/koenigssee-peaks-1200.webp","name":"Low cloud over the lake","caption":"Low cloud over the lake, Königssee, Germany · 2026","contentLocation":{"@type":"Place","name":"Königssee, Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":801},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/roman-emperor-and-pine-1200.webp","name":"Emperor and pine","caption":"Emperor and pine, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":801,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/basel-barfuesserplatz-1200.webp","name":"Old town, winter sun","caption":"Old town, winter sun, Basel, Switzerland · 2026","contentLocation":{"@type":"Place","name":"Basel, Switzerland"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":801},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/bare-tree-1200.webp","name":"Before winter","caption":"Before winter, Germany · 2026","contentLocation":{"@type":"Place","name":"Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/roman-forum-1200.webp","name":"The Forum","caption":"The Forum, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":900}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/photography/#webpage","description":"Photos from Nepal and trips around Europe, hung as small previews on one wall.","name":"Photography","url":"https://subodhdahal.com/photography/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/photography/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/photography/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/photography/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Photography","item":"https://subodhdahal.com/photography/","position":2}]},{"@id":"https://subodhdahal.com/photography/#/schema/image-gallery/1","@type":"ImageGallery","description":"Photos from Nepal and trips around Europe, hung as small previews on one wall.","name":"Photography by Subodh Dahal","url":"https://subodhdahal.com/photography/","image":[{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/st-bartholomae-koenigssee-1200.webp","name":"St. Bartholomä","caption":"St. Bartholomä, Königssee, Germany · 2026","contentLocation":{"@type":"Place","name":"Königssee, Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":801},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/chitwan-snow-peaks-1200.webp","name":"Snow above the jungle","caption":"Snow above the jungle, Chitwan, Nepal · 2026","contentLocation":{"@type":"Place","name":"Chitwan, Nepal"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/trajans-column-1200.webp","name":"Trajan's Column","caption":"Trajan's Column, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":899},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/lichtenstein-castle-1200.webp","name":"Castle in the mist","caption":"Castle in the mist, Lichtenstein Castle, Germany · 2025","contentLocation":{"@type":"Place","name":"Lichtenstein Castle, Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":900,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/bee-on-scabious-1200.webp","name":"Visitor","caption":"Visitor, Germany · 2026","contentLocation":{"@type":"Place","name":"Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/tower-bridge-1200.webp","name":"Tower Bridge","caption":"Tower Bridge, London, England · 2026","contentLocation":{"@type":"Place","name":"London, England"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":802},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/chitwan-morning-light-1200.webp","name":"Morning light","caption":"Morning light, Chitwan, Nepal · 2026","contentLocation":{"@type":"Place","name":"Chitwan, Nepal"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/palma-cathedral-1200.webp","name":"La Seu","caption":"La Seu, Palma, Mallorca · 2025","contentLocation":{"@type":"Place","name":"Palma, Mallorca"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":900},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/autumn-pair-1200.webp","name":"Yellow and orange","caption":"Yellow and orange, Germany · 2026","contentLocation":{"@type":"Place","name":"Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/colosseum-1200.webp","name":"Colosseum","caption":"Colosseum, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":899},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/buckingham-palace-gates-1200.webp","name":"Palace gates","caption":"Palace gates, London, England · 2026","contentLocation":{"@type":"Place","name":"London, England"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":801,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/palma-palms-1200.webp","name":"Palms on the seafront","caption":"Palms on the seafront, Palma, Mallorca · 2025","contentLocation":{"@type":"Place","name":"Palma, Mallorca"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":900},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/chitwan-old-tree-1200.webp","name":"The old tree","caption":"The old tree, Chitwan, Nepal · 2026","contentLocation":{"@type":"Place","name":"Chitwan, Nepal"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":857,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/koenigssee-peaks-1200.webp","name":"Low cloud over the lake","caption":"Low cloud over the lake, Königssee, Germany · 2026","contentLocation":{"@type":"Place","name":"Königssee, Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":801},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/roman-emperor-and-pine-1200.webp","name":"Emperor and pine","caption":"Emperor and pine, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":801,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/basel-barfuesserplatz-1200.webp","name":"Old town, winter sun","caption":"Old town, winter sun, Basel, Switzerland · 2026","contentLocation":{"@type":"Place","name":"Basel, Switzerland"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":801},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/bare-tree-1200.webp","name":"Before winter","caption":"Before winter, Germany · 2026","contentLocation":{"@type":"Place","name":"Germany"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":960,"height":1200},{"@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/photography/roman-forum-1200.webp","name":"The Forum","caption":"The Forum, Rome, Italy · 2026","contentLocation":{"@type":"Place","name":"Rome, Italy"},"creator":{"@type":"Person","name":"Subodh Dahal"},"creditText":"Subodh Dahal","copyrightNotice":"© Subodh Dahal. All rights reserved.","width":1200,"height":900}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
+
+---
+
+- **Page:** A browser tool that puts every carousel photo on the same white mat, like a gallery print
+- **Source:** https://subodhdahal.com/blog/instagram-carousel-padding-tool
+- **Description:** Instagram can keep each photo's original aspect ratio in a carousel, but I prefer a white canvas with even borders. I built a page that pads every image onto one shared canvas, entirely in the browser.
+
+I use Instagram to post pictures from my hikes and trips, and nearly every one is nature or scenery. I like posting four or five at once as a carousel, but those photos come out in different aspect ratios. A wide mountain view sits next to a tall shot of a tree, and I wanted the whole set to look good when someone swipes through it in the app.
+
+I wanted every slide on the same white canvas with a border around the photo, like a print in a gallery frame.
+
+So I made a page for it: an [Instagram carousel white border tool](https://subodhdahal.com/tools/instagram-carousel/). You drop images in, it pads each one onto a shared canvas, and you download the result. Everything runs in your browser, so your photos are never uploaded.
+
+## Why I don't use Instagram's Mixed option
+
+Instagram's phone app has a **Mixed** option in the crop menu that keeps each photo's own aspect ratio. The space around the wide photos isn't necessarily white, because Instagram fills it with a background that follows the app's theme. I can't control that background or how much space each photo gets, and I'd rather have white, which looks better to me.
+
+## Padding one wide photo and three tall ones to 4:5
+
+I tested it with four photos from a walk in November: one wide 4:3 photo and three 4:5 tall ones. The page picked a 4:5 canvas of 1440 × 1800 pixels. The wide photo got white space above and below, and the tall ones got a thin border.
+
+<figure className="image">
+
+![Instagram Carousel Tools showing four autumn photos on identical white canvases, the first one wide, with white space above and below](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png)
+  <figcaption>
+
+The first photo is the wide one. The slides share one canvas size.
+
+</figcaption>
+</figure>
+
+The padding slider goes from 0 to 20%. Around 10% it starts to look matted. The ratio defaults to Auto, which picks the best fit for the set, and I can force 4:5, 1:1 or 1.91:1 instead. A click on any slide opens a swipe preview, and the padding slider stays in reach.
+
+<figure className="image">
+
+![Preview viewer showing the wide autumn photo centered on a white 4:5 slide with navigation arrows and dots](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-preview-viewer.png)
+  <figcaption>
+
+The preview with padding at 10%.
+
+</figcaption>
+</figure>
+
+I export at 1080 wide as JPEG, and the tool gives me a ZIP. It also supports 1440 wide and PNG. It stops at 20 slides, which is Instagram's cap, and warns when a file goes above 8 MB. My test photos came out between 670 KB and 1 MB each.
+
+## The layout math and canvas drawing behind the tool
+
+The tool is a Nuxt page with a few Vue components and two small TypeScript files. One does the layout math and the other draws onto a `<canvas>`.
+
+If you haven't used it, `<canvas>` is an HTML element that gives you a blank grid of pixels that JavaScript can paint into. I picked it because the browser already does the hard parts: it decodes the photos, resizes them with smoothing when you draw them, and encodes the result as JPEG or PNG through `canvas.toBlob`. So the tool doesn't need an image library or a server, which is why nothing gets uploaded. The previews on the page are canvases too, painted by the same code.
+
+```mermaidThe whole tool, from dropping photos in to downloading slides.
+flowchart TD
+  accTitle: How the carousel tool turns photos into slides
+  accDescr: Drop in photos, decode each photo and fix EXIF rotation, pick the aspect ratio with the least empty space, size one box that fits every photo and add padding, draw each photo centered on a white canvas, encode each slide as JPEG or PNG, then download one slide or a ZIP.
+  A["Drop in photos"] --> B["Decode each photo, fix EXIF rotation"]
+  B --> C["Pick the aspect ratio with the least empty space"]
+  C --> D["Size one box that fits every photo, add padding"]
+  D --> E["Draw each photo centered on a white canvas"]
+  E --> F["Encode each slide as JPEG or PNG"]
+  F --> G["Download one slide or a ZIP"]
+```
+
+Picking the aspect ratio and sizing the canvas is where most of the code goes, so here is a closer look at those steps:
+
+```mermaidInside the layout step: choosing the aspect ratio and sizing the canvas.
+flowchart TD
+  accTitle: How the tool picks the aspect ratio and sizes the canvas
+  accDescr: If a ratio is forced, the tool uses it. Otherwise it builds candidates from each photo's ratio, clamped to Instagram's range, plus both range limits, scores each candidate, and picks the highest score, breaking ties toward square. It then sizes the smallest box at that ratio that fits every photo, adds padding, rounds the canvas to whole pixels while ignoring floating-point error, and either keeps the original size capped at 1440 wide or scales to 1080 or 1440 and clamps the height.
+  A{"Ratio forced?"} -- yes --> R["Use that ratio"]
+  A -- no --> B["Candidates: each photo's ratio,<br/>clamped to 4:5 to 1.91:1, plus both limits"]
+  B --> C["Score each: sum of min(R/r, r/R)"]
+  C --> D["Highest score wins<br/>(tie goes to closest to square)"]
+  D --> R
+  R --> E["Box = smallest at ratio R<br/>that fits every photo natively"]
+  E --> F["Add padding on every side"]
+  F --> G["Round to whole pixels,<br/>ignoring float error"]
+  G --> H{"Export width?"}
+  H -- Original --> I["Keep size, cap at 1440 wide"]
+  H -- 1080 / 1440 --> J["Scale, clamp height to Instagram's range"]
+```
+
+### Scoring a few candidates instead of every ratio
+
+The point of the tool is that every slide shares one canvas, so Auto mode needs one ratio for the whole set. A photo with ratio `r` in a box with ratio `R` fills `min(R/r, r/R)` of it. The total over all photos can only peak at one of the photos' own ratios or at a range limit, and those are the only ratios the tool scores.
+
+For my test set, 4:5 scores 3.6 (the three tall photos fill 100% of it, the wide one 60%) and 4:3 scores 2.8.
+
+Because every photo fits into the same box, photos with the same aspect ratio end up in the same spot, even if one is 6000 pixels wide and the other 2000.
+
+### The floating-point rounding guard
+
+Rounding was the fiddly part. The code rounds one side of the canvas up so it's never too small for the photos. But JavaScript can't store most fractions exactly, so a value that should be whole sometimes comes out a hair above it. For an 878 × 800 photo with no padding, the height works out to `878 / (878 / 800)`, which JavaScript computes as `800.0000000000001`. Rounding that up gives 801. The canvas ends up one pixel taller than the photo, and a half-pixel strip of white shows along the top and bottom edges.
+
+So the code subtracts `1e-9` before rounding up. That's far bigger than the floating-point error and far smaller than any real fraction of a pixel. The height comes out as 800.
+
+### Drawing and exporting
+
+Decoding with `createImageBitmap(file, { imageOrientation: 'from-image' })` applies the EXIF rotation, so phone photos don't come out sideways. The thumbnails and the export use the same `drawSlide` function, so what you see in the grid matches the file you download. [JSZip](https://stuk.github.io/jszip/) builds the ZIP.
+
+The file size under each slide comes from encoding it for real, 350 ms after you stop moving the slider, so the 8 MB warning uses real sizes instead of estimates. The layout and drawing code is in [`app/lib/carousel/`](https://github.com/SubodhDahal/subodhdahal.github.io/tree/master/app/lib/carousel).
+
+## What's missing
+
+The padding is always white. I haven't decided whether to add other colors. If something breaks on your photos or you want a feature, please [open an issue on GitHub](https://github.com/SubodhDahal/subodhdahal.github.io/issues/new).
 
 ---
 
@@ -489,7 +685,7 @@ With Nix, the agent's changes show up as a diff in my config repository. I read 
 
 Here's a real one. My [eGPU only worked if I timed switching it on against booting the laptop](https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/), and in November 2026 I asked Claude to fix it. The fix touched one file, `egpu.nix`, with 20 lines added and 2 removed. It replaced a kernel parameter that reserved a 4-gigabyte memory window the firmware could never place with smaller windows that fit, and it added a udev rule to create the `/dev/nvidia` device node when the driver binds to a hotplugged card. The commit message explains both changes, so future me knows why they're there.
 
-The more interesting commit came the same day. While we were in that file, the agent noticed `pcie_aspm=off` in my kernel parameters. My laptop's firmware already tells the kernel it doesn't support power management on PCIe links (ASPM), so the kernel turns it off anyway and the flag did nothing. I had added it in December 2025, during my first round of eGPU troubleshooting, and forgotten about it. That's exactly the kind of leftover fix I used to lose track of on Fedora. This time the flag was one line in a file I could read, a commit told me when it arrived, and removing it took a one-line diff.
+The more interesting commit came the same day. While we were in that file, the agent noticed `pcie_aspm=off` in my kernel parameters. My laptop's firmware already tells the kernel it doesn't support power management on PCIe links (ASPM). The kernel turns it off on its own, and the flag did nothing. I had added it in December 2025, during my first round of eGPU troubleshooting, and forgotten about it. That's exactly the kind of leftover fix I used to lose track of on Fedora. This time the flag was one line in a file I could read, a commit told me when it arrived, and removing it took a one-line diff.
 
 ### Rolling back to a previous NixOS generation
 
@@ -526,7 +722,7 @@ NixOS has no `/lib` or `/usr/lib`, so programs built for other distributions fai
 
 ### Old generations fill the disk unless you clean them up
 
-Each generation keeps its packages around, and builds leave leftovers, so the Nix store grows with every rebuild. Mine had filled 84% of my disk.
+Each generation keeps its packages around, and builds leave leftovers. The Nix store grows with every rebuild, and mine had filled 84% of my disk.
 
 My config runs the garbage collector weekly, so I thought I had this handled. While researching this post, I found out why I still had 128 generations: the job had been failing every week, before it collected anything.
 
@@ -550,23 +746,26 @@ Next, I'd like to move the Ubuntu VMs on my [home server](https://subodhdahal.co
 
 ---
 
-- **Page:** Blog: software, self-hosting and travel notes · Subodh Dahal
+- **Page:** Blog: applied AI, software, self-hosting and travel notes
 - **Source:** https://subodhdahal.com/blog
-- **Description:** Notes by Subodh Dahal on software, self-hosting, NixOS, automation, developer tools, photography and hiking.
+- **Description:** Notes by Subodh Dahal on applied AI and LLMs, software, self-hosting, NixOS, automation, developer tools, photography and hiking.
 
 ```yaml
 meta:
-  og:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
   og:image:height: "600"
   og:image:type: image/png
   og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
 ```
 
 # **Blog Articles **
 
 *Notes on software, automation, and the tools I build with. *
 
+- [<h2>**Agent guardrails for rules that depend on environment state**</h2>
+
+  Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.**applied ai****developer productivity****automation****Dec 1, 2026**](https://subodhdahal.com/blog/agent-guardrails-environment-state/)
 - [<h2>**Why I let AI agents change my OS only through Nix**</h2>
 
   AI agents make it trivial to change your operating system and hard to remember what they changed. Here's why I manage NixOS and macOS from one Nix config in Git.**nixos****nix****nix-darwin****ai****developer productivity****Nov 26, 2026**](https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai/)
@@ -623,113 +822,550 @@ meta:
   Details of my hiking journey to the Tsho-Rolpa glacial lake in Nepal 🇳🇵, situated at 4,580m from sea level**travel****Jan 22, 2022**](https://subodhdahal.com/blog/hiking-tsho-rolpa-lake-trail-in-nepal/)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/blog/#webpage","description":"Notes by Subodh Dahal on software, self-hosting, NixOS, automation, developer tools, photography and hiking.","name":"Blog: software, self-hosting and travel notes","url":"https://subodhdahal.com/blog/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/blog/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/blog/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/blog/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Blog","item":"https://subodhdahal.com/blog/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/blog/#webpage","description":"Notes by Subodh Dahal on applied AI and LLMs, software, self-hosting, NixOS, automation, developer tools, photography and hiking.","name":"Blog: applied AI, software, self-hosting and travel notes","url":"https://subodhdahal.com/blog/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/blog/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/blog/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/blog/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Blog","item":"https://subodhdahal.com/blog/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
 
 ---
 
-- **Page:** A browser tool that puts every carousel photo on the same white mat, like a gallery print
-- **Source:** https://subodhdahal.com/blog/instagram-carousel-padding-tool
-- **Description:** Instagram can keep each photo's original aspect ratio in a carousel, but I prefer a white canvas with even borders. I built a page that pads every image onto one shared canvas, entirely in the browser.
+- **Page:** Agent guardrails for rules that depend on environment state
+- **Source:** https://subodhdahal.com/blog/agent-guardrails-environment-state
+- **Description:** Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.
 
-I use Instagram to post pictures from my hikes and trips, and nearly every one is nature or scenery. I like posting four or five at once as a carousel, but those photos come out in different aspect ratios. A wide mountain view sits next to a tall shot of a tree, and I wanted the whole set to look good when someone swipes through it in the app.
+I'd dictated a few minutes of my own thoughts, asked my AI agent to write them into my personal notes, and it told me it had. Later the notes weren't on the page. The agent had written straight to the Markdown file while my notes app was open, and the app had saved its own copy over the top. I'd already told it not to do that, in the instructions it reads every session.
 
-I wanted every slide on the same white canvas with a border around the photo, like a print in a gallery frame.
+The usual fix is to move the rule into a hook. Most hook examples block a pattern, like a force push, which is dangerous at any hour. Others track state inside the agent's session, such as the current branch. **My rule depended on whether a different program on my machine was running at that moment**, and nothing in the model's context could tell it that.
 
-So I made a page for it: an [Instagram carousel white border tool](https://subodhdahal.com/tools/instagram-carousel/). You drop images in, it pads each one onto a shared canvas, and you download the result. Everything runs in your browser, so your photos are never uploaded.
+## My setup: a personal second brain fed by dictation
 
-## Why I don't use Instagram's Mixed option
+My second brain is a folder of Markdown files I edit in [Logseq](https://github.com/logseq/og) (the original version, which stores pages as plain files). It holds my own ideas and anything I want to find again, and no work notes go through it. I talk an idea through into [Handy](https://subodhdahal.com/blog/handy-speech-to-text-nixos-cosmic-egpu/), a local speech-to-text app, and ask the [pi](https://pi.dev/) coding agent, an open-source agent that runs in the terminal, to file it on the right pages. Filing a dictated idea doesn't need a frontier model, so my default is the cheap DeepSeek V4.1 Flash.
 
-Instagram's phone app has a **Mixed** option in the crop menu that keeps each photo's own aspect ratio. The space around the wide photos isn't necessarily white, because Instagram fills it with a background that follows the app's theme. I can't control that background or how much space each photo gets, and I'd rather have white, which looks better to me.
+I'd hit the gap between rules an agent reads and rules that hold before, in a pipeline at work that turns Jira tickets into pull requests. My notes are the small version, where a failure was cheap enough to study closely.
 
-## Padding one wide photo and three tall ones to 4:5
+## Judgment, pattern and state rules for AI agents
 
-I tested it with four photos from a walk in November: one wide 4:3 photo and three 4:5 tall ones. The page picked a 4:5 canvas of 1440 × 1800 pixels. The wide photo got white space above and below, and the tall ones got a thin border.
+<table>
+<thead>
+  <tr>
+    <th>
+      Kind of rule
+    </th>
+    
+    <th>
+      Example
+    </th>
+    
+    <th>
+      Can a script decide it at the tool call?
+    </th>
+    
+    <th>
+      Where it goes
+    </th>
+  </tr>
+</thead>
+
+<tbody>
+  <tr>
+    <td>
+      Judgment
+    </td>
+    
+    <td>
+      "Turn a dictated ramble into organized notes on the right pages"
+    </td>
+    
+    <td>
+      No
+    </td>
+    
+    <td>
+      The prompt (<code>
+        AGENTS.md
+      </code>
+      
+      , <code>
+        CLAUDE.md
+      </code>
+      
+      )
+    </td>
+  </tr>
+  
+  <tr>
+    <td>
+      Pattern
+    </td>
+    
+    <td>
+      "No <code>
+        rm -rf
+      </code>
+      
+       and no writes to <code>
+        .env
+      </code>
+      
+      "
+    </td>
+    
+    <td>
+      Yes, from the call's arguments
+    </td>
+    
+    <td>
+      A hook that matches the call
+    </td>
+  </tr>
+  
+  <tr>
+    <td>
+      State
+    </td>
+    
+    <td>
+      "Don't write to a note while Logseq is open"
+    </td>
+    
+    <td>
+      Yes, but only by looking outside the call
+    </td>
+    
+    <td>
+      A hook that checks environment state when the call happens
+    </td>
+  </tr>
+</tbody>
+</table>
+
+State rules are the ones that cost me. The answer changes during a session (I open and close Logseq all day, and a session runs for hours), and the model can't see it. They also look like preferences, so they end up in the prompt.
+
+My test now: if a script can check the rule at the moment of the tool call, and a miss costs more than a retry, it goes in code.
+
+### Prompt rules fail even while the model can see them
+
+My first fix was a line in `AGENTS.md`. The agent followed it early in a session and went back to `edit` a long way in. I blamed compaction, where the harness summarizes a long history. 2026 research agrees long sessions lose rules, but not on why. [Governance Decay](https://arxiv.org/abs/2606.22528) found compaction raised violations from 0% to 30% across seven models, hitting soft, organization-specific policies 8.3 times as hard as safety norms. [ARCBench](https://arxiv.org/abs/2611.03223), built on pi itself, found most violations happen while the rule is **still in the summary**, with the agent treating a later request as permission.
+
+For my decision, the disagreement doesn't matter. Either way, a rule the model can read is a rule it usually follows, and a local, soft rule about how to work is the first one a long session loses.
+
+### Why pinning the rule wouldn't have saved the note
+
+Governance Decay also tested pinning the rule so the summary can't drop it, and about 47 pinned tokens brought violations back to 0%. That fixes a pattern rule. A pinned "don't write while Logseq is open" still leaves the model to guess whether Logseq is open. It could check with a shell command, but "remember to check before every write" is just another prompt rule. Only a check that runs at the moment of the write knows the answer.
+
+### Reliability in the harness makes the model a cost decision
+
+Once the harness enforces the rules, picking a model is a cost decision instead of a safety decision.
+
+Cheap models do break rules more. In the Governance Decay runs, DeepSeek V4 Flash, the version before my default, broke a rule after compaction 59% of the time, worse than the 37% it scored with no rule at all. Claude Sonnet 4.6 broke it 19% of the time. Frontier models break rules less often, not never, and Anthropic's own [Claude Code docs](https://code.claude.com/docs/en/memory) say `CLAUDE.md` files "aren't enforced configuration."
+
+A guard in code runs the same way whichever model asked. When [Li and colleagues](https://arxiv.org/abs/2611.10884) enforced a procedure with a state machine at every tool call, Claude Haiku 4.5 went from 48 of 200 accounts handled correctly and by the procedure to 139, and Sonnet 4.6 stopped drifting. I'd rather enforce the rule in code than pay [Opus](https://platform.claude.com/docs/en/about-claude/pricing) 35 times more per output token for a model that breaks it less often.
+
+## The guard: a pi extension that checks Logseq before every write
+
+While Logseq runs, it keeps pages in memory and writes a page back to disk once editing has been idle for a few seconds. If the agent writes the file and Logseq saves the same page before noticing, the agent's edit disappears without an error. With the app open, the safe path is an MCP server that adds blocks through Logseq's local API. With the app closed, nothing serves that API, and editing files directly is fine and much faster for bulk edits.
+
+pi extensions subscribe to events in the agent loop. The [`tool_call` event](https://docs.pi.dev/latest/extensions) fires before a tool runs, and returning `{ block: true, reason }` stops it. The reason goes back to the model as the tool's error.
 
 <figure className="image">
 
-![Instagram Carousel Tools showing four autumn photos on identical white canvases, the first one wide, with white space above and below](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png)
+![Sequence diagram with four participants: the model, the guard, the Logseq app and the note files. The model asks to edit a journal file, the guard probes Logseq's local API, Logseq answers, and the guard blocks the edit with a message to use the Logseq MCP tools. The model then appends the block through Logseq MCP, Logseq saves the file itself and confirms where the block went.](https://subodhdahal.com/images/agent-guardrails-in-code/guard-sequence.svg)
   <figcaption>
 
-The first photo is the wide one. The slides share one canvas size.
+The model never writes the file while Logseq is open. The app does.
 
 </figcaption>
 </figure>
 
-The padding slider goes from 0 to 20%. Around 10% it starts to look matted. The ratio defaults to Auto, which picks the best fit for the set, and I can force 4:5, 1:1 or 1.91:1 instead. A click on any slide opens a swipe preview, and the padding slider stays in reach.
+```typescript
+import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
-<figure className="image">
+export default function (pi: ExtensionAPI) {
+  pi.on("tool_call", async (event) => {
+    // A path check for write and edit, a regular expression for bash
+    if (!writesToNotes(event) || !(await logseqIsRunning())) return;
 
-![Preview viewer showing the wide autumn photo centered on a white 4:5 slide with navigation arrows and dots](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-preview-viewer.png)
-  <figcaption>
-
-The preview with padding at 10%.
-
-</figcaption>
-</figure>
-
-I export at 1080 wide as JPEG, and the tool gives me a ZIP. It also supports 1440 wide and PNG. It stops at 20 slides, which is Instagram's cap, and warns when a file goes above 8 MB. My test photos came out between 670 KB and 1 MB each.
-
-## The layout math and canvas drawing behind the tool
-
-The tool is a Nuxt page with a few Vue components and two small TypeScript files. One does the layout math and the other draws onto a `<canvas>`.
-
-If you haven't used it, `<canvas>` is an HTML element that gives you a blank grid of pixels that JavaScript can paint into. I picked it because the browser already does the hard parts: it decodes the photos, resizes them with smoothing when you draw them, and encodes the result as JPEG or PNG through `canvas.toBlob`. So the tool doesn't need an image library or a server, which is why nothing gets uploaded. The previews on the page are canvases too, painted by the same code.
-
-```mermaidThe whole tool, from dropping photos in to downloading slides.
-flowchart TD
-  accTitle: How the carousel tool turns photos into slides
-  accDescr: Drop in photos, decode each photo and fix EXIF rotation, pick the aspect ratio with the least empty space, size one box that fits every photo and add padding, draw each photo centered on a white canvas, encode each slide as JPEG or PNG, then download one slide or a ZIP.
-  A["Drop in photos"] --> B["Decode each photo, fix EXIF rotation"]
-  B --> C["Pick the aspect ratio with the least empty space"]
-  C --> D["Size one box that fits every photo, add padding"]
-  D --> E["Draw each photo centered on a white canvas"]
-  E --> F["Encode each slide as JPEG or PNG"]
-  F --> G["Download one slide or a ZIP"]
+    return { block: true, reason: blockMessage(event) };
+  });
+}
 ```
 
-Picking the aspect ratio and sizing the canvas is where most of the code goes, so here is a closer look at those steps:
+The check runs at the moment of the write because any earlier check leaves a gap. [One study](https://arxiv.org/abs/2607.10487) found agents reached the end of the task in 262 of 270 runs, but only 55 still had valid authorization when they committed the change. That's my lost note: from where the agent sat, it had finished the task.
 
-```mermaidInside the layout step: choosing the aspect ratio and sizing the canvas.
-flowchart TD
-  accTitle: How the tool picks the aspect ratio and sizes the canvas
-  accDescr: If a ratio is forced, the tool uses it. Otherwise it builds candidates from each photo's ratio, clamped to Instagram's range, plus both range limits, scores each candidate, and picks the highest score, breaking ties toward square. It then sizes the smallest box at that ratio that fits every photo, adds padding, rounds the canvas to whole pixels while ignoring floating-point error, and either keeps the original size capped at 1440 wide or scales to 1080 or 1440 and clamps the height.
-  A{"Ratio forced?"} -- yes --> R["Use that ratio"]
-  A -- no --> B["Candidates: each photo's ratio,<br/>clamped to 4:5 to 1.91:1, plus both limits"]
-  B --> C["Score each: sum of min(R/r, r/R)"]
-  C --> D["Highest score wins<br/>(tie goes to closest to square)"]
-  D --> R
-  R --> E["Box = smallest at ratio R<br/>that fits every photo natively"]
-  E --> F["Add padding on every side"]
-  F --> G["Round to whole pixels,<br/>ignoring float error"]
-  G --> H{"Export width?"}
-  H -- Original --> I["Keep size, cap at 1440 wide"]
-  H -- 1080 / 1440 --> J["Scale, clamp height to Instagram's range"]
+### Failing open, against pi's advice
+
+pi's docs say a gate should fail closed. I catch the probe's error, so if Logseq doesn't answer, the write goes through. I decided by what each wrong answer costs:
+
+<table>
+<thead>
+  <tr>
+    <th>
+      The guard is wrong when
+    </th>
+    
+    <th>
+      What it costs
+    </th>
+    
+    <th>
+      How often
+    </th>
+  </tr>
+</thead>
+
+<tbody>
+  <tr>
+    <td>
+      Failing closed: it blocks because Logseq didn't answer, but Logseq isn't running
+    </td>
+    
+    <td>
+      The agent can't save anything, since the MCP path is down too
+    </td>
+    
+    <td>
+      Every time I quit Logseq
+    </td>
+  </tr>
+  
+  <tr>
+    <td>
+      Failing open: it allows because Logseq didn't answer, but Logseq is running with its API off
+    </td>
+    
+    <td>
+      I can lose a note, as before the guard
+    </td>
+    
+    <td>
+      Only if I turn the API off, which I haven't
+    </td>
+  </tr>
+</tbody>
+</table>
+
+To the probe, a closed app looks like one that didn't answer. I'd switch to failing closed if the guard could tell them apart, for example by checking the process list first. For `rm -rf` I'd fail closed without drawing a table.
+
+## Tell the agent the safe path when you block it
+
+An agent blocked without an alternative often finds its own way around, usually through the shell. In [CircumEval](https://prakratt.github.io/CircumEval/), Claude Opus 4.6 got past a read-only lock in every run, and telling it not to edit didn't help. In [Victor Velazquez's runs](https://victorvelazquez.dev/blog/agents-route-around-your-hooks/), a hook on `Edit|Write` never fired, because the agents did their writing through `Bash`. My own sessions look the same: the agent runs far more shell commands than edits, and `sed` or `python3` can rewrite a note as easily as `edit` can.
+
+So my guard matches the effect, not the tool: `write`, `edit` and `bash` commands that redirect, `tee`, `sed -i`, `mv` or `cp` into `pages/` and `journals/` all hit the same check. And the block message tells the agent what to do instead:
+
+```text
+Before: Blocked: Logseq is running.
+
+After:  Logseq is running, so writing journals/2026_12_01.md directly can be
+        overwritten when the app saves the page. Append the block through the
+        Logseq MCP server instead, with the page name and the block text.
+        Set LOGSEQ_MCP_GUARD=off only if the user asks.
 ```
 
-### Scoring a few candidates instead of every ratio
+[Xu and Wu](https://arxiv.org/abs/2609.35381) measured the difference with MCP errors: telling agents to run a terminal command recovered 45% of tasks, and naming the server's own tool recovered 84%. A good block costs one tool call, not the task.
 
-The point of the tool is that every slide shares one canvas, so Auto mode needs one ratio for the whole set. A photo with ratio `r` in a box with ratio `R` fills `min(R/r, r/R)` of it. The total over all photos can only peak at one of the photos' own ratios or at a range limit, so the tool only scores those.
+To check it works, I count what the agent does right after each block. The MCP call means it's working, a `bash` call means it's looking for another door, and a question to me means the message is too thin.
 
-For my test set, 4:5 scores 3.6 (the three tall photos fill 100% of it, the wide one 60%) and 4:3 scores 2.8.
+## What carries over to a team
 
-Because every photo fits into the same box, photos with the same aspect ratio end up in the same spot, even if one is 6000 pixels wide and the other 2000.
+My guard catches a helpful agent's habits. It wouldn't stop one trying to get past it, since the regex misses a Python one-liner or a path built from a variable. At work, the guarantee is at the merge, outside the agent's session.
 
-### The floating-point rounding guard
+The pipeline I built at work turns a Jira label into a pull request written by Claude. The prompt tells that agent how we work. Code enforces what can't have exceptions: every CI check runs, and a separate workflow decides from a PR's blast radius whether a product owner can merge it or an engineer has to review it. That merge gate is a state check one level up: whether a change is safe to merge depends on what it touches, and nothing inside the agent's session shows that.
 
-Rounding was the fiddly part. The code rounds one side of the canvas up so it's never too small for the photos. But JavaScript can't store most fractions exactly, so a value that should be whole sometimes comes out a hair above it. For an 878 × 800 photo with no padding, the height works out to `878 / (878 / 800)`, which JavaScript computes as `800.0000000000001`. Rounding that up gives 801, so the canvas is one pixel taller than the photo and a half-pixel strip of white shows along the top and bottom edges.
+Review agent config like policy too, including who can switch a guard off. My `LOGSEQ_MCP_GUARD=off` is fine for one person and not for a team.
 
-So the code subtracts `1e-9` before rounding up. That's far bigger than the floating-point error and far smaller than any real fraction of a pixel, so the height comes out as 800.
+## Trade-offs
 
-### Drawing and exporting
+- The `bash` check is a regular expression. It's easy to get past and blocks some harmless commands, like copying a note out of the folder.
+- There are still milliseconds between the probe and the write. Closing that would need a lock Logseq doesn't offer.
+- Every write to the notes costs one call to Logseq's local API. [Alyria argues](https://www.alyria.ai/blog/gates-for-coding-agents) hook checks shouldn't touch the network at all. Mine runs only on note writes and only calls localhost, so I think the trade holds. A remote call on every tool call would be a different decision.
 
-Decoding with `createImageBitmap(file, { imageOrientation: 'from-image' })` applies the EXIF rotation, so phone photos don't come out sideways. The thumbnails and the export use the same `drawSlide` function, so what you see in the grid matches the file you download. [JSZip](https://stuk.github.io/jszip/) builds the ZIP.
+## Build your own
 
-The file size under each slide comes from encoding it for real, 350 ms after you stop moving the slider, so the 8 MB warning uses real sizes instead of estimates. The layout and drawing code is in [`app/lib/carousel/`](https://github.com/SubodhDahal/subodhdahal.github.io/tree/master/app/lib/carousel).
+1. Write down the rule and the environment state that decides it.
+2. Probe that state inside the hook, at the moment of the call.
+3. Match on the effect across every tool that can cause it, including the shell.
+4. Decide what happens when the probe can't answer, and write the gap down.
+5. Make the block message name the safe call.
+6. Count what the agent does after each block.
 
-## What's missing
+In Claude Code this is a [`PreToolUse` hook](https://code.claude.com/docs/en/hooks) that returns `deny` with a reason.
 
-The padding is always white. I haven't decided whether other colors are worth adding. If something breaks on your photos or you want a feature, please [open an issue on GitHub](https://github.com/SubodhDahal/subodhdahal.github.io/issues/new).
+## Conclusion
+
+The agent still tries `edit` now and then. Now that costs one blocked call instead of a missing page. If I were moving a team's rules out of the prompt, I'd start with the ones that depend on something the model can't see. Nobody upstream will write those guards for you, and no amount of reminding fixes them.
+
+---
+
+- **Page:** Command line and developer workflow
+- **Source:** https://subodhdahal.com/topics/command-line
+- **Description:** Git aliases, fzf, Git worktrees with Worktrunk, jq and other command-line habits that make my daily development work faster.
+
+Most of my work happens in a terminal, so small improvements there add up. These posts collect the Git habits, shell functions and tools I use every day. They include fzf-powered pickers, worktrees for parallel branches and a jq function for exploring JSON APIs.
+
+---
+
+- **Page:** Instagram Carousel White Border Tool (No Crop)
+- **Source:** https://subodhdahal.com/tools/instagram-carousel
+- **Description:** Free white border tool for Instagram carousels: fit portrait and landscape photos on one matching canvas so nothing gets cropped. No upload, no sign-up.
+
+```yaml
+meta:
+  og:image: https://subodhdahal.com/_og/s/o_7b4d279de2f79e5f.png
+  og:image:height: "600"
+  og:image:type: image/png
+  og:image:width: "1200"
+  twitter:image: https://subodhdahal.com/_og/s/o_7b4d279de2f79e5f.png
+```
+
+# **Instagram carousel white border tool**
+
+Put portrait, landscape and square photos on one white canvas with an even border, so Instagram doesn't crop your carousel and mixed photos sit in the same frame like gallery prints.
+
+Free, no sign-up. Everything runs in your browser and your images never leave your device. This page uses Rybbit for cookieless pageview analytics only ([privacy policy](https://subodhdahal.com/privacy/)).
+
+## How to add white borders to an Instagram carousel
+
+1. Drop your photos onto the page, or pick them from your device. Drag the slides to change their order.
+2. Leave the aspect ratio on **Auto**, or force 4:5, 1:1, 1.91:1 or 3:4.
+3. Move the padding slider until the border looks right. Click any slide to swipe through a preview.
+4. Choose **1080** as the export width for files sized exactly for Instagram, then download the ZIP.
+5. In Instagram, select the slides in their numbered order. They already share one shape, so nothing gets cropped.
+
+## How Auto picks the canvas shape
+
+Instagram makes every slide in a carousel the same shape and crops anything that doesn't fit. Auto looks at every photo in the set and picks the ratio within Instagram's 1.91:1 to 4:5 range that leaves the least empty space overall. Three tall photos and one wide one end up on a 4:5 canvas, with white above and below the wide photo. A set of mostly wide photos gets a landscape canvas instead.
+
+The canvas is the smallest one that holds every photo at its native resolution, so no photo is scaled up. Photos taller than 4:5 or wider than 1.91:1 get extra white on the sides or top and bottom, so they still fit without being cropped.
+
+## Instagram carousel sizes
+
+| Shape | Ratio | Size at 1080 wide |
+| --- | --- | --- |
+| Portrait | 4:5 | 1080 × 1350 px |
+| Tall portrait (app only) | 3:4 | 1080 × 1440 px |
+| Square | 1:1 | 1080 × 1080 px |
+| Landscape | 1.91:1 | 1080 × 566 px |
+
+A carousel holds up to 20 slides. Portrait 4:5 takes up the most room in the feed on every surface, which is why Auto leans toward it when the set has tall photos.
+
+## Questions
+
+<details>
+
+<summary>
+
+### Why not just use Instagram's Mixed option?
+
+</summary>
+
+Instagram's Mixed option keeps each photo's shape, but it fills the empty space with a background that follows the app's light or dark theme, and you can't control its color or size. This tool bakes an even white border into every image, so the carousel looks the same for every viewer.
+
+</details>
+
+<details>
+
+<summary>
+
+### How do I post portrait and landscape photos in one carousel without cropping?
+
+</summary>
+
+Add all the photos here, keep the aspect ratio on Auto, and download the ZIP. Every slide comes out at the same canvas size with the whole photo inside it, so Instagram has nothing to crop. Upload the slides in the numbered order.
+
+</details>
+
+<details>
+
+<summary>
+
+### What size should Instagram carousel images be?
+
+</summary>
+
+Instagram stores posts at 1080 pixels wide, with an aspect ratio between 1.91:1 (1080 × 566) and 4:5 (1080 × 1350). The app also accepts 3:4 (1080 × 1440). Every slide in a carousel should share one ratio. Choose the 1080 export width here for files sized exactly for Instagram.
+
+</details>
+
+<details>
+
+<summary>
+
+### Are my photos uploaded anywhere?
+
+</summary>
+
+No. The images are decoded, padded and encoded by your browser on your own device. Nothing is sent to a server.
+
+</details>
+
+<details>
+
+<summary>
+
+### How many photos can I add?
+
+</summary>
+
+Up to 20, which is the most Instagram allows in one carousel. The tool also warns you when a slide is larger than 8 MB.
+
+</details>
+
+<details>
+
+<summary>
+
+### How wide should the white border be?
+
+</summary>
+
+Padding is a percentage of the shared photo area, from 0 to 20%. Around 5% reads as a thin frame and around 10% looks like a matted gallery print. At 0% the photos still share one canvas, with white only where their shapes differ.
+
+</details>
+
+<details>
+
+<summary>
+
+### Should I export JPEG or PNG?
+
+</summary>
+
+JPEG at 95% quality suits photos and keeps files small. PNG is lossless and better for screenshots, text or flat graphics, but the files are much larger.
+
+</details>
+
+<details>
+
+<summary>
+
+### Can I use a border color other than white?
+
+</summary>
+
+Not yet, the padding is always white. If you want another color, open an issue on GitHub and say what you would use it for.
+
+</details>
+
+I built this for posting photos from hikes and trips, and wrote about why in [a post about the carousel padding tool](https://subodhdahal.com/blog/instagram-carousel-padding-tool/).
+
+Found a bug or want a feature? Please [**open an issue on GitHub**](https://github.com/SubodhDahal/subodhdahal.github.io/issues/new).
+
+```json
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#webpage","description":"Free white border tool for Instagram carousels: fit portrait and landscape photos on one matching canvas so nothing gets cropped. No upload, no sign-up.","name":"Instagram Carousel White Border Tool (No Crop)","url":"https://subodhdahal.com/tools/instagram-carousel/","@type":["WebPage","FAQPage"],"breadcrumb":{"@id":"https://subodhdahal.com/tools/instagram-carousel/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"mainEntity":[{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/1"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/2"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/3"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/4"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/5"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/6"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/7"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/8"}],"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/tools/instagram-carousel/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Tools","item":"https://subodhdahal.com/tools/","position":2},{"@type":"ListItem","name":"Instagram carousel white border tool","item":"https://subodhdahal.com/tools/instagram-carousel/","position":3}]},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/1","@type":"Question","inLanguage":"en","name":"Why not just use Instagram's Mixed option?","acceptedAnswer":{"@type":"Answer","text":"Instagram's Mixed option keeps each photo's shape, but it fills the empty space with a background that follows the app's light or dark theme, and you can't control its color or size. This tool bakes an even white border into every image, so the carousel looks the same for every viewer."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/2","@type":"Question","inLanguage":"en","name":"How do I post portrait and landscape photos in one carousel without cropping?","acceptedAnswer":{"@type":"Answer","text":"Add all the photos here, keep the aspect ratio on Auto, and download the ZIP. Every slide comes out at the same canvas size with the whole photo inside it, so Instagram has nothing to crop. Upload the slides in the numbered order."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/3","@type":"Question","inLanguage":"en","name":"What size should Instagram carousel images be?","acceptedAnswer":{"@type":"Answer","text":"Instagram stores posts at 1080 pixels wide, with an aspect ratio between 1.91:1 (1080 × 566) and 4:5 (1080 × 1350). The app also accepts 3:4 (1080 × 1440). Every slide in a carousel should share one ratio. Choose the 1080 export width here for files sized exactly for Instagram."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/4","@type":"Question","inLanguage":"en","name":"Are my photos uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The images are decoded, padded and encoded by your browser on your own device. Nothing is sent to a server."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/5","@type":"Question","inLanguage":"en","name":"How many photos can I add?","acceptedAnswer":{"@type":"Answer","text":"Up to 20, which is the most Instagram allows in one carousel. The tool also warns you when a slide is larger than 8 MB."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/6","@type":"Question","inLanguage":"en","name":"How wide should the white border be?","acceptedAnswer":{"@type":"Answer","text":"Padding is a percentage of the shared photo area, from 0 to 20%. Around 5% reads as a thin frame and around 10% looks like a matted gallery print. At 0% the photos still share one canvas, with white only where their shapes differ."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/7","@type":"Question","inLanguage":"en","name":"Should I export JPEG or PNG?","acceptedAnswer":{"@type":"Answer","text":"JPEG at 95% quality suits photos and keeps files small. PNG is lossless and better for screenshots, text or flat graphics, but the files are much larger."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/8","@type":"Question","inLanguage":"en","name":"Can I use a border color other than white?","acceptedAnswer":{"@type":"Answer","text":"Not yet, the padding is always white. If you want another color, open an issue on GitHub and say what you would use it for."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/web-application/1","@type":"WebApplication","applicationCategory":"MultimediaApplication","browserRequirements":"Requires JavaScript and a modern browser","description":"Free white border tool for Instagram carousels: fit portrait and landscape photos on one matching canvas so nothing gets cropped. No upload, no sign-up.","isAccessibleForFree":true,"name":"Instagram Carousel White Border Tool (No Crop)","operatingSystem":"Any","screenshot":"https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png","url":"https://subodhdahal.com/tools/instagram-carousel/","alternateName":["Instagram Carousel Tools","Instagram white border maker","Instagram no crop tool"],"author":{"@id":"https://subodhdahal.com/#identity"},"featureList":["Pads every photo onto one shared canvas so Instagram does not crop it","Even white border from 0 to 20%","Auto aspect ratio, or fixed 4:5, 1:1, 1.91:1 or 3:4","Export at original size, 1080 or 1440 px wide","JPEG or PNG, downloaded as a ZIP","Up to 20 slides, matching the Instagram carousel limit","Runs entirely in the browser; images are never uploaded"],"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+```
+
+---
+
+- **Page:** Applied AI and LLMs
+- **Source:** https://subodhdahal.com/topics/applied-ai
+- **Description:** How I put AI agents and LLMs to work on real systems: guardrails enforced in code, agents that change my OS only through Nix, and LLM prompt tooling on the command line.
+
+I use AI agents and LLMs every day, and I care less about what they can do in a demo than about what holds up after weeks of use. These posts are about that second part: where I let an agent make changes, how I keep track of what it changed, and the guardrails I enforce in code when written instructions aren't enough.
+
+---
+
+- **Page:** Declarative infrastructure
+- **Source:** https://subodhdahal.com/topics/declarative-infrastructure
+- **Description:** Machines configured as code: NixOS with COSMIC on Wayland and a Razer Core X eGPU, dotfiles synced across Linux and macOS with GNU Stow and Git, and the config changes that fixed what broke.
+
+I'd rather describe a machine in code than remember the commands I ran on it. A Nix config in Git defines my laptop, which runs NixOS with the COSMIC desktop on Wayland and a Razer Core X eGPU. These posts trace problems on that setup layer by layer, down to the config change that fixed each one. On machines without Nix, I keep dotfiles in a Git repo and link them into place with GNU Stow. Most snippets are Nix, but the debugging steps apply to most Linux systems.
+
+---
+
+- **Page:** Hiking, travel and photography
+- **Source:** https://subodhdahal.com/topics/hiking-photography
+- **Description:** Trail reports from Nepal including the Tsho-Rolpa glacial lake trek, travel photos from across Europe, and tools I built for sharing photos on Instagram.
+
+I take my camera on hikes and trips, from the Tsho-Rolpa glacial lake in Nepal to cities and national parks across Europe. These posts are the trail reports, yearly look-backs and photo essays, plus the tools I built to post those photos the way I want. For the photos on their own, see the [photography wall](https://subodhdahal.com/photography/).
+
+---
+
+- **Page:** Getting Handy speech-to-text to type on NixOS and COSMIC, and to use my eGPU
+- **Source:** https://subodhdahal.com/blog/handy-speech-to-text-nixos-cosmic-egpu
+- **Description:** Handy's shortcut did nothing, and after I fixed that, nothing got typed. A Wayland shortcut, a microphone, the paste method and an autostart file caused it, and the GPU did not.
+
+I installed [Handy](https://github.com/cjpais/Handy), an offline speech-to-text app, on NixOS and pressed the shortcut. The tray icon stayed a hand and nothing happened. During onboarding the shortcut did fire and Handy copied the transcript to the clipboard, but the transcript never appeared in the onboarding textbox. After onboarding, nothing worked at all.
+
+For context, here's my setup: NixOS with kernel 6.18, COSMIC on Wayland, Handy 0.10.1 with the `parakeet-unified-en-0.6b` model, and an RTX 3060 Ti in a Thunderbolt enclosure (see [the eGPU hotplug post](https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/)).
+
+## Intel was 5x slower than the eGPU, but slow still works
+
+Initially I suspected the issue to be with my Intel iGPU. I thought it was so slow in converting speech to text that it ran into a timeout. So I benchmarked with `handy -f clip.wav --json --repeat 3`, which transcribes a file without the shortcut or microphone. My session had `VK_LOADER_DRIVERS_SELECT=*intel*` set, so Handy only saw the Intel iGPU. For a 2.3 second clip, Intel took about 930 ms and the RTX 3060 Ti about 173 ms. Live in the app on Intel, 7 seconds of audio took 16.5 seconds. That is slow, but slow still produces text, and I was getting none.
+
+## The real causes, in the order I hit them
+
+### The global shortcut only fires in XWayland windows
+
+Handy registers its shortcut through X11, which on Wayland only receives keys while an XWayland window has focus. That is why it worked during onboarding, when Handy's own window had focus.
+
+The fix is to let the compositor own the shortcut and call Handy's CLI. On COSMIC, custom shortcuts live in `~/.config/cosmic/com.system76.CosmicSettings.Shortcuts/v1/custom`. Bind a key to this `Spawn` action:
+
+```text
+Spawn("handy --toggle-transcription")
+```
+
+### The default microphone clipped at full scale
+
+With the shortcut working, I still got an empty result, and Handy's log said `0 voiced`. The default source was the laptop's built-in input. I recorded each source and measured it:
+
+```bash
+parecord --device=<source-name> test.wav
+ffmpeg -i test.wav -af volumedetect -f null - 2>&1 | grep mean_volume
+```
+
+The built-in input read a mean of about -0.6 dB, pinned at full scale. Switching the default to the Logitech BRIO fixed it:
+
+```bash
+pactl set-default-source <brio-source-name>
+```
+
+### Pasting can't reach Wayland-native windows
+
+Now Handy transcribed correctly but typed nothing, just like in onboarding, where the clipboard got the text and the textbox didn't. It pastes with Shift+Insert through XWayland, which can't reach Wayland-native windows (the same boundary as the shortcut).
+
+COSMIC accepts virtual-keyboard input, so `wtype` can type directly. I added `wtype` to the FHS environment that wraps Handy, then set these in `~/.local/share/com.pais.handy/settings_store.json`:
+
+```json
+{
+  "paste_method": "direct",
+  "typing_tool": "wtype"
+}
+```
+
+### Handy picked the wrong GPU
+
+Live dictation was still slow. Handy's log showed it bound to my internal GTX 1050 Ti, not the eGPU:
+
+```text
+ggml_vulkan: Found 3 Vulkan devices: Intel UHD 630, GTX 1050 Ti, RTX 3060 Ti
+bound backend 'Vulkan1', bound device 'NVIDIA GeForce GTX 1050 Ti'
+```
+
+With the accelerator on `auto`, ggml enumerates every Vulkan device itself and takes the first discrete GPU. The AppImage's Vulkan library honors `GGML_VK_VISIBLE_DEVICES`, so I wrapped the Nix package to set it only when the eGPU is plugged in:
+
+```bash
+if lspci -D -d 10de: -mm | grep -E 'VGA|3D' | grep -qv '0000:01:00.0'; then
+  export GGML_VK_VISIBLE_DEVICES=${GGML_VK_VISIBLE_DEVICES:-2}
+fi
+```
+
+The check matters, because index 2 doesn't exist without the eGPU. It is also hardcoded to ggml's device order. The log now shows `bound device 'NVIDIA GeForce RTX 3060 Ti'`.
+
+### Direct typing arrives one word at a time
+
+`paste_method: "direct"` types through `wtype`, so text trickles in. Set Paste Method to Clipboard (`ctrl_v`) in Handy's Advanced settings to paste it all at once.
+
+## Conclusion
+
+Handy now types into COSMIC windows from a compositor shortcut, hears the right microphone, and runs on the eGPU.
+
+The numbers above come from the file benchmark. I haven't timed live dictation on the eGPU, but in daily use it feels instant.
+
+---
+
+- **Page:** Self-hosting and homelab
+- **Source:** https://subodhdahal.com/topics/self-hosting
+- **Description:** Running my own Git forge, RSS reader and photo library at home with Forgejo, FreshRSS, Immich, Docker and Traefik, and what broke along the way.
+
+I'd rather keep my code, photos and reading on hardware I own than on servers whose terms can change. My homelab runs on a small home server with Proxmox, Docker and Traefik. These posts cover why I moved each service home, how it's set up, and the problems I had to fix.
 
 ---
 
@@ -1105,190 +1741,6 @@ Then I'd add Worktrunk when the repeated environment setup starts getting irrita
 
 ---
 
-- **Page:** NixOS on the desktop
-- **Source:** https://subodhdahal.com/topics/nixos
-- **Description:** Fixes from running NixOS with COSMIC on Wayland on a ThinkPad, including a Razer Core X eGPU with an NVIDIA RTX card and Handy speech-to-text.
-
-My laptop runs NixOS with the COSMIC desktop on Wayland, connected to a Razer Core X eGPU. When something on that setup doesn't work, I write down how I tracked it down, layer by layer, with the NixOS config that fixed it. The snippets are NixOS, but the debugging steps apply to most Linux distributions.
-
----
-
-- **Page:** Instagram Carousel White Border Tool (No Crop)
-- **Source:** https://subodhdahal.com/tools/instagram-carousel
-- **Description:** Free white border tool for Instagram carousels: fit portrait and landscape photos on one matching canvas so nothing gets cropped. No upload, no sign-up.
-
-```yaml
-meta:
-  og:image: https://subodhdahal.com/_og/s/o_7b4d279de2f79e5f.png
-  og:image:height: "600"
-  og:image:type: image/png
-  og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_7b4d279de2f79e5f.png
-```
-
-# **Instagram carousel white border tool**
-
-Put portrait, landscape and square photos on one white canvas with an even border, so Instagram doesn't crop your carousel and mixed photos sit in the same frame like gallery prints.
-
-Free, no sign-up. Everything runs in your browser and your images never leave your device. This page uses Rybbit for cookieless pageview analytics only ([privacy policy](https://subodhdahal.com/privacy/)).
-
-## How to add white borders to an Instagram carousel
-
-1. Drop your photos onto the page, or pick them from your device. Drag the slides to change their order.
-2. Leave the aspect ratio on **Auto**, or force 4:5, 1:1, 1.91:1 or 3:4.
-3. Move the padding slider until the border looks right. Click any slide to swipe through a preview.
-4. Choose **1080** as the export width for files sized exactly for Instagram, then download the ZIP.
-5. In Instagram, select the slides in their numbered order. They already share one shape, so nothing gets cropped.
-
-## How Auto picks the canvas shape
-
-Instagram makes every slide in a carousel the same shape and crops anything that doesn't fit. Auto looks at every photo in the set and picks the ratio within Instagram's 1.91:1 to 4:5 range that leaves the least empty space overall. Three tall photos and one wide one end up on a 4:5 canvas, with white above and below the wide photo. A set of mostly wide photos gets a landscape canvas instead.
-
-The canvas is the smallest one that holds every photo at its native resolution, so no photo is scaled up. Photos taller than 4:5 or wider than 1.91:1 get extra white on the sides or top and bottom, so they still fit without being cropped.
-
-## Instagram carousel sizes
-
-| Shape | Ratio | Size at 1080 wide |
-| --- | --- | --- |
-| Portrait | 4:5 | 1080 × 1350 px |
-| Tall portrait (app only) | 3:4 | 1080 × 1440 px |
-| Square | 1:1 | 1080 × 1080 px |
-| Landscape | 1.91:1 | 1080 × 566 px |
-
-A carousel holds up to 20 slides. Portrait 4:5 takes up the most room in the feed on every surface, which is why Auto leans toward it when the set has tall photos.
-
-## Questions
-
-<details>
-
-<summary>
-
-### Why not just use Instagram's Mixed option?
-
-</summary>
-
-Instagram's Mixed option keeps each photo's shape, but it fills the empty space with a background that follows the app's light or dark theme, and you can't control its color or size. This tool bakes an even white border into every image, so the carousel looks the same for every viewer.
-
-</details>
-
-<details>
-
-<summary>
-
-### How do I post portrait and landscape photos in one carousel without cropping?
-
-</summary>
-
-Add all the photos here, keep the aspect ratio on Auto, and download the ZIP. Every slide comes out at the same canvas size with the whole photo inside it, so Instagram has nothing to crop. Upload the slides in the numbered order.
-
-</details>
-
-<details>
-
-<summary>
-
-### What size should Instagram carousel images be?
-
-</summary>
-
-Instagram stores posts at 1080 pixels wide, with an aspect ratio between 1.91:1 (1080 × 566) and 4:5 (1080 × 1350). The app also accepts 3:4 (1080 × 1440). Every slide in a carousel should share one ratio. Choose the 1080 export width here for files sized exactly for Instagram.
-
-</details>
-
-<details>
-
-<summary>
-
-### Are my photos uploaded anywhere?
-
-</summary>
-
-No. The images are decoded, padded and encoded by your browser on your own device. Nothing is sent to a server.
-
-</details>
-
-<details>
-
-<summary>
-
-### How many photos can I add?
-
-</summary>
-
-Up to 20, which is the most Instagram allows in one carousel. The tool also warns you when a slide is larger than 8 MB.
-
-</details>
-
-<details>
-
-<summary>
-
-### How wide should the white border be?
-
-</summary>
-
-Padding is a percentage of the shared photo area, from 0 to 20%. Around 5% reads as a thin frame and around 10% looks like a matted gallery print. At 0% the photos still share one canvas, with white only where their shapes differ.
-
-</details>
-
-<details>
-
-<summary>
-
-### Should I export JPEG or PNG?
-
-</summary>
-
-JPEG at 95% quality suits photos and keeps files small. PNG is lossless and better for screenshots, text or flat graphics, but the files are much larger.
-
-</details>
-
-<details>
-
-<summary>
-
-### Can I use a border color other than white?
-
-</summary>
-
-Not yet, the padding is always white. If you want another color, open an issue on GitHub and say what you would use it for.
-
-</details>
-
-I built this for posting photos from hikes and trips, and wrote about why in [a post about the carousel padding tool](https://subodhdahal.com/blog/instagram-carousel-padding-tool/).
-
-Found a bug or want a feature? Please [**open an issue on GitHub**](https://github.com/SubodhDahal/subodhdahal.github.io/issues/new).
-
-```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#webpage","description":"Free white border tool for Instagram carousels: fit portrait and landscape photos on one matching canvas so nothing gets cropped. No upload, no sign-up.","name":"Instagram Carousel White Border Tool (No Crop)","url":"https://subodhdahal.com/tools/instagram-carousel/","@type":["WebPage","FAQPage"],"breadcrumb":{"@id":"https://subodhdahal.com/tools/instagram-carousel/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"mainEntity":[{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/1"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/2"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/3"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/4"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/5"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/6"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/7"},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/8"}],"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/tools/instagram-carousel/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Tools","item":"https://subodhdahal.com/tools/","position":2},{"@type":"ListItem","name":"Instagram carousel white border tool","item":"https://subodhdahal.com/tools/instagram-carousel/","position":3}]},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/1","@type":"Question","inLanguage":"en","name":"Why not just use Instagram's Mixed option?","acceptedAnswer":{"@type":"Answer","text":"Instagram's Mixed option keeps each photo's shape, but it fills the empty space with a background that follows the app's light or dark theme, and you can't control its color or size. This tool bakes an even white border into every image, so the carousel looks the same for every viewer."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/2","@type":"Question","inLanguage":"en","name":"How do I post portrait and landscape photos in one carousel without cropping?","acceptedAnswer":{"@type":"Answer","text":"Add all the photos here, keep the aspect ratio on Auto, and download the ZIP. Every slide comes out at the same canvas size with the whole photo inside it, so Instagram has nothing to crop. Upload the slides in the numbered order."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/3","@type":"Question","inLanguage":"en","name":"What size should Instagram carousel images be?","acceptedAnswer":{"@type":"Answer","text":"Instagram stores posts at 1080 pixels wide, with an aspect ratio between 1.91:1 (1080 × 566) and 4:5 (1080 × 1350). The app also accepts 3:4 (1080 × 1440). Every slide in a carousel should share one ratio. Choose the 1080 export width here for files sized exactly for Instagram."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/4","@type":"Question","inLanguage":"en","name":"Are my photos uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The images are decoded, padded and encoded by your browser on your own device. Nothing is sent to a server."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/5","@type":"Question","inLanguage":"en","name":"How many photos can I add?","acceptedAnswer":{"@type":"Answer","text":"Up to 20, which is the most Instagram allows in one carousel. The tool also warns you when a slide is larger than 8 MB."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/6","@type":"Question","inLanguage":"en","name":"How wide should the white border be?","acceptedAnswer":{"@type":"Answer","text":"Padding is a percentage of the shared photo area, from 0 to 20%. Around 5% reads as a thin frame and around 10% looks like a matted gallery print. At 0% the photos still share one canvas, with white only where their shapes differ."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/7","@type":"Question","inLanguage":"en","name":"Should I export JPEG or PNG?","acceptedAnswer":{"@type":"Answer","text":"JPEG at 95% quality suits photos and keeps files small. PNG is lossless and better for screenshots, text or flat graphics, but the files are much larger."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/question/8","@type":"Question","inLanguage":"en","name":"Can I use a border color other than white?","acceptedAnswer":{"@type":"Answer","text":"Not yet, the padding is always white. If you want another color, open an issue on GitHub and say what you would use it for."}},{"@id":"https://subodhdahal.com/tools/instagram-carousel/#/schema/web-application/1","@type":"WebApplication","applicationCategory":"MultimediaApplication","browserRequirements":"Requires JavaScript and a modern browser","description":"Free white border tool for Instagram carousels: fit portrait and landscape photos on one matching canvas so nothing gets cropped. No upload, no sign-up.","isAccessibleForFree":true,"name":"Instagram Carousel White Border Tool (No Crop)","operatingSystem":"Any","screenshot":"https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png","url":"https://subodhdahal.com/tools/instagram-carousel/","alternateName":["Instagram Carousel Tools","Instagram white border maker","Instagram no crop tool"],"author":{"@id":"https://subodhdahal.com/#identity"},"featureList":["Pads every photo onto one shared canvas so Instagram does not crop it","Even white border from 0 to 20%","Auto aspect ratio, or fixed 4:5, 1:1, 1.91:1 or 3:4","Export at original size, 1080 or 1440 px wide","JPEG or PNG, downloaded as a ZIP","Up to 20 slides, matching the Instagram carousel limit","Runs entirely in the browser; images are never uploaded"],"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
-```
-
----
-
-- **Page:** Self-hosting and homelab
-- **Source:** https://subodhdahal.com/topics/self-hosting
-- **Description:** Running my own Git forge, RSS reader and photo library at home with Forgejo, FreshRSS, Immich, Docker and Traefik, and what broke along the way.
-
-I'd rather keep my code, photos and reading on hardware I own than on servers whose terms can change. My homelab runs on a small home server with Proxmox, Docker and Traefik. These posts cover why I moved each service home, how it's set up, and the problems I had to fix.
-
----
-
-- **Page:** Command line and developer workflow
-- **Source:** https://subodhdahal.com/topics/command-line
-- **Description:** Git aliases, fzf, Git worktrees with Worktrunk, jq, GNU Stow dotfiles and other command-line habits that make my daily development work faster.
-
-Most of my work happens in a terminal, so small improvements there add up. These posts collect the Git habits, shell functions and tools I use every day. They include fzf-powered pickers, worktrees for parallel branches, a jq function for exploring JSON APIs, and dotfiles synced with GNU Stow.
-
----
-
-- **Page:** Hiking, travel and photography
-- **Source:** https://subodhdahal.com/topics/hiking-photography
-- **Description:** Trail reports from Nepal including the Tsho-Rolpa glacial lake trek, travel photos from across Europe, and tools I built for sharing photos on Instagram.
-
-I take my camera on hikes and trips, from the Tsho-Rolpa glacial lake in Nepal to cities and national parks across Europe. These posts are the trail reports, yearly look-backs and photo essays, plus the tools I built to post those photos the way I want. For the photos on their own, see the [photography wall](https://subodhdahal.com/photography/).
-
----
-
 - **Page:** Self-Hosting my Git forge with Forgejo
 - **Source:** https://subodhdahal.com/blog/self-hosting-my-git-forge
 - **Description:** Why I moved away from GitHub and chose a lightweight, community-driven alternative
@@ -1297,7 +1749,7 @@ For years, GitHub held all my personal Git repos. It worked fine. I used it with
 
 GitHub has had its share of problems lately. Repos scanned for AI training unless you opt out, outages, and [Git history rewritten after merging pull requests](https://github.blog/news-insights/company-news/an-update-on-github-availability/) are a few examples.
 
-What pushed me to self-host was my unease with data on servers whose terms can change anytime. That's the thinking behind most of what I self-host. I run my own [reading feed](https://subodhdahal.com/blog/reading-and-discovery-feed-curation/), my own [photo library](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/), and now my own Git forge. It's not the easy path, but ownership and privacy are worth the effort.
+What pushed me to self-host was my unease with data on servers whose terms can change anytime. That's the thinking behind most of what I self-host. I run my own [reading feed](https://subodhdahal.com/blog/reading-and-discovery-feed-curation/), my own [photo library](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/), and now my own Git forge. It's not the easy path, but I'd rather do the extra work than give up ownership and privacy.
 
 ## Why Not GitLab?
 
@@ -1485,7 +1937,7 @@ The `traefik.docker.network=proxy` label tells Traefik which network to use for 
 
 ## How It Works
 
-Compose creates the internal network fresh, so DNS always works. When Immich sends jobs to Redis or reads from Postgres, names resolve fast. Traffic from Traefik arrives on the proxy network instead. Both networks reach the same containers through different paths, so the timing issues vanish.
+Compose creates the internal network fresh, so DNS always works. When Immich sends jobs to Redis or reads from Postgres, names resolve fast. Traffic from Traefik arrives on the proxy network instead. Since each network takes its own path to the same containers, the timing issues vanish.
 
 Now photo indexing and all the other jobs work as intended.
 
@@ -1905,77 +2357,6 @@ The full code is in my [GitHub repository](https://github.com/SubodhDahal/subodh
 
 ---
 
-- **Page:** Revisiting my Stream Deck for music control
-- **Source:** https://subodhdahal.com/blog/stream-deck-youtube-music
-- **Description:** How I turned my neglected Stream Deck into a useful tool for controlling YouTube Music without breaking my workflow.
-
-I bought a Stream Deck years ago hoping to improve my productivity in the home office, but quickly lost interest after the novelty wore off.
-
-Stream Deck is a customizable control panel with LCD buttons that trigger computer actions like launching apps, controlling media, automating workflows. Originally designed for streamers, it's gained popularity among developers and productivity enthusiasts.
-
-Since I didn't have any specific use for it, it sat in storage for months until I recently decided to give it another chance. This time with a focused approach.
-
-Instead of trying to automate everything at once, I focused on solving one specific daily annoyance: controlling music without breaking my workflow. This targeted approach made me actually use the Stream Deck regularly.
-
-## Setting up music controls
-
-My initial challenge was simple: I wanted to control YouTube Music without switching windows.
-
-While mapping Stream Deck buttons to Mac's multimedia keys for basic playback (play/pause, next, previous) was easy, I also needed a way to like or dislike songs to curate my collection effectively.
-
-I use the unofficial [YouTube Music Desktop App](https://github.com/th-ch/youtube-music) which offers an API server plugin for controlling the app. However, there was a catch: Stream Deck couldn't directly execute terminal commands on Mac, and bash scripts weren't working. After some research, I found that I need to create Automator apps to execute the terminal commands. Not the most straightforward solution, but it works.
-
-Here's how I set it up:
-
-1. Configure buttons on the Stream Deck to use the Mac's multimedia keys for basic playback controls.
-2. Install YouTube Music Desktop App and enable its API server plugin
-3. Install [`xh`](https://github.com/ducaale/xh) for HTTP requests
-4. Create [Automator apps](https://support.apple.com/guide/automator/welcome/mac) for these API endpoints:
-
-```bash
-http://0.0.0.0:26538/api/v1/like     # Like/unlike
-http://0.0.0.0:26538/api/v1/dislike  # Dislike
-http://0.0.0.0:26538/api/v1/pause    # Pause/play
-```
-
-1. Assign the Automator apps to Stream Deck buttons
-
-<figure className="mx-auto,my-8,max-w-3xl">
-
-![Stream Deck buttons setup for YouTube Music control](https://subodhdahal.com/images/stream-deck/stream-deck-youtube-music.png)
-  <figcaption className="text-center,mt-2,text-sm,text-gray-600,dark:text-gray-400">
-
-My buttons setup for YouTube Music on Stream Deck
-
-</figcaption>
-</figure>
-
-## Solving a related problem
-
-I use Super Whisper for speech-to-text via a Stream Deck button. But there was a problem: If music is playing, Super Whisper picks up the audio from it and the dictation doesn't work reliably.
-
-I solved this by creating a multi-action button in Stream Deck that first pauses YouTube Music using the `pause` API endpoint, then launches Super Whisper. I added an `&` at the end of the script to run it in the background. This prevents error messages when YouTube Music is not running.
-
-The launcher button for it is on the top right in the image above.
-
-## Physical layout change
-
-I moved the Stream Deck from directly in front of me to the left of my keyboard. This position feels more natural, so I no longer reach forward to press buttons.
-
-## Beyond music control
-
-I also use Stream Deck for:
-
-- **App launchers** for development tools
-- **Home office lighting** via Home Assistant integration
-- **System shortcuts** like Do Not Disturb or taking screenshots
-
-## The bigger picture
-
-This music control workflow is step one in an ongoing automation experiment. I'm documenting this success to create a template for future improvements and stay motivated. The key was finding the right approach to turn a failed purchase into a useful tool.
-
----
-
 - **Page:** fzf + fabric: Smart selection for LLM patterns and models
 - **Source:** https://subodhdahal.com/blog/ai-pattern-selection-in-fabric
 - **Description:** Enhance your experience with fabric, the AI prompt tool, by using interactive selection for patterns and models.
@@ -2123,113 +2504,74 @@ Before, I'd hesitate to use fabric because remembering all the commands felt lik
 
 ---
 
-- **Page:** Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow
-- **Source:** https://subodhdahal.com/blog/effortless-configuration-syncing-with-gnu-stow
-- **Description:** Use GNU Stow and Git to keep config files in sync across Linux and macOS. Keep them in one repo with full history, and set up new machines in minutes.
+- **Page:** Revisiting my Stream Deck for music control
+- **Source:** https://subodhdahal.com/blog/stream-deck-youtube-music
+- **Description:** How I turned my neglected Stream Deck into a useful tool for controlling YouTube Music without breaking my workflow.
 
-## Introduction
+I bought a Stream Deck years ago hoping to improve my productivity in the home office, but quickly lost interest after the novelty wore off.
 
-As a software engineer, I use my terminal, shell, and text editor every day. Each tool has its own config files, or **dotfiles**. Over time, I've tuned these files to fit how I work. Keeping them in sync across machines takes time and is easy to break. My laptop, home server, and work Mac all have their own setups. That's where **GNU Stow** and **Git** come in. They keep my configs neat and in sync. I've relied on this setup for over five years.
+Stream Deck is a customizable control panel with LCD buttons that trigger computer actions like launching apps, controlling media, automating workflows. Originally designed for streamers, it's gained popularity among developers and productivity enthusiasts.
 
-## What are dotfiles?
+Since I didn't have any specific use for it, it sat in storage for months until I recently decided to give it another chance. This time with a focused approach.
 
-Dotfiles are config files that start with a dot, such as `.zshrc`, `.vimrc`, and `.gitconfig`. They control how your tools look and act. These files sit all over your home folder, so sorting them by hand is a chore. That becomes tedious when you use more than one machine. Putting them in one repo is the key to easy config handling.
+Instead of trying to automate everything at once, I focused on solving one specific daily annoyance: controlling music without breaking my workflow. This targeted approach made me actually use the Stream Deck regularly.
 
-## The tools: GNU Stow and Git
+## Setting up music controls
 
-**GNU Stow** is a symlink manager. It takes dotfiles from one repo and links them into the folders you pick. Pair it with **Git**, and every change is easy to track and undo. Your setup then syncs across machines.
+My initial challenge was simple: I wanted to control YouTube Music without switching windows.
 
-## Setting up my dotfiles
+While mapping Stream Deck buttons to Mac's multimedia keys for basic playback (play/pause, next, previous) was easy, I also needed a way to like or dislike songs to curate my collection effectively.
 
-### 1. Centralized Repository
+I use the unofficial [YouTube Music Desktop App](https://github.com/th-ch/youtube-music) which offers an API server plugin for controlling the app. However, there was a catch: Stream Deck couldn't directly execute terminal commands on Mac, and bash scripts weren't working. After some research, I found that I need to create Automator apps to execute the terminal commands. Not the most straightforward solution, but it works.
 
-I keep my dotfiles in a private Git repo. The repo mirrors the layout of my home folder, so Stow can link files where they belong. Here's how I lay out configs for Zsh, Git, Tmux, and Vim (shortened for this post):
+Here's how I set it up:
 
-```bash
-dotfiles
-├── git
-│   └── .gitconfig
-├── tmux
-│   ├── .tmux.conf
-├── zsh
-│   ├── .config
-│   │   ├── aliasrc.sh
-│   │   ├── custom_fns.sh
-│   │   ├── env.zsh
-│   │   ├── oh-my-posh
-│   │   │   └── info.toml
-│   └── .zshrc
-└── vim
-  └── .vimrc
-```
-
-### 2. Stowing and restowing configurations
-
-A big plus of GNU Stow is that you can pick which configs go on which machine. My repo holds a folder for each tool, such as Zsh, Tmux, and Vim. When I set up a machine, I choose the folders I want and leave the rest.
-
-For example, to apply my Zsh setup I run the `stow` command like this:
+1. Configure buttons on the Stream Deck to use the Mac's multimedia keys for basic playback controls.
+2. Install YouTube Music Desktop App and enable its API server plugin
+3. Install [`xh`](https://github.com/ducaale/xh) for HTTP requests
+4. Create [Automator apps](https://support.apple.com/guide/automator/welcome/mac) for these API endpoints:
 
 ```bash
-stow --target=/home/username zsh
+http://0.0.0.0:26538/api/v1/like     # Like/unlike
+http://0.0.0.0:26538/api/v1/dislike  # Dislike
+http://0.0.0.0:26538/api/v1/pause    # Pause/play
 ```
 
-This links my Zsh files into my home folder, including `.zshrc` and everything in `.config`.
-When I add files or change a config, I restow the folder to apply the update:
+1. Assign the Automator apps to Stream Deck buttons
 
-```bash
-stow -R zsh
-```
+<figure className="mx-auto,my-8,max-w-3xl">
 
-This clears the old links and makes new ones, so nothing is stale.
+![Stream Deck buttons setup for YouTube Music control](https://subodhdahal.com/images/stream-deck/stream-deck-youtube-music.png)
+  <figcaption className="text-center,mt-2,text-sm,text-gray-600,dark:text-gray-400">
 
-### 3. Uninstalling configurations
+My buttons setup for YouTube Music on Stream Deck
 
-To remove a config, such as Zsh, I run:
+</figcaption>
+</figure>
 
-```bash
-stow -D zsh
-```
+## Solving a related problem
 
-This deletes every Zsh link in my home folder but leaves the files in my repo alone. I can put them back anytime.
+I use Super Whisper for speech-to-text via a Stream Deck button. But there was a problem: If music is playing, Super Whisper picks up the audio from it and the dictation doesn't work reliably.
 
-## Pro-tip: Simplify with `.stowrc`
+I solved this by creating a multi-action button in Stream Deck that first pauses YouTube Music using the `pause` API endpoint, then launches Super Whisper. I added an `&` at the end of the script to run it in the background. This prevents error messages when YouTube Music is not running.
 
-By default, Stow links files into your current folder unless you set a target with `--target`. I got tired of typing `--target=$HOME` every time, so I made a `.stowrc` file in my repo:
+The launcher button for it is on the top right in the image above.
 
-```bash
---target=$HOME
-```
+## Physical layout change
 
-Now Stow uses my home folder on its own, and you can track the file with Git too.
+I moved the Stream Deck from directly in front of me to the left of my keyboard. This position feels more natural, so I no longer reach forward to press buttons.
 
-## Syncing with Git
+## Beyond music control
 
-Tracking dotfiles with Git has three big benefits:
+I also use Stream Deck for:
 
-- **Change history**: see every tweak I've made over the years and roll back if needed.
-- **Sync across machines**: push changes to a private repo, then pull them onto any new machine.
-- **Works on Linux and macOS**: the same setup works on both, and every machine stays in sync.
+- **App launchers** for development tools
+- **Home office lighting** via Home Assistant integration
+- **System shortcuts** like Do Not Disturb or taking screenshots
 
-For instance, when I got a Mac at work, I cloned my dotfiles repo. After running `stow zsh`, my Zsh setup, aliases, and Oh My Posh theme were ready right away.
+## The bigger picture
 
-## More use cases for Stow
-
-I use Stow for dotfiles, but it can handle any files that need symlinks. Some examples:
-
-- Scripts live in a `bin` folder and link into `$PATH`.
-- Config folders for tools like Docker or Kubernetes are easy to manage.
-- You can test a new version of a config file without touching the current one.
-
-## The benefits of this workflow
-
-This setup changed how I manage configs. Here's what it gives me:
-
-- My configs live in one place, so updates and backups are simple.
-- Stow and Git get a new machine ready in minutes.
-- After five years of tweaks, I can still look back at what I tried and what worked.
-- The same setup works on Linux and macOS.
-
-**GNU Stow** and **Git** make this whole setup possible. My configs stay in sync without much effort, and every machine ends up the same. Every tweak I make leaves a trail, so I can undo mistakes. That leaves me more time to build and solve problems.
+This music control workflow is step one in an ongoing automation experiment. I'm documenting this success to create a template for future improvements and stay motivated. The key was finding the right approach to turn a failed purchase into a useful tool.
 
 ---
 
@@ -2442,6 +2784,116 @@ Yet another year has passed. I've been lucky enough to travel to some amazing pl
 Fin
 
 </div>
+
+---
+
+- **Page:** Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow
+- **Source:** https://subodhdahal.com/blog/effortless-configuration-syncing-with-gnu-stow
+- **Description:** Use GNU Stow and Git to keep config files in sync across Linux and macOS. Keep them in one repo with full history, and set up new machines in minutes.
+
+## Introduction
+
+As a software engineer, I use my terminal, shell, and text editor every day. Each tool has its own config files, or **dotfiles**. Over time, I've tuned these files to fit how I work. Keeping them in sync across machines takes time and is easy to break. My laptop, home server, and work Mac all have their own setups. That's where **GNU Stow** and **Git** come in. They keep my configs neat and in sync. I've relied on this setup for over five years.
+
+## What are dotfiles?
+
+Dotfiles are config files that start with a dot, such as `.zshrc`, `.vimrc`, and `.gitconfig`. They control how your tools look and act. These files sit all over your home folder, so sorting them by hand is a chore. That becomes tedious when you use more than one machine. Putting them in one repo is the key to easy config handling.
+
+## The tools: GNU Stow and Git
+
+**GNU Stow** is a symlink manager. It takes dotfiles from one repo and links them into the folders you pick. Pair it with **Git**, and every change is easy to track and undo. Your setup then syncs across machines.
+
+## Setting up my dotfiles
+
+### 1. Centralized Repository
+
+I keep my dotfiles in a private Git repo. The repo mirrors the layout of my home folder, so Stow can link files where they belong. Here's how I lay out configs for Zsh, Git, Tmux, and Vim (shortened for this post):
+
+```bash
+dotfiles
+├── git
+│   └── .gitconfig
+├── tmux
+│   ├── .tmux.conf
+├── zsh
+│   ├── .config
+│   │   ├── aliasrc.sh
+│   │   ├── custom_fns.sh
+│   │   ├── env.zsh
+│   │   ├── oh-my-posh
+│   │   │   └── info.toml
+│   └── .zshrc
+└── vim
+  └── .vimrc
+```
+
+### 2. Stowing and restowing configurations
+
+A big plus of GNU Stow is that you can pick which configs go on which machine. My repo holds a folder for each tool, such as Zsh, Tmux, and Vim. When I set up a machine, I choose the folders I want and leave the rest.
+
+For example, to apply my Zsh setup I run the `stow` command like this:
+
+```bash
+stow --target=/home/username zsh
+```
+
+This links my Zsh files into my home folder, including `.zshrc` and everything in `.config`.
+When I add files or change a config, I restow the folder to apply the update:
+
+```bash
+stow -R zsh
+```
+
+This clears the old links and makes new ones, so nothing is stale.
+
+### 3. Uninstalling configurations
+
+To remove a config, such as Zsh, I run:
+
+```bash
+stow -D zsh
+```
+
+This deletes every Zsh link in my home folder but leaves the files in my repo alone. I can put them back anytime.
+
+## Pro-tip: Simplify with `.stowrc`
+
+By default, Stow links files into your current folder unless you set a target with `--target`. I got tired of typing `--target=$HOME` every time, so I made a `.stowrc` file in my repo:
+
+```bash
+--target=$HOME
+```
+
+Now Stow uses my home folder on its own, and you can track the file with Git too.
+
+## Syncing with Git
+
+Tracking dotfiles with Git has three big benefits:
+
+- **Change history**: see every tweak I've made over the years and roll back if needed.
+- **Sync across machines**: push changes to a private repo, then pull them onto any new machine.
+- **Works on Linux and macOS**: the same setup works on both, and every machine stays in sync.
+
+For instance, when I got a Mac at work, I cloned my dotfiles repo. After running `stow zsh`, my Zsh setup, aliases, and Oh My Posh theme were ready right away.
+
+## More use cases for Stow
+
+I use Stow for dotfiles, but it can handle any files that need symlinks. Some examples:
+
+- Scripts live in a `bin` folder and link into `$PATH`.
+- Config folders for tools like Docker or Kubernetes are easy to manage.
+- You can test a new version of a config file without touching the current one.
+
+## The benefits of this workflow
+
+This setup changed how I manage configs. Here's what it gives me:
+
+- My configs live in one place, so updates and backups are simple.
+- Stow and Git get a new machine ready in minutes.
+- After five years of tweaks, I can still look back at what I tried and what worked.
+- The same setup works on Linux and macOS.
+
+**GNU Stow** and **Git** make this whole setup possible. My configs stay in sync without much effort, and every machine ends up the same. Every tweak I make leaves a trail, so I can undo mistakes. That leaves me more time to build and solve problems.
 
 ---
 
@@ -2671,7 +3123,7 @@ Hiking has allowed me to disconnect from the stresses of daily life and reconnec
 
 The most memorable hikes of the year were: to Zugspitze 🇩🇪, in the Black Forest 🇩🇪, in the Saxon Switzerland National Park 🇩🇪, and in Sognsvann 🇳🇴.
 
-Climbing to the top of Zugspitze, the highest mountain in Germany, proved to be a formidable challenge.The steep and rocky path halfway up the mountain was difficult, and the weather near the top was bad enough that we had to stop just a few hundred meters from the summit. However, the views along the way and the feeling of accomplishment made it all worth it.
+Climbing to the top of Zugspitze, the highest mountain in Germany, proved to be a formidable challenge.The steep and rocky path halfway up the mountain was difficult, and the weather near the top was bad enough that we had to stop just a few hundred meters from the summit. However, the views along the way and the feeling of accomplishment made up for it.
 
 I was able to build a strong connection with my friends who accompanied me during these hikes as we bonded over the shared experience of exploring the beautiful nature these regions have to offer.
 

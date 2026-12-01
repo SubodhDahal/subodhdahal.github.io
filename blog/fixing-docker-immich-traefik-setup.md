@@ -79,7 +79,7 @@ The `traefik.docker.network=proxy` label tells Traefik which network to use for 
 
 ## How It Works
 
-Compose creates the internal network fresh, so DNS always works. When Immich sends jobs to Redis or reads from Postgres, names resolve fast. Traffic from Traefik arrives on the proxy network instead. Both networks reach the same containers through different paths, so the timing issues vanish.
+Compose creates the internal network fresh, so DNS always works. When Immich sends jobs to Redis or reads from Postgres, names resolve fast. Traffic from Traefik arrives on the proxy network instead. Since each network takes its own path to the same containers, the timing issues vanish.
 
 Now photo indexing and all the other jobs work as intended.
 

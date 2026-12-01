@@ -1,17 +1,17 @@
 ---
-title: "Blog: software, self-hosting and travel notes · Subodh Dahal"
-description: "Notes by Subodh Dahal on software, self-hosting, NixOS, automation, developer tools, photography and hiking."
+title: "Blog: applied AI, software, self-hosting and travel notes"
+description: "Notes by Subodh Dahal on applied AI and LLMs, software, self-hosting, NixOS, automation, developer tools, photography and hiking."
 canonical_url: "https://subodhdahal.com/blog/"
 meta:
-  "og:description": "Notes by Subodh Dahal on software, self-hosting, NixOS, automation, developer tools, photography and hiking."
-  "og:image": "https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png"
+  "og:description": "Notes by Subodh Dahal on applied AI and LLMs, software, self-hosting, NixOS, automation, developer tools, photography and hiking."
+  "og:image": "https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png"
   "og:image:height": "600"
   "og:image:type": image/png
   "og:image:width": "1200"
-  "og:title": "Blog: software, self-hosting and travel notes"
-  "twitter:description": "Notes by Subodh Dahal on software, self-hosting, NixOS, automation, developer tools, photography and hiking."
-  "twitter:image": "https://subodhdahal.com/_og/s/o_7a8938987962a4d4.png"
-  "twitter:title": "Blog: software, self-hosting and travel notes"
+  "og:title": "Blog: applied AI, software, self-hosting and travel notes"
+  "twitter:description": "Notes by Subodh Dahal on applied AI and LLMs, software, self-hosting, NixOS, automation, developer tools, photography and hiking."
+  "twitter:image": "https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png"
+  "twitter:title": "Blog: applied AI, software, self-hosting and travel notes"
 ---
 
 > Index of every page on this site: [llms.txt](https://subodhdahal.com/llms.txt)
@@ -20,6 +20,9 @@ meta:
 
 *Notes on software, automation, and the tools I build with. *
 
+- [<h2>**Agent guardrails for rules that depend on environment state**</h2>
+
+  Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.**applied ai****developer productivity****automation****Dec 1, 2026**](https://subodhdahal.com/blog/agent-guardrails-environment-state/)
 - [<h2>**Why I let AI agents change my OS only through Nix**</h2>
 
   AI agents make it trivial to change your operating system and hard to remember what they changed. Here's why I manage NixOS and macOS from one Nix config in Git.**nixos****nix****nix-darwin****ai****developer productivity****Nov 26, 2026**](https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai/)
@@ -76,7 +79,7 @@ meta:
   Details of my hiking journey to the Tsho-Rolpa glacial lake in Nepal 🇳🇵, situated at 4,580m from sea level**travel****Jan 22, 2022**](https://subodhdahal.com/blog/hiking-tsho-rolpa-lake-trail-in-nepal/)
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart. He writes about software, self-hosting, NixOS, automation, photography and hiking in Nepal.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/blog/#webpage","description":"Notes by Subodh Dahal on software, self-hosting, NixOS, automation, developer tools, photography and hiking.","name":"Blog: software, self-hosting and travel notes","url":"https://subodhdahal.com/blog/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/blog/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/blog/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Software engineering","Automation","Self-hosting","NixOS","Photography"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"]},{"@id":"https://subodhdahal.com/blog/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Blog","item":"https://subodhdahal.com/blog/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/blog/#webpage","description":"Notes by Subodh Dahal on applied AI and LLMs, software, self-hosting, NixOS, automation, developer tools, photography and hiking.","name":"Blog: applied AI, software, self-hosting and travel notes","url":"https://subodhdahal.com/blog/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/blog/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/blog/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/blog/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Blog","item":"https://subodhdahal.com/blog/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
 
 ## Sitemap

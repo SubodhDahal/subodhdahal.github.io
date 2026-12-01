@@ -81,7 +81,7 @@ The check matters, because index 2 doesn't exist without the eGPU. It is also ha
 
 Handy now types into COSMIC windows from a compositor shortcut, hears the right microphone, and runs on the eGPU.
 
-I haven't timed live dictation on the eGPU, so the numbers above come from the file benchmark. In daily use it feels instant.
+The numbers above come from the file benchmark. I haven't timed live dictation on the eGPU, but in daily use it feels instant.
 
 ## Sitemap
 

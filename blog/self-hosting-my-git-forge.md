@@ -10,7 +10,7 @@ For years, GitHub held all my personal Git repos. It worked fine. I used it with
 
 GitHub has had its share of problems lately. Repos scanned for AI training unless you opt out, outages, and [Git history rewritten after merging pull requests](https://github.blog/news-insights/company-news/an-update-on-github-availability/) are a few examples.
 
-What pushed me to self-host was my unease with data on servers whose terms can change anytime. That's the thinking behind most of what I self-host. I run my own [reading feed](https://subodhdahal.com/blog/reading-and-discovery-feed-curation/), my own [photo library](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/), and now my own Git forge. It's not the easy path, but ownership and privacy are worth the effort.
+What pushed me to self-host was my unease with data on servers whose terms can change anytime. That's the thinking behind most of what I self-host. I run my own [reading feed](https://subodhdahal.com/blog/reading-and-discovery-feed-curation/), my own [photo library](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/), and now my own Git forge. It's not the easy path, but I'd rather do the extra work than give up ownership and privacy.
 
 ## Why Not GitLab?
 

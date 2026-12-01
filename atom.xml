@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://subodhdahal.com</id>
     <title>Subodh Dahal</title>
-    <updated>2026-11-26T12:51:23.284Z</updated>
+    <updated>2026-12-01T15:25:50.812Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Subodh Dahal</name>
@@ -12,6 +12,22 @@
     <link rel="self" href="https://subodhdahal.com/atom.xml"/>
     <subtitle>Personal website and blog of Subodh Dahal</subtitle>
     <rights>Copyright 2026 Subodh Dahal</rights>
+    <entry>
+        <title type="html"><![CDATA[Agent guardrails for rules that depend on environment state]]></title>
+        <id>https://subodhdahal.com/blog/agent-guardrails-environment-state/</id>
+        <link href="https://subodhdahal.com/blog/agent-guardrails-environment-state/"/>
+        <updated>2026-12-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.]]></summary>
+        <content type="html"><![CDATA[<p>Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.</p>
+<p><a href="https://subodhdahal.com/blog/agent-guardrails-environment-state/">Read the full post on subodhdahal.com →</a></p>]]></content>
+        <author>
+            <name>Subodh Dahal</name>
+            <uri>https://subodhdahal.com/</uri>
+        </author>
+        <category label="applied ai"/>
+        <category label="developer productivity"/>
+        <category label="automation"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Why I let AI agents change my OS only through Nix]]></title>
         <id>https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai/</id>

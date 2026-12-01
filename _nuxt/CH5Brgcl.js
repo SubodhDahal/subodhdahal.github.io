@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Nt as e,V as t,Zt as n,ct as r,lt as i,nt as a,q as o,r as s}from"#entry";a(),e();var c={props:{tags:{type:Array,default:()=>[]}}};function l(e,a,s,c,l,u){return r(!0),o(t,null,i(s.tags,e=>(r(),o(`span`,{key:e,class:`inline-block font-sans font-medium text-xs uppercase tracking-[0.06em] bg-secondary-100 dark:bg-secondary-700 text-secondary-600 dark:text-secondary-300 px-2 py-0.5 rounded mr-3`},n(e),1))),128)}var u=Object.assign(s(c,[[`render`,l]]),{__name:`ArticleTags`});export{u as t};

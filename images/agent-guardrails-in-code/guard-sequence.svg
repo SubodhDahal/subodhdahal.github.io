@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 640" width="680" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">How the Logseq guard turns a file edit into an API call</title>
+  <desc id="desc">The model asks pi to edit a journal file. Before the edit runs, the guard extension probes Logseq's local HTTP API. Logseq answers, so the guard blocks the edit and returns a reason that names the Logseq MCP tools. The model retries through the Logseq MCP server, and Logseq writes the file itself, so its file watcher never sees an outside change.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#BE123C"/>
+    </marker>
+    <style>
+      text { font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1F2937; }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .label { font-size: 18px; font-weight: 600; }
+      .msg { font-size: 15px; fill: #1F2937; }
+      .msg-rose { font-size: 15px; fill: #BE123C; font-weight: 600; }
+      .step { font-size: 13px; font-weight: 600; fill: #6B7280; }
+      .box { fill: #FFFFFF; stroke: #6B7280; stroke-width: 1.5; }
+      .rose { fill: #FFF1F3; stroke: #BE123C; stroke-width: 2; }
+      .life { stroke: #D1D5DB; stroke-width: 2; stroke-dasharray: 6 6; }
+      .line { stroke: #4B5563; stroke-width: 2; fill: none; }
+      .line-rose { stroke: #BE123C; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <!-- Background card so the figure reads the same in light and dark mode -->
+  <rect x="0" y="0" width="680" height="640" rx="16" fill="#FFFFFF"/>
+
+  <!-- Participants -->
+  <rect class="box" x="30" y="24" width="140" height="56" rx="10"/>
+  <text class="label" x="100" y="58" text-anchor="middle">Model</text>
+  <rect class="rose" x="200" y="24" width="140" height="56" rx="10"/>
+  <text class="label" x="270" y="58" text-anchor="middle">Guard</text>
+  <rect class="box" x="370" y="24" width="140" height="56" rx="10"/>
+  <text class="label" x="440" y="58" text-anchor="middle">Logseq app</text>
+  <rect class="box" x="540" y="24" width="120" height="56" rx="10"/>
+  <text class="label" x="600" y="58" text-anchor="middle">Note files</text>
+
+  <!-- Lifelines -->
+  <line class="life" x1="100" y1="80" x2="100" y2="572"/>
+  <line class="life" x1="270" y1="80" x2="270" y2="572"/>
+  <line class="life" x1="440" y1="80" x2="440" y2="572"/>
+  <line class="life" x1="600" y1="80" x2="600" y2="572"/>
+
+  <!-- 1. edit -->
+  <text class="step" x="30" y="122">1</text>
+  <text class="msg mono" x="110" y="122">edit journals/…md</text>
+  <line class="line" x1="100" y1="134" x2="266" y2="134" marker-end="url(#arrow)"/>
+
+  <!-- 2. probe -->
+  <text class="step" x="30" y="182">2</text>
+  <text class="msg" x="280" y="182">Probe local API</text>
+  <line class="line" x1="270" y1="194" x2="436" y2="194" marker-end="url(#arrow)"/>
+
+  <!-- 3. answer -->
+  <text class="step" x="30" y="242">3</text>
+  <text class="msg" x="330" y="242">200 OK</text>
+  <line class="line" x1="440" y1="254" x2="274" y2="254" marker-end="url(#arrow)"/>
+
+  <!-- 4. block -->
+  <text class="step" x="30" y="302">4</text>
+  <text class="msg-rose" x="118" y="302">Blocked: use the</text>
+  <text class="msg-rose" x="118" y="322">Logseq MCP tools</text>
+  <line class="line-rose" x1="270" y1="334" x2="104" y2="334" marker-end="url(#arrow-rose)"/>
+
+  <!-- 5. MCP call -->
+  <text class="step" x="30" y="402">5</text>
+  <text class="msg" x="118" y="402">Append block through Logseq MCP</text>
+  <line class="line" x1="100" y1="414" x2="436" y2="414" marker-end="url(#arrow)"/>
+
+  <!-- 6. app writes -->
+  <text class="step" x="30" y="472">6</text>
+  <text class="msg" x="450" y="472">Logseq saves</text>
+  <line class="line" x1="440" y1="484" x2="596" y2="484" marker-end="url(#arrow)"/>
+
+  <!-- 7. confirm -->
+  <text class="step" x="30" y="542">7</text>
+  <text class="msg" x="118" y="542">Block written, page and position</text>
+  <line class="line" x1="440" y1="554" x2="104" y2="554" marker-end="url(#arrow)"/>
+
+  <text class="step" x="30" y="604">If step 2 fails, Logseq is closed and the edit runs on the file.</text>
+</svg>

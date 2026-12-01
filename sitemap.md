@@ -3,12 +3,13 @@
 All pages in Markdown format.
 
 ## Root
-- [Subodh Dahal: software, self-hosting, automation and photography](https://subodhdahal.com/index.md)
+- [Subodh Dahal: engineering leader who still ships](https://subodhdahal.com/index.md)
 
 ## blog
-- [Blog: software, self-hosting and travel notes · Subodh Dahal](https://subodhdahal.com/blog.md)
+- [Blog: applied AI, software, self-hosting and travel notes](https://subodhdahal.com/blog.md)
 - [Looking back: My 2022 in review](https://subodhdahal.com/blog/2022-in-review.md)
 - [My 2023 travels: A visual journey](https://subodhdahal.com/blog/2023-travels-visual-journey.md)
+- [Agent guardrails for rules that depend on environment state](https://subodhdahal.com/blog/agent-guardrails-environment-state.md)
 - [fzf + fabric: Smart selection for LLM patterns and models](https://subodhdahal.com/blog/ai-pattern-selection-in-fabric.md)
 - [Why I let AI agents change my OS only through Nix](https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai.md)
 - [Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow](https://subodhdahal.com/blog/effortless-configuration-syncing-with-gnu-stow.md)
@@ -43,7 +44,11 @@ All pages in Markdown format.
 - [Instagram Carousel White Border Tool (No Crop)](https://subodhdahal.com/tools/instagram-carousel.md)
 
 ## topics
+- [Applied AI and LLMs](https://subodhdahal.com/topics/applied-ai.md)
 - [Command line and developer workflow](https://subodhdahal.com/topics/command-line.md)
+- [Declarative infrastructure](https://subodhdahal.com/topics/declarative-infrastructure.md)
 - [Hiking, travel and photography](https://subodhdahal.com/topics/hiking-photography.md)
-- [NixOS on the desktop](https://subodhdahal.com/topics/nixos.md)
 - [Self-hosting and homelab](https://subodhdahal.com/topics/self-hosting.md)
+
+## work
+- [Work: Subodh Dahal, engineering manager · Subodh Dahal](https://subodhdahal.com/work.md)
