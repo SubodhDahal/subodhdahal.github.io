@@ -93,8 +93,6 @@ export default defineNuxtConfig({
     "/404": { robots: false },
     // Keep the postal address out of search results.
     "/impressum/": { robots: false },
-    // Topic hub renamed from NixOS on the desktop; keep old links working.
-    "/topics/nixos/": { redirect: { to: "/topics/declarative-infrastructure/", statusCode: 301 } },
   },
 
   robots: {
@@ -167,7 +165,7 @@ export default defineNuxtConfig({
   nitro: {
     preset: "static", // Use static for GitHub Pages
     prerender: {
-      routes: ["/rss.xml", "/atom.xml", "/topics/nixos/"],
+      routes: ["/rss.xml", "/atom.xml"],
       // Nuxt queues static pages without the trailing slash ("/privacy") while
       // links use it ("/privacy/"). Both render to privacy/index.html at the
       // same time, and a shorter second write leaves the first one's tail
