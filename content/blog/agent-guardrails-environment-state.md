@@ -4,6 +4,7 @@ description: "Most AI agent guardrails block a pattern, like a force push. The r
 image: /images/agent-guardrails-in-code/cover.webp
 alt: "Illustration of a robot about to write in a notebook while a guard in a booth, watching an open notes app through a periscope, stops it and points to a slot on the app for its note card"
 postDate: 2026-12-01
+topic: applied-ai
 seo:
   title: "AI agent guardrails in code: state-dependent rules, fail-open checks and block messages"
 tags:

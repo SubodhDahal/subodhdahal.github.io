@@ -4,7 +4,7 @@ description: Enhance your experience with fabric, the AI prompt tool, by using i
 image:  /images/fabric-ai-pattern-selection.webp
 alt: AI Pattern Selection in Fabric
 postDate: 2025-05-24
-topic: command-line
+topic: applied-ai
 tags:
   - developer productivity
 ---

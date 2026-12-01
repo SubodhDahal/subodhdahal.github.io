@@ -32,8 +32,8 @@
 const { data: topics } = await useAsyncData('topics-nav', () =>
   queryCollection('topics').select('title', 'path', 'order').order('order', 'ASC').all(),
 )
-const title: string = 'Blog: software, self-hosting and travel notes'
-const description: string = 'Notes by Subodh Dahal on software, self-hosting, NixOS, automation, developer tools, photography and hiking.'
+const title: string = 'Blog: applied AI, software, self-hosting and travel notes'
+const description: string = 'Notes by Subodh Dahal on applied AI and LLMs, software, self-hosting, NixOS, automation, developer tools, photography and hiking.'
 const image: string = ''
 const path: string = '/blog/'
 useHead({

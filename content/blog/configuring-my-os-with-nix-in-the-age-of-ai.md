@@ -6,7 +6,7 @@ alt: "An orange robot arm writes a code diff on a sheet wired by cables to two l
 postDate: 2026-11-26
 seo:
   title: "Configuring NixOS and macOS with Nix and AI agents"
-topic: nixos
+topic: applied-ai
 tags:
   - nixos
   - nix
