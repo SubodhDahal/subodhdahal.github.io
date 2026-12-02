@@ -55,7 +55,7 @@
                     <TableOfContents :article="article" class="mt-1 pb-4" />
                 </details>
 
-                <article class="flex-1 max-w-3xl mx-auto lg:mx-0">
+                <article ref="articleEl" class="flex-1 max-w-3xl mx-auto lg:mx-0">
                     <ContentRenderer
                         v-if="article"
                         :value="article"
@@ -67,6 +67,9 @@
                     </ContentRenderer>
 
                     <BlogPrevNext :current-path="withTrailingSlash(path)" />
+                    <ClientOnly>
+                        <CitationPopover :root="articleEl" />
+                    </ClientOnly>
                 </article>
 
                 <aside class="hidden lg:block w-64 flex-shrink-0">
@@ -129,6 +132,9 @@ import type { BlogCollectionItem } from "@nuxt/content";
 import { watch } from "vue";
 import type { BlogPostPreview } from "~/types";
 import TableOfContents from "~/components/TableOfContents.vue";
+
+// Root for the citation popovers (superscript links to #ref-N)
+const articleEl = ref<HTMLElement | null>(null);
 
 // Fetch article data
 const article = ref<BlogCollectionItem | null>(null);
