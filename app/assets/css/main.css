@@ -501,37 +501,29 @@
     @apply text-primary-700 dark:text-primary-300;
   }
 
-  /* Prose text links use the same unified underline-grow motion as
-     .link-underline. The typography plugin's static border-bottom
+  /* Prose text links use the same underline-grow motion as
+     .link-underline, but drawn as a background gradient rather than an
+     absolutely positioned ::after. A wrapped inline link has no single
+     box to position against, so an ::after line covered only part of a
+     two-line link and none of a longer one. A background follows every
+     line, and on a wrapped link it sweeps across one line after another.
      Color comes from the .blog-page prose-a: utilities (rose) or
      the prose a's own color. */
   .prose a,
   .blog-page a {
-    position: relative;
     text-decoration: none !important;
-  }
-  .prose a::after,
-  .blog-page a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    height: 1px;
-    width: 100%;
-    background-color: currentColor;
-    transform: scaleX(0);
-    transform-origin: bottom right;
-    transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
-    pointer-events: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-position: 0 100%;
+    background-size: 0 1px;
+    background-repeat: no-repeat;
+    transition:
+      background-size 300ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 200ms;
   }
   .prose a:hover,
   .blog-page a:hover {
     text-decoration: none !important;
     background-color: transparent !important;
-  }
-  .prose a:hover::after,
-  .blog-page a:hover::after {
-    transform: scaleX(1);
-    transform-origin: bottom left;
+    background-size: 100% 1px;
   }
 }
