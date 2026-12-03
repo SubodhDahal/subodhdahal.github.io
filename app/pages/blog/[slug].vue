@@ -29,6 +29,13 @@
                         Part of
                         <NuxtLink :to="topicPath" class="font-medium text-primary-700 underline underline-offset-2 hover:text-primary-600 dark:text-primary-300 dark:hover:text-primary-200">{{ topic.title }}</NuxtLink>
                     </p>
+                    <SeriesNav
+                        v-if="showSeries"
+                        :series="article.series!"
+                        :parts="seriesParts"
+                        :current-path="article.path"
+                        class="mt-4"
+                    />
                 </div>
                 <div class="flex-1 mt-8 md:mt-0">
                     <nuxt-img
@@ -171,6 +178,21 @@ const { data: topic } = await useAsyncData(`topic-of-${uniqueKey}`, () =>
     ? queryCollection("topics").path(`/topics/${article.value.topic}`).first()
     : Promise.resolve(null),
 );
+// Other parts of the same series (`series` front matter), in part order.
+// Drafts are excluded from production builds, so an unpublished part simply
+// doesn't show up, and the box hides itself until two parts are live.
+const { data: seriesData } = await useAsyncData(`series-of-${uniqueKey}`, () =>
+  article.value?.series
+    ? queryCollection("blog")
+        .where("series", "=", article.value.series)
+        .select("path", "title", "seriesPart", "seriesLabel")
+        .order("seriesPart", "ASC")
+        .all()
+    : Promise.resolve([]),
+);
+const seriesParts = computed(() => seriesData.value ?? []);
+const showSeries = computed(() => !!article.value?.series && seriesParts.value.length > 1);
+
 const topicPath = computed(() => (article.value?.topic ? `/topics/${article.value.topic}/` : ""));
 
 // Format date helper

@@ -2,7 +2,7 @@ import type { ContentNavigationItem, BlogCollectionItem } from '@nuxt/content'
 
 export type Sections = 'blog'
 
-export type BlogPostPreview = Pick<BlogCollectionItem, "title" | "postDate" | "description" | "url" | "tags" | "path" | "topic">
+export type BlogPostPreview = Pick<BlogCollectionItem, "title" | "postDate" | "description" | "url" | "tags" | "path" | "topic" | "series" | "seriesPart">
 
 export interface PaginationResult {
   articles: BlogPostPreview[]

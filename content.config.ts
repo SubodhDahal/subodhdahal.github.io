@@ -40,6 +40,13 @@ export default defineContentConfig({
         tags: z.array(z.string()),
         // Slug of a content/topics/*.md hub; groups posts into clusters.
         topic: z.string().optional(),
+        // Posts that belong together, such as a results post and its method
+        // post. Posts with the same `series` name get a "Post n of m" box in
+        // the header; `seriesPart` orders them and `seriesLabel` is the short
+        // name shown in that box (falls back to the title).
+        series: z.string().optional(),
+        seriesPart: z.number().int().optional(),
+        seriesLabel: z.string().optional(),
         published: z.boolean().optional(),
         seo: z.object({
           title: z.string().optional(),
