@@ -17,7 +17,7 @@ export function useArticles(options: UseArticlesOptions = {}) {
     try {
       const { data } = await useAsyncData(`articles-${quantity}`, () =>
         queryCollection("blog")
-           .select("title", "description", "tags", "postDate", "path", "url", "topic")
+           .select("title", "description", "tags", "postDate", "path", "url", "topic", "series", "seriesPart")
           .order("postDate", "DESC")
           .limit(quantity)
           .all(),

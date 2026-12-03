@@ -17,6 +17,24 @@ const { articles, isLoading, error, fetchArticles } = useArticles({ quantity: pr
 // unawaited fetch hydrated against a different state.
 await fetchArticles();
 
+// Number of published posts per series, counted across the whole blog, so
+// "Post 1 of 2" stays right even when the other post falls outside this list.
+// A series with a single published post gets no label.
+const { data: seriesCounts } = await useAsyncData("series-counts", async () => {
+  const rows = await queryCollection("blog").where("series", "IS NOT NULL").select("series").all();
+  const counts: Record<string, number> = {};
+  for (const row of rows) {
+    if (row.series) counts[row.series] = (counts[row.series] ?? 0) + 1;
+  }
+  return counts;
+});
+
+function seriesLabel(article: { series?: string; seriesPart?: number }): string | null {
+  if (!article.series || !article.seriesPart) return null;
+  const total = seriesCounts.value?.[article.series] ?? 0;
+  return total > 1 ? `Post ${article.seriesPart} of ${total} · ${article.series}` : null;
+}
+
 function formatDate(date: string | Date): string {
   return new Date(date).toLocaleDateString("en-US", {
     month: "short",
@@ -49,6 +67,18 @@ function formatDate(date: string | Date): string {
         >
           <div class="flex justify-between items-start gap-4">
             <div class="flex-1 min-w-0">
+              <!-- Meta row: the date shows here on mobile only (desktop has it
+                   right-aligned), plus the series label when there is one.
+                   The row hides on desktop when it would be empty. -->
+              <p
+                v-if="article.postDate || seriesLabel(article)"
+                class="font-sans font-medium text-xs uppercase tracking-[0.06em] text-secondary-500 dark:text-secondary-400 mb-1"
+                :class="seriesLabel(article) ? '' : 'sm:hidden'"
+              >
+                <time v-if="article.postDate" class="sm:hidden">{{ formatDate(article.postDate) }}</time>
+                <span v-if="article.postDate && seriesLabel(article)" class="sm:hidden" aria-hidden="true"> · </span>
+                <span v-if="seriesLabel(article)">{{ seriesLabel(article) }}</span>
+              </p>
               <h2 class="text-lg font-semibold text-secondary-700 dark:text-secondary-200 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-150">
                 {{ article.title }}
               </h2>
