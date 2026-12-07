@@ -237,3 +237,15 @@ Zaides
 Fogg
 Salle
 Alyria
+
+# ------------------------------------------------------------------
+# NLP / PII redaction (german-name-redaction-benchmark post)
+# ------------------------------------------------------------------
+Syntriq
+Piiranha
+Fastino
+argmax
+Viterbi
+IBANs
+NER
+resamples
