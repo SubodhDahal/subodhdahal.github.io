@@ -20,7 +20,9 @@ export default defineConfig({
     },
   },
   webServer: {
-    command: `npm run dev -- --port ${PORT}`,
+    // Call nuxt directly: the `dev` script's bare `--host` would swallow the
+    // appended `--port` and leave the port number read as the project dir.
+    command: `npx nuxt dev --port ${PORT}`,
     // Wait for the port only; global-setup waits for the page (see the note there).
     port: PORT,
     reuseExistingServer: true,
