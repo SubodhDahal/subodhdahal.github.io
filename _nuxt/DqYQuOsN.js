@@ -1,0 +1,1 @@
+import{K as e,Y as t,ft as n,it as r,r as i,ut as a}from"#entry";r();var o={},s={class:`prose-table-scroll`};function c(r,i){return a(),t(`div`,s,[e(`table`,null,[n(r.$slots,`default`)])])}var l=Object.assign(i(o,[[`render`,c]]),{__name:`ProseTable`});export{l as default};

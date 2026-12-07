@@ -77,9 +77,13 @@ From Bhaktapur·Based in Stuttgart
 
 ## **Recent writing **
 
+- [
+
+  Post 2 of 2 · German name redaction benchmark<h2>**How I benchmarked name redaction in German text: models, data, scoring and detailed results**</h2>**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark-method/)
+- [
+
+  Post 1 of 2 · German name redaction benchmark<h2>**Keeping names in German text out of LLM prompts: an independent test of 14 open models, and the pair I'd run**</h2>**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark/)
 - [<h2>**Agent guardrails for rules that depend on environment state**</h2>**applied ai****developer productivity****automation****Dec 1, 2026**](https://subodhdahal.com/blog/agent-guardrails-environment-state/)
-- [<h2>**Why I let AI agents change my OS only through Nix**</h2>**nixos****nix****nix-darwin****ai****developer productivity****Nov 26, 2026**](https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai/)
-- [<h2>**A browser tool that puts every carousel photo on the same white mat, like a gallery print**</h2>**tools****instagram****photography****Nov 25, 2026**](https://subodhdahal.com/blog/instagram-carousel-padding-tool/)
 
 [All articles →](https://subodhdahal.com/blog/)
 

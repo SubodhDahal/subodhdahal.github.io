@@ -20,6 +20,16 @@ meta:
 
 *Notes on software, automation, and the tools I build with. *
 
+- [
+
+  Post 2 of 2 · German name redaction benchmark<h2>**How I benchmarked name redaction in German text: models, data, scoring and detailed results**</h2>
+
+  The method and detailed results behind my German name redaction benchmark: which 14 models and five datasets I used, how I scored a name as leaked, the full tables, what tuning one model bought, and where the numbers stop being reliable.**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark-method/)
+- [
+
+  Post 1 of 2 · German name redaction benchmark<h2>**Keeping names in German text out of LLM prompts: an independent test of 14 open models, and the pair I'd run**</h2>
+
+  An independent test of 14 open PII and NER models on person names in German text, including vendor models on data their makers didn't tune for: which ones leak, which pair to run, what a staff list from HR adds, and how I'd roll the step out in front of an LLM.**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark/)
 - [<h2>**Agent guardrails for rules that depend on environment state**</h2>
 
   Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.**applied ai****developer productivity****automation****Dec 1, 2026**](https://subodhdahal.com/blog/agent-guardrails-environment-state/)

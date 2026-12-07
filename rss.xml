@@ -4,12 +4,42 @@
         <title>Subodh Dahal</title>
         <link>https://subodhdahal.com/</link>
         <description>Personal website and blog of Subodh Dahal</description>
-        <lastBuildDate>Tue, 01 Dec 2026 15:25:50 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 11:36:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Copyright 2026 Subodh Dahal</copyright>
         <atom:link href="https://subodhdahal.com/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[How I benchmarked name redaction in German text: models, data, scoring and detailed results]]></title>
+            <link>https://subodhdahal.com/blog/german-name-redaction-benchmark-method/</link>
+            <guid isPermaLink="false">https://subodhdahal.com/blog/german-name-redaction-benchmark-method/</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The method and detailed results behind my German name redaction benchmark: which 14 models and five datasets I used, how I scored a name as leaked, the full tables, what tuning one model bought, and where the numbers stop being reliable.]]></description>
+            <content:encoded><![CDATA[<p>The method and detailed results behind my German name redaction benchmark: which 14 models and five datasets I used, how I scored a name as leaked, the full tables, what tuning one model bought, and where the numbers stop being reliable.</p>
+<p><a href="https://subodhdahal.com/blog/german-name-redaction-benchmark-method/">Read the full post on subodhdahal.com →</a></p>]]></content:encoded>
+            <author>Subodh Dahal</author>
+            <category>applied ai</category>
+            <category>privacy</category>
+            <category>pii</category>
+            <category>ner</category>
+            <category>benchmark</category>
+        </item>
+        <item>
+            <title><![CDATA[Keeping names in German text out of LLM prompts: an independent test of 14 open models, and the pair I'd run]]></title>
+            <link>https://subodhdahal.com/blog/german-name-redaction-benchmark/</link>
+            <guid isPermaLink="false">https://subodhdahal.com/blog/german-name-redaction-benchmark/</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An independent test of 14 open PII and NER models on person names in German text, including vendor models on data their makers didn't tune for: which ones leak, which pair to run, what a staff list from HR adds, and how I'd roll the step out in front of an LLM.]]></description>
+            <content:encoded><![CDATA[<p>An independent test of 14 open PII and NER models on person names in German text, including vendor models on data their makers didn't tune for: which ones leak, which pair to run, what a staff list from HR adds, and how I'd roll the step out in front of an LLM.</p>
+<p><a href="https://subodhdahal.com/blog/german-name-redaction-benchmark/">Read the full post on subodhdahal.com →</a></p>]]></content:encoded>
+            <author>Subodh Dahal</author>
+            <category>applied ai</category>
+            <category>privacy</category>
+            <category>pii</category>
+            <category>ner</category>
+            <category>benchmark</category>
+        </item>
         <item>
             <title><![CDATA[Agent guardrails for rules that depend on environment state]]></title>
             <link>https://subodhdahal.com/blog/agent-guardrails-environment-state/</link>
