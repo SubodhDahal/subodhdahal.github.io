@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 600" width="680" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">A redaction step in front of a hosted LLM</title>
+  <desc id="desc">Inside the company, meeting notes, tickets and e-mail go through four steps. Step 1 finds the names locally with Flair and nobody-pii-de plus the staff list; this is the step the benchmark tests. Step 2 swaps each name for a numbered placeholder such as PERSON_1 and keeps the mapping table inside the company. Step 3 sends only the redacted text to the hosted LLM, which sees PERSON_1 but never the real name. Step 4 puts the real names back into the answer before the user sees it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/>
+    </marker>
+    <style>
+      text { font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1F2937; }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .label { font-size: 18px; font-weight: 600; }
+      .msg { font-size: 15px; fill: #1F2937; }
+      .msg-rose { font-size: 14px; fill: #BE123C; font-weight: 600; }
+      .step { font-size: 13px; font-weight: 600; fill: #6B7280; }
+      .box { fill: #FFFFFF; stroke: #6B7280; stroke-width: 1.5; }
+      .rose { fill: #FFF1F3; stroke: #BE123C; stroke-width: 2; }
+      .zone { fill: #F9FAFB; stroke: #9CA3AF; stroke-width: 1.5; stroke-dasharray: 8 6; }
+      .line { stroke: #4B5563; stroke-width: 2; fill: none; }
+      .line-dash { stroke: #4B5563; stroke-width: 2; fill: none; stroke-dasharray: 5 5; }
+    </style>
+  </defs>
+
+  <!-- Background card so the figure reads the same in light and dark mode -->
+  <rect x="0" y="0" width="680" height="600" rx="16" fill="#FFFFFF"/>
+
+  <!-- Company boundary -->
+  <rect class="zone" x="16" y="16" width="440" height="568" rx="12"/>
+  <text class="step" x="36" y="44">INSIDE THE COMPANY</text>
+
+  <!-- Source text -->
+  <rect class="box" x="40" y="60" width="392" height="52" rx="10"/>
+  <text class="msg" x="236" y="92" text-anchor="middle">Meeting notes, tickets, e-mail</text>
+  <line class="line" x1="236" y1="112" x2="236" y2="146" marker-end="url(#arrow)"/>
+
+  <!-- 1. Find the names -->
+  <rect class="rose" x="40" y="150" width="392" height="88" rx="10"/>
+  <text class="label" x="236" y="180" text-anchor="middle">1  Find the names</text>
+  <text class="msg" x="236" y="204" text-anchor="middle">Two models in a pair, plus the staff list</text>
+  <text class="msg-rose" x="236" y="226" text-anchor="middle">The step this benchmark tests</text>
+  <line class="line" x1="236" y1="238" x2="236" y2="268" marker-end="url(#arrow)"/>
+
+  <!-- 2. Placeholders -->
+  <rect class="box" x="40" y="272" width="392" height="72" rx="10"/>
+  <text class="label" x="236" y="302" text-anchor="middle">2  Swap names for placeholders</text>
+  <text class="msg mono" x="236" y="328" text-anchor="middle">Anna Müller → PERSON_1</text>
+
+  <!-- Mapping stays local -->
+  <line class="line-dash" x1="236" y1="344" x2="236" y2="390" marker-end="url(#arrow)"/>
+  <text class="step" x="250" y="372">mapping table stays here</text>
+
+  <!-- 4. Names back -->
+  <rect class="box" x="40" y="394" width="392" height="72" rx="10"/>
+  <text class="label" x="236" y="424" text-anchor="middle">4  Put the real names back</text>
+  <text class="msg mono" x="236" y="450" text-anchor="middle">PERSON_1 → Anna Müller</text>
+  <line class="line" x1="236" y1="466" x2="236" y2="500" marker-end="url(#arrow)"/>
+
+  <!-- Answer -->
+  <rect class="box" x="40" y="504" width="392" height="52" rx="10"/>
+  <text class="msg" x="236" y="536" text-anchor="middle">Answer for the user</text>
+
+  <!-- 3. Hosted LLM, outside the company -->
+  <rect class="box" x="488" y="282" width="172" height="136" rx="10"/>
+  <text class="label" x="574" y="320" text-anchor="middle">3  Hosted LLM</text>
+  <text class="msg" x="574" y="352" text-anchor="middle">Sees PERSON_1,</text>
+  <text class="msg" x="574" y="374" text-anchor="middle">never the name</text>
+
+  <!-- Redacted text out, answer back -->
+  <path class="line" d="M432 308 H472 V330 H484" marker-end="url(#arrow)"/>
+  <path class="line" d="M488 390 H472 V430 H436" marker-end="url(#arrow)"/>
+</svg>
