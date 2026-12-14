@@ -27,7 +27,7 @@
     "feed": "^6.0.0",
     "nuxt": "^4.7.1",
     "nuxt-og-image": "^7.0.7",
-    "satori": "^0.47.1",
+    "satori": "^0.64.3",
     "tailwindcss": "^4.3.5",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
