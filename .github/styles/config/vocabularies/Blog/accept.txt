@@ -249,3 +249,23 @@ Viterbi
 IBANs
 NER
 resamples
+
+# ------------------------------------------------------------------
+# Representation learning (platonic-representation-good-views post)
+# ------------------------------------------------------------------
+Balestriero
+LeCun
+Yann
+Cheung
+Isola
+Schnaus
+Bernwald
+Xin
+JEPA(s|'s)?
+CIDEr
+Flickr
+(?i)captioner(s|'s)?
+(?i)frisbee
+eigenmaps
+pretrained
+Bernwald's
