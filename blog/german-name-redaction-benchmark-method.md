@@ -28,7 +28,7 @@ I picked open models that run on-premise and either claim German support or are 
     </th>
     
     <th>
-      Licence
+      License
     </th>
     
     <th>
@@ -332,7 +332,7 @@ I picked open models that run on-premise and either claim German support or are 
 </tbody>
 </table>
 
-The Flair library is MIT-licensed, but the two Flair model cards state no licence of their own, and Flair lists both models in its [Flair 1.0 collection](https://huggingface.co/collections/flair/flair-10-all-classic-models-6ab4f54320e275364f404780). Flair marks that collection "Noncommercial use only". If you want to use them at work, check with the Flair team first. NVIDIA's model card says the model is ready for commercial use under its own licence.
+The Flair library is MIT-licensed, but the cards for the two Flair models state no license of their own, and Flair lists both models in its [Flair 1.0 collection](https://huggingface.co/collections/flair/flair-10-all-classic-models-6ab4f54320e275364f404780). Flair marks that collection "Noncommercial use only". If you want to use them at work, check with the Flair team first. NVIDIA's model card says the model is ready for commercial use under its own license.
 
 I pinned each Hugging Face model to a commit hash. If someone updates a model repo later, the numbers here don't change. For nobody-pii-de I pinned the revision its card names as the verified binary.
 
@@ -344,7 +344,7 @@ The GLiNER models are zero-shot<sup>
 
 </sup>
 
-: you hand them a list of labels and they find spans for each. I asked them for a realistic redaction label set (person, organization, address, email, phone), not just "person". If you only ask for people, a model has nowhere to put "Müller GmbH" except under person. Tarn GLiNER and nobody-pii-de get exactly the labels their makers fine-tuned them on: Tarn GLiNER its 19 prompts, nobody-pii-de its four (person, address, date of birth, organization). Tarn's card says other prompts fall back to the base model's behaviour.
+: you hand them a list of labels and they find spans for each. I asked them for a realistic redaction label set (person, organization, address, email, phone), not just "person". If you only ask for people, a model has nowhere to put "Müller GmbH" except under person. Tarn GLiNER and nobody-pii-de get exactly the labels their makers fine-tuned them on: Tarn GLiNER its 19 prompts, nobody-pii-de its four (person, address, date of birth, organization). Tarn's card says other prompts fall back to the base model's behavior.
 
 I fixed the label sets and thresholds before running anything and didn't tune them on test data. GLiNER thresholds sit at 0.5, the value the Fastino, NVIDIA, Tarn GLiNER and nobody-pii-de model cards use. Later I tried other label wordings, on a separate dev split only (see the tuning section below).
 
@@ -500,7 +500,7 @@ GermEval also tags words derived from names, such as "Goethes" used like an adje
 
 Tarn base, large and GLiNER have no known link to ai4privacy, and they still protect 98.3 to 98.8% of its names, ahead of every model without a warning. Next come GLiNER multi and nvidia-gliner at 94.4%, then Flair at 93.6%. Tarn large, which leaks half the names in real news, leaks 6 of 517 here. That fits what Syntriq shows: models trained on synthetic documents do well on synthetic text, whoever generated it.
 
-Public datasets tell you the average. I wanted to know where models break, so I built two small challenge sets where every text targets one known hard case. The German set has 17 slices: common-noun surnames, stacked titles, hyphenated names and particles ("Hans-Peter von der Heide"), genitives, initials, OCR errors, lowercase chat, international names, and negative slices where the same words appear with no person at all ("Der Koch hat heute frei").
+Public datasets tell you the average. I wanted to know where models break, so I built two small challenge sets, each text aimed at one known hard case. The German set has 17 slices: common-noun surnames, stacked titles, hyphenated names with particles ("Hans-Peter von der Heide"), genitives, initials, OCR errors, lowercase chat and international names, and negative slices where the same words appear with no person at all ("Der Koch hat heute frei").
 
 Names in German workplaces aren't only traditionally German ones. About a quarter of people in Germany have an immigration history<sup>
 
@@ -562,7 +562,7 @@ PER
 
 Annotation follows the same idea. Titles stay outside the name ("Herrn Dr. **Özdemir**"). Names inside e-mail addresses, company names and street names aren't person names here ("Müller GmbH", "Goethestraße"), because a redaction pipeline would catch them as other PII types.
 
-Every score comes with a 95% bootstrap confidence interval that resamples whole documents.
+Every score comes with a 95% confidence interval, bootstrapped by resampling whole documents.
 
 Overlapping intervals don't prove two models are equal, though. Hard names tend to trip up every model, and a test that compares both models name by name cancels that out, so it's much sharper. So I also compare each model with the best one on the same documents (a paired bootstrap, 10,000 samples) and count the names that only one of the two protects. I didn't correct the p-values for the number of comparisons, so I treat anything near 0.05 as a hint.
 
@@ -1266,7 +1266,7 @@ On GermEval, Flair + nobody-pii-de protects 57 names Flair leaks and loses none 
 
 *Overlap precision in percent / over-redaction per 1,000 characters.*
 
-The German challenge set has sentences about cooks, foxes and judges with no person in them. Flair + nobody-pii-de didn't flag any span there, where Flair + GLiNER multi flagged 7. On those negative slices, GLiNER2 alone flagged 10 spans, OpenMed 9 and GLiNER multi 7, while Flair, nobody-pii-de and `spaCy` flagged none.
+The German challenge set has sentences about cooks and judges with no person in them. Flair + nobody-pii-de didn't flag any span there, where Flair + GLiNER multi flagged 7. On those negative slices, GLiNER2 alone flagged 10 spans, OpenMed 9 and GLiNER multi 7, while Flair, nobody-pii-de and `spaCy` flagged none.
 
 Flair + nobody-pii-de is also the first pair that beats Flair alone on F2 (94.6 against 94.0 on GermEval). Every earlier pair lost to Flair on F2, because the leaks they saved didn't make up for the harmless words they masked.
 
@@ -2524,7 +2524,7 @@ Picking a pair after seeing test results fits the test data, so I chose pairs on
 
 The rule picked Flair + GLiNER multi again. Looking at this table, though, it leaks 3 fewer names than Flair + nobody-pii-de and masks four times as much harmless text. So I wrote a second rule after seeing it: the most precise pair within 3 leaks of the winner. That picked Flair + nobody-pii-de, and it's the pair the results post calls the best-scoring pair. **That second rule came after the dev results**, which is a looser standard than the first one, but no test number existed yet when I wrote it.
 
-For licences that allow commercial use, which rules out Flair, the fewest dev leaks went to GLiNER2 + Tarn base and GLiNER2 + nobody-pii-de, 15 each. I broke the tie on over-redaction, which picked GLiNER2 + nobody-pii-de, the commercial pair in the results post.
+For licenses that allow commercial use, which rules out Flair, the fewest dev leaks went to GLiNER2 + Tarn base and GLiNER2 + nobody-pii-de, 15 each. I broke the tie on over-redaction, which picked GLiNER2 + nobody-pii-de, the commercial pair in the results post.
 
 ## Tuning one model gets you less than adding a second
 
@@ -2661,14 +2661,14 @@ GLiNER multi was more fragile. Every wording I tried other than `person` ("perso
 ![Precision versus leak-free recall curves on GermEval as the confidence threshold changes, with a dot at each model's default threshold and a diamond for each of the five pairs](https://subodhdahal.com/images/german-name-redaction-benchmark/germeval-threshold-tradeoff.png)
   <figcaption>
 
-Threshold trade-off on GermEval. GLiNER2 can trade recall for precision, but its recall falls off fast once precision passes about 65%. The diamonds are the two-model pairs, which have no threshold of their own. Models outside the top eight by recall are grey, because the palette has eight colours.
+Threshold trade-off on GermEval. GLiNER2 can trade recall for precision, but its recall falls off fast once precision passes about 65%. The diamonds are the two-model pairs, which have no threshold of their own. Models outside the top eight by recall are gray, because the palette has eight colors.
 
 </figcaption>
 </figure>
 
 Each run stores the spans above a 0.1 score floor, so I can rescore at any threshold without rerunning a model. Of the zero-shot models, only nvidia-gliner gets to 90% precision on GermEval, and only by dropping recall to 81.6%. `spaCy` doesn't give confidence scores, so it's one dot.
 
-A product team usually starts from a target, such as "leak at most 1 name in 100", not from a threshold. So for each model I looked up the threshold that reaches 95, 98 and 99% leak-free recall with the highest precision. I picked those thresholds on the same data I scored, so treat them as a best case.
+A product team usually starts from a target, such as "leak at most 1 name in 100". So for each model I looked up the threshold that reaches 95, 98 and 99% leak-free recall with the highest precision. I picked those thresholds on the same data I scored, so treat them as a best case.
 
 On Syntriq, all four vendor models reach 99% on their own, and keep over 99% precision. They get there even with their thresholds raised, which says more about how close Syntriq is to their training data than about the threshold. Of the other models, only GLiNER2 reaches 98%, if I lower its threshold from 0.5 to 0.45, and keeps 88.8% precision. On GermEval, nothing reaches 98%, and no vendor model gets to 95% at any threshold. For 95%, you need one of the pairs or GLiNER2 at its lowest threshold, where its precision falls to 23%.
 
@@ -2684,7 +2684,7 @@ The [nobody-pii-de card](https://huggingface.co/naeyn/nobody-pii-de) shows the s
 
 One useful check: Syntriq's card puts GLiNER multi at 0.892 masked recall on its benchmark, across all PII types and counting any overlap as protected. My stricter names-only, every-character score for the same model on the same data is 87.8%. The numbers land within 1.4 points of each other, which suggests my adapter and scoring aren't off. Tarn's card reports a strict PERSON F1 of 0.990 to 0.992 on Syntriq, and my leak-free recall for the Tarn models there is 99.7 to 99.9%, so those agree too.
 
-**English-language redaction benchmarks score leaks too.** [Shadow's benchmark](https://getshadow.dev/benchmarks/), from a vendor, also ranks tools by leak rate across six tools and ten locales, and its German scenario shows every tool leaking 21% to 92% of values. Jack Senechal [tested local redaction on meeting transcripts](https://jacksenechal.com/2026/06/10/benchmarking-local-pii-redaction.html) with 21 English person mentions. Neither tests German names specifically or compares models name by name.
+**Benchmarks for English redaction score leaks too.** [Shadow's benchmark](https://getshadow.dev/benchmarks/), from a vendor, also ranks tools by leak rate across six tools and ten locales, and its German scenario shows every tool leaking 21% to 92% of values. Jack Senechal [tested local redaction on meeting transcripts](https://jacksenechal.com/2026/06/10/benchmarking-local-pii-redaction.html) with 21 English person mentions. Neither tests German names specifically or compares models name by name.
 
 **How to score anonymization.** The Text Anonymization Benchmark, or TAB<sup>
 
@@ -2752,19 +2752,19 @@ The challenge sets follow the idea behind CheckList<sup>
 
 </sup>
 
-: small test suites that each target one behaviour, with negative cases next to the positive ones.
+: small test suites that each target one behavior, with negative cases next to the positive ones.
 
 ## Limitations
 
-- **No one has peer-reviewed it.** Claude Opus 5.5 wrote the code under my direction, and the method and results haven't had an outside review.
-- **I reviewed the challenge sets myself, with B2-level German.** Claude Opus 5.5 generated them, and no native speaker has checked them yet.
-- **Most data is synthetic.** Syntriq, ai4privacy and both challenge sets are synthetic. GermEval is real but isn't business text.
+- **Peer review:** None yet. Claude Opus 5.5 wrote the code under my direction. Nobody outside has reviewed the method or the results.
+- **Challenge sets:** I reviewed them myself, with B2-level German. Claude Opus 5.5 generated them, and no native speaker has checked them yet.
+- **Synthetic data:** Syntriq, ai4privacy and both challenge sets are synthetic. GermEval is real but isn't business text.
 - **Decoding.** OpenAI, OpenMed, Piiranha and the two Tarn token classifiers use plain argmax decoding, which may understate them slightly. For Tarn large I checked the misses against the model card's own pipeline, and it missed the same names.
-- **Vendor models run as bare models.** nobody-pii-de's card reports its numbers for the full pipeline around the model, which adds rules and fixes name boundaries. I scored only the model, the way it plugs into a GLiNER-based setup.
-- **Not every vendor model is in.** InnoGE's deckname has no public weights, so I couldn't test it.
-- **Labels and thresholds follow the model cards.** I tried other GLiNER label wordings on the GermEval dev split only, and none met the rule I set in advance.
-- **The dev split is news text.** I made the label and pair choices on GermEval sentences, and they may not carry over to business mail.
-- **The name-origin check is small.** The international slices have 13 names per set, too few to compare groups. Published studies found that NER and PII models miss names from minority backgrounds more often than majority names<sup>
+- **Vendor models:** I ran them as bare models. nobody-pii-de's card reports its numbers for the full pipeline around the model, which adds rules and fixes name boundaries. I scored only the model, the way it plugs into a GLiNER-based setup.
+- **Vendor coverage:** InnoGE's deckname has no public weights, so I couldn't test it.
+- **Labels and thresholds:** They follow the model cards. I tried other GLiNER label wordings on the GermEval dev split only, and none met the rule I set in advance.
+- **Dev split:** News text. I made the label and pair choices on GermEval sentences, and they may not carry over to business mail.
+- **Name-origin check:** Small. The international slices have 13 names per set, too few to compare groups. Published studies found that NER and PII models miss names from minority backgrounds more often than majority names<sup>
 
 [16](#ref-16),[17](#ref-17)
 
@@ -2773,10 +2773,10 @@ The challenge sets follow the idea behind CheckList<sup>
 , and a name-swap test with the same sentences and names from different backgrounds would show whether that holds for these models.
 - **Names only.** A model that misses names may still find IBANs reliably. I didn't measure that.
 - **Speed is single-document latency** on one machine. Batched throughput will look different, and I derived the pair timings from the members' runs.
-- **Per-person recall groups mentions by name.** It can't tell apart two people with the same name, and it doesn't link mentions across documents.
-- **I simulated the staff list from the gold names.** It knows each person by their longest mention, including some nicknames a real staff list wouldn't store, and I fixed two matcher gaps after seeing what it missed. Syntriq repeats names a lot, which inflates the gain there.
+- **Per-person recall:** It groups mentions by name. It can't tell apart two people with the same name, and it doesn't link mentions across documents.
+- **Staff list:** I simulated it from the gold names. It knows each person by their longest mention, including some nicknames a real staff list wouldn't store, and I fixed two matcher gaps after seeing what it missed. Syntriq repeats names a lot, which inflates the gain there.
 - **I picked the recall-target thresholds on the test data**, so they're a best case.
-- **I picked two of the five pairs after seeing results.** GLiNER2 + Flair and GLiNER2 + nvidia-gliner came from the single-model ranking, so their numbers are a little optimistic. I chose the other three on the dev split before I saw their test numbers: Flair + GLiNER multi by the rule fixed in advance, and Flair + nobody-pii-de (the best-scoring pair) and GLiNER2 + nobody-pii-de (the commercial pair) by rules I wrote after seeing the dev table.
+- **Pair selection:** I picked two of the five pairs after seeing results. GLiNER2 + Flair and GLiNER2 + nvidia-gliner came from the single-model ranking, so their numbers are a little optimistic. I chose the other three on the dev split before I saw their test numbers: Flair + GLiNER multi by the rule fixed in advance, and Flair + nobody-pii-de (the best-scoring pair) and GLiNER2 + nobody-pii-de (the commercial pair) by rules I wrote after seeing the dev table.
 
 [The results post](https://subodhdahal.com/blog/german-name-redaction-benchmark/#what-id-do-with-a-team-and-a-quarter) has what I'd do about these gaps with a team and more time.
 
@@ -2788,7 +2788,7 @@ The code is in the [german-name-redaction-bench repository](https://github.com/S
 uv sync --extra all
 uv run --extra all piibench fetch
 uv run --extra all piibench run --datasets challenge,challenge-en,syntriq,germeval
-uv run --extra all piibench run --datasets ai4privacy --limit 2000   # non-commercial licence
+uv run --extra all piibench run --datasets ai4privacy --limit 2000   # non-commercial license
 
 export UV_PROJECT_ENVIRONMENT=.venv-flair
 uv run --extra flair piibench run --models flair-ner-german-large --datasets challenge,challenge-en,syntriq,germeval
@@ -2837,7 +2837,7 @@ Benikova, D., Biemann, C., Reznicek, M. (2014). *NoSta-D Named Entity Annotation
 
 </span>
 
-AI4Privacy. [PII Masking 400k](https://huggingface.co/datasets/ai4privacy/pii-masking-400k). Hugging Face. Non-commercial licence.
+AI4Privacy. [PII Masking 400k](https://huggingface.co/datasets/ai4privacy/pii-masking-400k). Hugging Face. Non-commercial license.
 5. <span id="ref-5">
 
 

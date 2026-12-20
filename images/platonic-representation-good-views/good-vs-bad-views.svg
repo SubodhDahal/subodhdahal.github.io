@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="680" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Good views, bad views and next-token prediction</title>
+  <desc id="desc">One photo has five human captions. A good-view pair takes two different captions of the photo, such as 'a dog in mid-air grabs a flying disc' and 'playing fetch with a frisbee'; the only thing they share is the scene. A bad-view pair takes one caption and masks it twice; the two halves share the scene and that caption's exact wording. Next-token prediction pairs a prefix of one caption with its next word; they share the scene and one writer's wording.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/>
+    </marker>
+    <style>
+      text { font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1F2937; }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .label { font-size: 17px; font-weight: 600; }
+      .msg { font-size: 14px; }
+      .small { font-size: 12.5px; fill: #6B7280; }
+      .step { font-size: 12.5px; font-weight: 600; fill: #6B7280; letter-spacing: 0.04em; }
+      .rose-t { fill: #BE123C; font-weight: 600; }
+      .blue-t { fill: #2563EB; font-weight: 600; }
+      .box { fill: #FFFFFF; stroke: #6B7280; stroke-width: 1.5; }
+      .rose { fill: #FFF1F3; stroke: #BE123C; stroke-width: 2; }
+      .bluebox { fill: #EFF6FF; stroke: #2563EB; stroke-width: 2; }
+      .zone { fill: #F9FAFB; stroke: #9CA3AF; stroke-width: 1.5; stroke-dasharray: 8 6; }
+      .line { stroke: #4B5563; stroke-width: 2; fill: none; }
+      .line-dash { stroke: #4B5563; stroke-width: 2; fill: none; stroke-dasharray: 5 5; }
+      .grid { stroke: #E5E7EB; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="560" rx="16" fill="#FFFFFF"/>
+  <rect class="bluebox" x="30" y="20" width="620" height="168" rx="10"/>
+  <text class="step" x="50" y="46" text-anchor="start">ONE PHOTO, FIVE CAPTIONS (ILLUSTRATIVE)</text>
+  <text class="msg mono" x="50" y="74" text-anchor="start"><tspan x="50" dy="0">1  A brown dog leaps to catch a red frisbee.</tspan><tspan x="50" dy="24">2  Dog jumping in a park.</tspan><tspan x="50" dy="24">3  A dog in mid-air grabs a flying disc on the grass.</tspan><tspan x="50" dy="24">4  A pet catches a toy outdoors.</tspan><tspan x="50" dy="24">5  The brown dog is playing fetch with a frisbee.</tspan></text>
+  <line class="line" x1="130" y1="188" x2="130" y2="218" marker-end="url(#arrow)"/>
+  <rect class="rose" x="30" y="222" width="200" height="318" rx="10"/>
+  <text class="label" x="130" y="250" text-anchor="middle">Good views</text>
+  <text class="small" x="46" y="282" text-anchor="start"><tspan x="46" dy="0">caption 3, trimmed:</tspan><tspan x="46" dy="21">“in mid-air grabs a</tspan><tspan x="46" dy="21">flying disc”</tspan><tspan x="46" dy="21"> </tspan><tspan x="46" dy="21">caption 5, trimmed:</tspan><tspan x="46" dy="21">“playing fetch with</tspan><tspan x="46" dy="21">a frisbee”</tspan></text>
+  <line class="grid" x1="46" y1="440" x2="214" y2="440"/>
+  <text class="msg rose-t" x="46" y="468" text-anchor="start"><tspan x="46" dy="0">Shared: the scene</tspan><tspan x="46" dy="21">and nothing else</tspan></text>
+  <text class="small rose-t" x="46" y="520" text-anchor="start">aligns best</text>
+  <line class="line" x1="340" y1="188" x2="340" y2="218" marker-end="url(#arrow)"/>
+  <rect class="box" x="240" y="222" width="200" height="318" rx="10"/>
+  <text class="label" x="340" y="250" text-anchor="middle">Bad views</text>
+  <text class="small" x="256" y="282" text-anchor="start"><tspan x="256" dy="0">caption 1, masked:</tspan><tspan x="256" dy="21">“brown dog leaps to</tspan><tspan x="256" dy="21">[mask] a red”</tspan><tspan x="256" dy="21"> </tspan><tspan x="256" dy="21">caption 1, masked:</tspan><tspan x="256" dy="21">“dog leaps to catch</tspan><tspan x="256" dy="21">a [mask] frisbee”</tspan></text>
+  <line class="grid" x1="256" y1="440" x2="424" y2="440"/>
+  <text class="msg" x="256" y="468" text-anchor="start"><tspan x="256" dy="0">Shared: the scene</tspan><tspan x="256" dy="21">plus caption 1’s wording</tspan></text>
+  <text class="small" x="256" y="520" text-anchor="start">spends room on wording</text>
+  <line class="line" x1="550" y1="188" x2="550" y2="218" marker-end="url(#arrow)"/>
+  <rect class="box" x="450" y="222" width="200" height="318" rx="10"/>
+  <text class="label" x="550" y="250" text-anchor="middle">Next-token</text>
+  <text class="small" x="466" y="282" text-anchor="start"><tspan x="466" dy="0">prefix of caption 1:</tspan><tspan x="466" dy="21">“A brown dog leaps</tspan><tspan x="466" dy="21">to catch a red…”</tspan><tspan x="466" dy="21"> </tspan><tspan x="466" dy="21">its continuation:</tspan><tspan x="466" dy="21">“frisbee”</tspan></text>
+  <line class="grid" x1="466" y1="440" x2="634" y2="440"/>
+  <text class="msg" x="466" y="468" text-anchor="start"><tspan x="466" dy="0">Shared: the scene</tspan><tspan x="466" dy="21">plus one writer’s style</tspan></text>
+  <text class="small" x="466" y="520" text-anchor="start">spends room on wording</text>
+</svg>

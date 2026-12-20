@@ -46,6 +46,7 @@ All pages in Markdown format.
 - [Instagram Carousel White Border Tool (No Crop)](https://subodhdahal.com/tools/instagram-carousel.md)
 
 ## topics
+- [AI research, explained](https://subodhdahal.com/topics/ai-research.md)
 - [Applied AI and LLMs](https://subodhdahal.com/topics/applied-ai.md)
 - [Command line and developer workflow](https://subodhdahal.com/topics/command-line.md)
 - [Declarative infrastructure](https://subodhdahal.com/topics/declarative-infrastructure.md)

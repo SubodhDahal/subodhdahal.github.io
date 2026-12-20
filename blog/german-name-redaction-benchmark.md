@@ -14,7 +14,7 @@ So I ran my own test, with no model or redaction product to sell: 14 open models
 
 Vendor numbers held up for some models and not for others. Three German PII models score 99.7% or higher on their maker's own benchmark. On real German news text, one of them stays level with the best model in the test, and the other two protect 89.1% and 49.7% of names.
 
-The answer is two models and a list the company already has. The best-scoring pair, Flair's German tagger plus nobody-pii-de, leaks under half as many names as the best single model on real news text. Flair's licence is unclear, though, so the pair to put into production first is the commercial pair, GLiNER2 plus nobody-pii-de, which comes close. Matching against a staff list from HR then cuts what's left by about a third, in under a millisecond per document. The [lessons that carry over](#what-carries-over-beyond-german-text) apply to other AI features, even if you never redact a name in German text.
+The answer is two models and a list the company already has. The best-scoring pair, Flair's German tagger plus nobody-pii-de, leaks under half as many names as the best single model on real news text. Flair's license is unclear, though, so the pair to put into production first is the commercial pair, GLiNER2 plus nobody-pii-de, which comes close. Matching against a staff list from HR then cuts what's left by about a third, in under a millisecond per document. The [lessons that carry over](#what-carries-over-beyond-german-text) apply to other AI features, even if you never redact a name in German text.
 
 I designed the evaluation: the models, the datasets, the scoring rule and the pass rule for every experiment. Claude Opus 5.5 wrote the code under those rules, about 4,500 lines of Python in four days. Keeping the agent from flattering the results needed [rules of its own](#how-i-kept-an-ai-agent-from-flattering-the-results). A [companion post](https://subodhdahal.com/blog/german-name-redaction-benchmark-method/) has the method and the detailed results.
 
@@ -78,7 +78,7 @@ These models come up again and again below:
 - **GLiNER2**: Fastino's multilingual zero-shot PII model.
 - **Flair**: Flair's German NER tagger, a classic model trained on news text.
 
-A **pair** means running two models and masking anything either one flags. The **best-scoring pair** is Flair + nobody-pii-de. The **commercial pair** is GLiNER2 + nobody-pii-de, whose licences both allow commercial use.
+A **pair** means running two models and masking anything either one flags. The **best-scoring pair** is Flair + nobody-pii-de. The **commercial pair** is GLiNER2 + nobody-pii-de, whose licenses both allow commercial use.
 
 <table>
 <thead>
@@ -104,7 +104,7 @@ A **pair** means running two models and masking anything either one flags. The *
 <tbody>
   <tr>
     <td>
-      Need licences that allow commercial use
+      Need licenses that allow commercial use
     </td>
     
     <td>
@@ -160,16 +160,16 @@ A **pair** means running two models and masking anything either one flags. The *
 
 *Precision is the share of masked spans that touch a real name. At 38%, most of what the first pair masks is harmless words.*
 
-**Put the commercial pair into production first.** The best-scoring pair leaks fewer names on real news text and masks far less harmless text. But Flair's German model card states no licence, and Flair lists the model in a collection marked "Noncommercial use only", so don't build a company feature on it without asking. Ask the Flair team, and switch if they say yes. Until then, the commercial pair costs 8 more leaked names in 1,639 and masks a lot more text, most of it pronouns.
+**Put the commercial pair into production first.** The best-scoring pair leaks fewer names on real news text and masks far less harmless text. But Flair's German model card states no license, and Flair lists the model in a collection marked "Noncommercial use only", so don't build a company feature on it without asking. Ask the Flair team, and switch if they say yes. Until then, the commercial pair costs 8 more leaked names in 1,639 and masks a lot more text, most of it pronouns.
 
 Whichever row fits, the rest of the decision looks like this:
 
-- **Add the staff list.** A staff-list matcher fed from the HR system or the identity provider cut leaks on real news text from 46 to 31 on top of the best-scoring pair, and from 54 to 31 on top of the commercial pair.
-- **Build or buy.** The one commercial German option I found, InnoGE's deckname, comes as a licensed container with no public weights, so no one can test it before signing. The open models are free, but you own the vendor's work: pinning versions, re-running regression tests before each update and checking licences. Start with the open models, because you can repeat this test on your own text first, and ask InnoGE for an evaluation licence.
+- **Staff list:** Add one. A staff-list matcher fed from the HR system or the identity provider cut leaks on real news text from 46 to 31 on top of the best-scoring pair, and from 54 to 31 on top of the commercial pair.
+- **Build or buy.** The one commercial German option I found, InnoGE's deckname, comes as a licensed container with no public weights, so no one can test it before signing. The open models are free, but you own the vendor's work: pinning versions, re-running regression tests before each update and checking licenses. Start with the open models, because you can repeat this test on your own text first, and ask InnoGE for an evaluation license.
 - **Running cost.** On one mid-range consumer GPU, the commercial pair takes about 100 ms per document and the best-scoring pair about 120 ms, roughly 30,000 documents an hour per card. On a laptop CPU, each model takes 0.8 to 1.3 seconds per document: fine for a nightly batch, too slow for chat. The staff list adds under a millisecond.
 - **Remaining risk.** Either pair with the staff list still let 31 of 1,639 real names through. Redaction shrinks how many people the LLM sees, by a lot, but the text isn't anonymous, and the placeholder mapping makes it pseudonymized personal data under GDPR.
 - **Who to involve.** The data protection officer, because redacted text is still personal data. In Germany, the works council, if the text comes from employees' meetings ([why](#meeting-transcripts-works-councils-and-gdpr)). And whoever runs the HR system or the identity provider, for the staff list.
-- **How to roll it out.** In phases, starting with redaction on real text that goes nowhere, with an exit criterion agreed with the data protection officer before each step. Start with a limit of at most 2 leaked names per 100, in company text checked by hand. [The rollout plan](#how-id-roll-it-out) has the details.
+- **Rollout:** In phases, starting with redaction on real text that goes nowhere, with an exit criterion agreed with the data protection officer before each step. Start with a limit of at most 2 leaked names per 100, in company text checked by hand. [The rollout plan](#how-id-roll-it-out) has the details.
 
 A pair doubles the latency. When the output goes to an LLM, pay it, because nothing brings a leaked name back.
 
@@ -177,21 +177,21 @@ A pair doubles the latency. When the output goes to an LLM, pay it, because noth
 
 The model names in this post will date quickly. These lessons won't, and they apply to any model that sits in front of an LLM, whether it filters PII, flags prompt injection or routes tickets.
 
-- **Test a vendor's model on data the vendor didn't make.** Tarn large is the example in this post. Before anything goes into production, the number that counts is the one from the company's own text, which is why the [rollout](#how-id-roll-it-out) starts there.
-- **Pick the metric from the failure you're afraid of.** The LLM still reads a half-masked name, so this post counts a name as protected only when the model masks every character.
-- **Combine models that miss different things.** The top four models tie on real text but miss different names, and running two of them more than halved the leaks. A second model gets you further than tuning the first.
-- **Use data the company already has.** The cheapest gain in this post is a lookup against the staff list HR already keeps. Before training or buying something, check which systems already know the answer.
-- **When an AI agent writes the evaluation, put the rules in the process.** An agent makes it cheap to rerun and re-pick until the numbers look good, so write the rules down before the runs. [The next section](#how-i-kept-an-ai-agent-from-flattering-the-results) has them.
+- **Vendor models:** Test them on data the vendor didn't make. Tarn large is the example in this post. Before anything goes into production, the number that counts is the one from the company's own text, which is why the [rollout](#how-id-roll-it-out) starts there.
+- **Metric:** Pick it from the failure you're afraid of. The LLM still reads a half-masked name, so this post counts a name as protected only when the model masks every character.
+- **Pairs:** Combine models that miss different things. The top four models tie on real text but miss different names, and running two of them more than halved the leaks. A second model gets you further than tuning the first.
+- **Existing data:** Use what the company already has. The cheapest gain in this post is a lookup against the staff list HR already keeps. Before training or buying something, check which systems already know the answer.
+- **AI-written evaluations:** Put the rules in the process. An agent makes it cheap to rerun and re-pick until the numbers look good, so write the rules down before the runs. [The next section](#how-i-kept-an-ai-agent-from-flattering-the-results) has them.
 
 ## How I kept an AI agent from flattering the results
 
-Building an evaluation with an AI agent is fast, and it has one obvious failure mode. When code is this cheap to change, it's easy to rerun, relabel and re-pick until the numbers say what you hoped, and the agent will help with every step. Telling it not to isn't enough, so I put the rules where neither of us could drift past them:
+Building an evaluation with an AI agent is fast, and it has one obvious failure mode. When code is this cheap to change, it's easy to rerun and relabel until the numbers say what you hoped, and the agent will help with every step. Telling it not to isn't enough, so I put the rules where neither of us could drift past them:
 
-- **The agent generated test data, and I reviewed every text.** Claude Opus 5.5 wrote the two challenge sets as well as the code, and I checked every text and label in them.
-- **Decision rules came before the runs they applied to.** The label-rewording test had its pass rule written down before the first run, and it failed. I picked pairs on a dev split, a slice of GermEval kept apart from the test data, before I saw their test numbers. I fixed the staff-list coverage levels before the matcher ran. The method post lists the few choices I made after seeing results.
-- **Every run saves its raw predictions.** Pairs, thresholds and the staff list are all scored from those saved outputs. Every derived number comes from the same model runs.
+- **Test data:** The agent generated it, and I reviewed every text. Claude Opus 5.5 wrote the two challenge sets as well as the code, and I checked every text and label in them.
+- **Decision rules:** They came before the runs they applied to. The label-rewording test had its pass rule written down before the first run, and it failed. I picked pairs on a dev split, a slice of GermEval kept apart from the test data, before I saw their test numbers. I fixed the staff-list coverage levels before the matcher ran. The method post lists the few choices I made after seeing results.
+- **Raw predictions:** Every run saves them. Pairs, thresholds and the staff list are all scored from those saved outputs. Every derived number comes from the same model runs.
 - **One scoring module with hand-checked tests** produces every metric, so a definition can't drift between tables.
-- **Surprising results get checked against a reference.** When Tarn large leaked half the names in news text, I ran the model card's own `transformers` pipeline on 150 of the names my run missed before I believed it. It missed all 150 too.
+- **Surprising results:** I check them against a reference. When Tarn large leaked half the names in news text, I ran the model card's own `transformers` pipeline on 150 of the names my run missed before I believed it. It missed all 150 too.
 - **I pin every model revision, and one command regenerates every number** in this post.
 
 My post on [agent guardrails](https://subodhdahal.com/blog/agent-guardrails-environment-state/) came to the same conclusion: an agent drifts from a rule it only reads, and holds to a rule built into the setup.
@@ -436,7 +436,7 @@ Syntriq's [dataset card](https://huggingface.co/datasets/syntriq/german-pii-benc
 
 - **Tarn GLiNER holds up**: 92.7% on GermEval, level with Flair, and 99.4% on my German challenge set.
 - **Tarn base drops to 89.1%**, about 1 leaked name in 9 on news text. It's the fastest transformer model in the test, but I wouldn't trade leaks for speed in front of an LLM.
-- **Tarn large leaks half the names.** It misses plain news mentions like "so Hirsch", and all eight genitives in my challenge set ("Müllers", "Ahmeds", "Peter Wagners"). Syntriq's leaderboard ranks it first.
+- **Tarn large:** It leaks half the names. It misses plain news mentions like "so Hirsch", and all eight genitives in my challenge set ("Müllers", "Ahmeds", "Peter Wagners"). Syntriq's leaderboard ranks it first.
 
 nobody-pii-de isn't Syntriq's, and it scores 99.7% on Syntriq anyway, then drops to 93.0% on GermEval like Tarn GLiNER. I think Syntriq rewards any model trained on synthetic business documents, whoever made it. So trust GermEval and the challenge sets more for real text, and ask any vendor for numbers on data they didn't generate.
 
@@ -739,7 +739,7 @@ An assistant that searches notes has one more decision to make: where to keep th
 
 A benchmark says how models do on someone else's text. The rollout has to find out how they do on yours, before anyone depends on them. Go in three phases, each with an exit criterion agreed with the data protection officer before it starts.
 
-Propose a limit of **at most 2 leaked names per 100**, measured by hand on the company's own text. That's about what either pair with the staff list leaked on GermEval. A sample of 1,000 names pins it down well enough to decide on: an observed 2% means the true rate is probably between 1.3% and 3.1% (a 95% interval). The data protection officer may well push the limit lower. Either way, the limit goes in writing before the first sample, so the result can't move the bar.
+Propose a limit of at most 2 leaked names per 100, measured by hand on the company's own text. That's about what either pair with the staff list leaked on GermEval. A sample of 1,000 names pins it down well enough to decide on: an observed 2% means the true rate is probably between 1.3% and 3.1% (a 95% interval). The data protection officer may well push the limit lower. Either way, the limit goes in writing before the first sample, so the result can't move the bar.
 
 The limit applies to the last 1,000 hand-checked names, never to one week. At a true leak rate of 1.5%, comfortably under the limit, about one week of 250 names in five still goes over 5 leaks by chance. A rule that reacts to single weeks would roll back a working system every month or two, and people stop taking an alarm seriously once it goes off for nothing.
 
@@ -753,15 +753,15 @@ The limit applies to the last 1,000 hand-checked names, never to one week. At a 
 A few safeguards around the models matter as much as the models themselves once real notes go through it:
 
 - **Fail closed.** If the detector crashes or times out, the text doesn't go to the LLM. A redaction step that skips itself under load without telling anyone is dangerous, because everyone downstream assumes it ran.
-- **Log counts, not names.** Record how many spans each model and the staff list masked per document, and keep the mapping table out of the logs. A sudden drop in masked names per document is the cheapest alert for a broken model update or a new document format.
-- **Pin the models and gate changes on the hard cases.** The best-scoring pair gets through both challenge sets in about 15 seconds of GPU time, so the check can run in CI.
-- **Feed nicknames into the staff list.** The HR system knows Katharina, but people sign off as Katha. Display names from the chat tool or the identity provider would cover it whichever model you run.
+- **Logging:** Log counts, not names. Record how many spans each model and the staff list masked per document, and keep the mapping table out of the logs. A sudden drop in masked names per document is the cheapest alert for a broken model update or a new document format.
+- **Model changes:** Pin the models and gate changes on the hard cases. The best-scoring pair gets through both challenge sets in about 15 seconds of GPU time, so the check can run in CI.
+- **Nicknames:** Feed them into the staff list. The HR system knows Katharina, but people sign off as Katha. Display names from the chat tool or the identity provider would cover it whichever model you run.
 
 Placeholder consistency is the next thing to get right. "Frau Wolf", "Wolf" and "Wolfs" all have to become the same `PERSON_n`, and I haven't measured how well that works yet.
 
 ### Meeting transcripts, works councils and GDPR
 
-A meeting transcript is the hardest text to send out, because an assistant that can answer who said what and who disagreed turns a record of the meeting into an analysis of the people in it ([Boddenberg](https://www.boddenberg.de/teams-betriebsrat/)). In Germany, the works council co-determines any technical system suited to watching employees' behaviour or performance (§ 87(1) No. 6 BetrVG), whatever the employer intends, and [Haufe](https://www.haufe.de/id/beitrag/ki-automatisierte-transkription-von-interviews-und-meetings-3-mitbestimmung-HI16235347.html) expects meeting transcription to fall under it. So bring the works council in at the start, with the redaction step as part of the proposal.
+A meeting transcript is the hardest text to send out, because an assistant that can answer who said what and who disagreed turns a record of the meeting into an analysis of the people in it ([Boddenberg](https://www.boddenberg.de/teams-betriebsrat/)). In Germany, the works council co-determines any technical system suited to watching employees' behavior or performance (§ 87(1) No. 6 BetrVG), whatever the employer intends, and [Haufe](https://www.haufe.de/id/beitrag/ki-automatisierte-transkription-von-interviews-und-meetings-3-mitbestimmung-HI16235347.html) expects meeting transcription to fall under it. So bring the works council in at the start, with the redaction step as part of the proposal.
 
 GDPR points the same way: process personal data only when the task needs it, and [Bitkom notes](https://www.bitkom.org/sites/main/files/2026-02/bitkom-leitfaden-kuenstliche-intelligenz-und-mitbestimmung.pdf) that an AI tool can often do the same job on pseudonymized data. That matters for adoption, too. Of the companies in Germany that considered AI and still don't use it, 61% name data protection as a reason ([Destatis, November 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html)).
 
@@ -771,12 +771,12 @@ Removing names doesn't make text anonymous, though. The German data protection a
 
 The full list is in the [method post](https://subodhdahal.com/blog/german-name-redaction-benchmark-method/#limitations). The ones that matter most for the recommendation:
 
-- **The challenge sets are small, and I reviewed them myself.** My German is at B2 level, so a native speaker might still find unnatural phrasing or labels I got wrong. With 160 to 170 names, one miss moves recall by about 0.6 points.
-- **Most data is synthetic.** Syntriq and both challenge sets are synthetic. GermEval is real but isn't business text.
-- **The best-scoring pair came from a rule I wrote after seeing dev results**, though before any test number. The rule I fixed in advance picks Flair + GLiNER multi, which leaks about as many names on news text and masks over four times as much harmless text.
+- **Challenge sets:** They're small, and I reviewed them myself. My German is at B2 level, so a native speaker might still find unnatural phrasing or labels I got wrong. With 160 to 170 names, one miss moves recall by about 0.6 points.
+- **Synthetic data:** Syntriq and both challenge sets are synthetic. GermEval is real but isn't business text.
+- **Best-scoring pair:** It came from a rule I wrote after seeing dev results, though before any test number. The rule I fixed in advance picks Flair + GLiNER multi, which leaks about as many names on news text and masks over four times as much harmless text.
 - **Vendor models run as bare models**, without the rules and boundary fixes of their full pipelines. InnoGE's deckname isn't in the test at all.
-- **I simulated the staff list from the datasets' gold names.** A real staff list wouldn't match them this neatly.
-- **No one has peer-reviewed this.** The code and raw predictions are public so anyone can check it.
+- **Staff list:** I simulated it from the datasets' gold names. A real staff list wouldn't match them this neatly.
+- **Peer review:** None yet. The code and raw predictions are public so anyone can check it.
 
 ## What I'd do with a team and a quarter
 
@@ -787,14 +787,14 @@ This benchmark is one person's work, with an AI agent writing the code. With a s
 3. **A name-swap test across name origins.** Put the same sentences through every model with names from different backgrounds, the way published bias studies do. My challenge sets have only 13 international names each.
 4. **A real staff list** from an identity provider, with display names and nicknames, in place of the one simulated from gold names.
 5. **Step 2 of the pipeline**: measure whether "Frau Wolf", "Wolf" and "Wolfs" end up with the same placeholder, and what a wrong merge costs the LLM's answer.
-6. **The full vendor pipelines**, not just the bare models, and deckname if InnoGE grants an evaluation licence.
+6. **The full vendor pipelines**, not just the bare models, and deckname if InnoGE grants an evaluation license.
 7. **A local LLM as a third detector**, scored on the same test with the prompt fixed before the first run.
 
 The first two would change the most. A different winner on real business mail is the outcome I can't rule out with the data I have.
 
 ## Conclusion
 
-I started with one question: which open model should strip names from German company notes before they go to an LLM. The answer is two models and a staff list. Run the commercial pair now, switch to the best-scoring pair if the Flair team clears its licence, and roll out in phases that measure the leak rate on the company's own text before anyone relies on it. None of this gets to zero. It still cuts what the LLM sees from every name in every meeting to about 2 in 100, which is why a redaction step belongs in front of any LLM that reads customer or colleague names.
+I started with one question: which open model should strip names from German company notes before they go to an LLM. The answer is two models and a staff list. Run the commercial pair now, switch to the best-scoring pair if the Flair team clears its license, and roll out in phases that measure the leak rate on the company's own text before anyone relies on it. None of this gets to zero. It still cuts what the LLM sees from every name in every meeting to about 2 in 100, which is why a redaction step belongs in front of any LLM that reads customer or colleague names.
 
 The second question came up along the way: do the vendors' numbers hold up on data they didn't tune for? Not for every model. Tarn GLiNER and nobody-pii-de stay level with Flair, a news tagger from years ago, while Tarn base drops to 89.1% and Tarn large leaks half the names. The leaderboard ranks Tarn large first, and it can't tell you which of these you're getting.
 
