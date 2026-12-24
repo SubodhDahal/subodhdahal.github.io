@@ -17,7 +17,7 @@
     "@nuxt/content": "^3.17.0",
     "@nuxt/image-nightly": "^2.1.1-20260806-131032-bcdd8ed",
     "@nuxtjs/color-mode": "^4.1.0",
-    "@nuxtjs/seo": "^6.0.1",
+    "@nuxtjs/seo": "^6.2.1",
     "@playwright/test": "^1.65.1",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/typography": "^0.5.20",
