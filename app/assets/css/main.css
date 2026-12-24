@@ -401,6 +401,12 @@
     --tw-prose-pre-border: rgb(229 231 235);
   }
 
+  /* SVG figures fill the column. Nuxt Image adds a 2x srcset entry, and
+     browsers on high-density screens then draw an SVG at half its size. */
+  .image img[src$=".svg"] {
+    @apply w-full;
+  }
+
   /* Image caption */
   .image figcaption {
     @apply mt-2 text-sm text-secondary-600 dark:text-secondary-400 text-center italic;
