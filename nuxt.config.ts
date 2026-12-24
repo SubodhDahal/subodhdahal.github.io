@@ -81,7 +81,7 @@ export default defineNuxtConfig({
         modifiers: {
           format: "webp",
           width: 800,
-          height: 400,
+          height: 450,
         },
       },
     },
