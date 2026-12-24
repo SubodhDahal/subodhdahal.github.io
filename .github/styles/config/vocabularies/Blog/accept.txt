@@ -269,3 +269,15 @@ Flickr
 eigenmaps
 pretrained
 Bernwald's
+
+# ------------------------------------------------------------------
+# Echo Show / Home Assistant (echo-show-home-assistant-kiosk-satellite post)
+# ------------------------------------------------------------------
+ESPHome
+Jellyfin
+Sendspin
+(?i)amonet
+(?i)jailbreaking
+(?i)bootloader(s|'s)?
+(?i)fastboot
+(?i)canirootit(s|'s)?

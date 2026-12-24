@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 748" width="480" height="748" role="img" aria-labelledby="title desc">
+  <title id="title">How the Echo Show 5 connects to Home Assistant</title>
+  <desc id="desc">Immich sends photos to the Echo Show 5. The Echo, running Kiosk Satellite, sends voice, motion and light readings to Home Assistant and gets the dashboard, timers and spoken replies back. Home Assistant uses Whisper and Piper for speech, switches the office lights and passes song requests to Music Assistant. Music Assistant streams to a NixOS PC with an Edifier Bluetooth speaker and shows the current song on the Echo.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker>
+    <style>
+      text { font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1F2937; }
+      .label { font-size: 21px; font-weight: 600; }
+      .small { font-size: 17px; fill: #374151; }
+      .box { fill: #FFFFFF; stroke: #6B7280; stroke-width: 1.5; }
+      .rose { fill: #FFF1F3; stroke: #BE123C; stroke-width: 2; }
+      .blue { fill: #EFF6FF; stroke: #2563EB; stroke-width: 2; }
+      .zone { fill: #F9FAFB; stroke: #9CA3AF; stroke-width: 1.5; stroke-dasharray: 8 6; }
+      .line { stroke: #4B5563; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+  <rect width="480" height="748" rx="14" fill="#FFFFFF"/>
+  <rect class="zone" x="8" y="8" width="464" height="732" rx="12"/>
+  <text class="small" x="248" y="38">My home network</text>
+
+  <rect class="box" x="24" y="24" width="196" height="68" rx="10"/>
+  <text class="label" x="122" y="52" text-anchor="middle">Immich</text>
+  <text class="small" x="122" y="78" text-anchor="middle">photo library</text>
+  <path class="line" d="M122,92 V144" marker-end="url(#arrow)"/>
+  <text class="small" x="134" y="124">slideshow</text>
+
+  <rect class="rose" x="24" y="148" width="396" height="100" rx="10"/>
+  <text class="label" x="222" y="178" text-anchor="middle">Echo Show 5</text>
+  <text class="small" x="222" y="204" text-anchor="middle">Kiosk Satellite app</text>
+  <text class="small" x="222" y="230" text-anchor="middle">screen, mics, camera, light sensor</text>
+
+  <path class="line" d="M50,248 V334" marker-end="url(#arrow)"/>
+  <text class="small" x="62" y="286">voice, motion,</text>
+  <text class="small" x="62" y="308">light level</text>
+  <path class="line" d="M238,338 V252" marker-end="url(#arrow)"/>
+  <text class="small" x="250" y="286">dashboard,</text>
+  <text class="small" x="250" y="308">timers, replies</text>
+
+  <rect class="blue" x="24" y="338" width="396" height="100" rx="10"/>
+  <text class="label" x="222" y="368" text-anchor="middle">Home Assistant</text>
+  <text class="small" x="222" y="394" text-anchor="middle">Whisper: speech to text</text>
+  <text class="small" x="222" y="420" text-anchor="middle">Piper: text to speech</text>
+
+  <path class="line" d="M112,438 V498" marker-end="url(#arrow)"/>
+  <text class="small" x="124" y="474">on / off</text>
+  <path class="line" d="M314,438 V498" marker-end="url(#arrow)"/>
+  <text class="small" x="326" y="474">play a song</text>
+
+  <rect class="box" x="24" y="502" width="176" height="68" rx="10"/>
+  <text class="label" x="112" y="530" text-anchor="middle">Office lights</text>
+  <text class="small" x="112" y="556" text-anchor="middle">two lamps</text>
+  <rect class="blue" x="216" y="502" width="204" height="68" rx="10"/>
+  <text class="label" x="318" y="530" text-anchor="middle">Music Assistant</text>
+  <text class="small" x="318" y="556" text-anchor="middle">from Jellyfin</text>
+
+  <path class="line" d="M420,536 H444 V198 H424" marker-end="url(#arrow)"/>
+  <text class="small" transform="translate(463,367) rotate(-90)" text-anchor="middle">now playing</text>
+
+  <path class="line" d="M314,570 V644" marker-end="url(#arrow)"/>
+  <text class="small" x="326" y="614">stream</text>
+  <rect class="box" x="216" y="648" width="204" height="72" rx="10"/>
+  <text class="label" x="318" y="678" text-anchor="middle">NixOS PC</text>
+  <text class="small" x="318" y="704" text-anchor="middle">Sendspin player</text>
+  <path class="line" d="M216,684 H204" marker-end="url(#arrow)"/>
+  <rect class="box" x="24" y="648" width="176" height="72" rx="10"/>
+  <text class="label" x="112" y="678" text-anchor="middle">Edifier speaker</text>
+  <text class="small" x="112" y="704" text-anchor="middle">Bluetooth</text>
+</svg>
