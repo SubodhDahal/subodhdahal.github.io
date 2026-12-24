@@ -20,6 +20,9 @@ meta:
 
 *Notes on software, automation, and the tools I build with. *
 
+- [<h2>**Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite**</h2>
+
+  I replaced Fire OS on a second-generation Echo Show 5 with a LineageOS image built for Kiosk Satellite. How the unlock and the upgrade went, what its hardware does in my office now, and what's still flaky.**self-hosting****home assistant****smart home****Dec 24, 2026**](https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/)
 - [
 
   Post 2 of 2 · German name redaction benchmark<h2>**How I benchmarked name redaction in German text: models, data, scoring and detailed results**</h2>

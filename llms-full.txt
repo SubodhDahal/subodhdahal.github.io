@@ -94,13 +94,13 @@ From Bhaktapur·Based in Stuttgart
 
 ## **Recent writing **
 
+- [<h2>**Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite**</h2>**self-hosting****home assistant****smart home****Dec 24, 2026**](https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/)
 - [
 
   Post 2 of 2 · German name redaction benchmark<h2>**How I benchmarked name redaction in German text: models, data, scoring and detailed results**</h2>**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark-method/)
 - [
 
   Post 1 of 2 · German name redaction benchmark<h2>**Keeping names in German text out of LLM prompts: an independent test of 14 open models, and the pair I'd run**</h2>**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark/)
-- [<h2>**Agent guardrails for rules that depend on environment state**</h2>**applied ai****developer productivity****automation****Dec 1, 2026**](https://subodhdahal.com/blog/agent-guardrails-environment-state/)
 
 [All articles →](https://subodhdahal.com/blog/)
 
@@ -141,6 +141,45 @@ From Bhaktapur·Based in Stuttgart
 
 ---
 
+- **Page:** Impressum · Subodh Dahal
+- **Source:** https://subodhdahal.com/impressum
+- **Description:** Impressum (legal notice) for subodhdahal.com.
+
+```yaml
+meta:
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+  og:image:height: "600"
+  og:image:type: image/png
+  og:image:width: "1200"
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+```
+
+# **Impressum**
+
+*Angaben gemäß § 5 DDG und § 18 Abs. 1 MStV *Legal notice under German law
+
+<dl>
+
+<dt>**Anschrift **Address</dt>
+<dd><address>Subodh Dahal<br> Lindenberg 3<br> 71229 Leonberg<br> Deutschland</address></dd>
+
+<dt>**Kontakt **Contact</dt>
+<dd><a href="mailto:sbdhdahal@gmail.com">sbdhdahal@gmail.com</a></dd>
+
+<dt>**Verantwortlich für den Inhalt **Responsible for content</dt>
+<dd>Subodh Dahal, Anschrift wie oben nach § 18 Abs. 2 MStV</dd>
+
+<dt>**Datenschutz **Privacy</dt>
+<dd><a href="https://subodhdahal.com/privacy/">Datenschutzerklärung / Privacy policy →</a></dd>
+
+</dl>
+
+```json
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/impressum/#webpage","@type":"WebPage","description":"Impressum (legal notice) for subodhdahal.com.","name":"Impressum","url":"https://subodhdahal.com/impressum/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/impressum/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+```
+
+---
+
 - **Page:** Free browser tools · Subodh Dahal
 - **Source:** https://subodhdahal.com/tools
 - **Description:** Free, small browser-based tools I built for myself. They run on your device, with no upload and no sign-up.
@@ -164,6 +203,133 @@ meta:
 
 ```json
 {"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/tools/#webpage","description":"Free, small browser-based tools I built for myself. They run on your device, with no upload and no sign-up.","name":"Free browser tools","url":"https://subodhdahal.com/tools/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/tools/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/tools/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/tools/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Free browser tools","item":"https://subodhdahal.com/tools/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+```
+
+---
+
+- **Page:** Work: Subodh Dahal, engineering manager · Subodh Dahal
+- **Source:** https://subodhdahal.com/work
+- **Description:** Experience, skills and education of Subodh Dahal, an engineering manager who leads product and platform teams and stays close to the code.
+
+```yaml
+meta:
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+  og:image:height: "600"
+  og:image:type: image/png
+  og:image:width: "1200"
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+```
+
+## **Experience**
+
+1. ### **IU International University of Applied Sciences**
+
+   Remote
+   - **Engineering Manager**2024–Present
+
+   *Leading a product engineering team in the Marketing Technology domain at Germany's largest university, a private, state-recognised university with online, dual and campus study.*
+   - Led four engineering teams over two years, mostly one at a time as restructures reshaped them, with three to five engineers at once, across AI products, enrollment flows and a multi-domain content platform.
+   - Led the team that owned the tech side when several teams rebuilt the marketing platform, and proposed the phased A/B rollout that reached full traffic with no rollback.
+   - Turned the idea of an LLM-based study-program recommender into a production A/B test, shaping it with stakeholders before we built it.
+   - Built a Jira-to-Claude agent workflow that turns a labelled ticket into a tested pull request with a review app.
+   - Stayed hands-on with a response-caching layer, a MongoDB major-version upgrade, reliability fixes on an LLM service, and a GitLab-to-GitHub migration with a CI/CD redesign.
+   - Coached engineers through written growth paths, including engineers new to AI who went on to deliver AI features in production.
+2. ### **Laserhub**
+
+   Stuttgart, Germany
+   - **Software Engineering Team Lead**2022–2024
+   - **Senior Software Engineer**2021–2022
+   - **Software Engineer**2020–2021
+   - **Full-stack Developer (Working Student)**2018–2020
+
+   *An online B2B platform for buying custom metal parts, which matches each order to a manufacturer in its producer network. Joined as one of the first engineers when the company had about 10 people. It grew to 140.*
+   - Built a new team of three, writing the job descriptions and interview stages with another team lead, and planned the onboarding that had them deploying to production on their own.
+   - Took over the merged team of six full-stack engineers, remote across four European countries, with a PM, QA engineer and designer.
+   - Kept the team together through a company restructuring, and made the successful promotion case for one of my hires.
+   - Led CI/CD work that made deployments faster and more frequent, and automated more of how the platform allocated customer orders to manufacturing partners.
+   - Earlier, worked directly with the founders and built product and back-office features with Node.js, Vue.js and MySQL.
+3. ### **Nerd Platoon**
+
+   Bhaktapur, Nepal
+   - **Senior Software Engineer**2016–2017
+
+   *The Nepal office of a Canadian company that built and ran high-traffic websites, doing client work and in-house products.*
+   - Mentored junior engineers and automated internal workflows.
+4. ### **Neolinx**
+
+   Kathmandu, Nepal
+   - **Senior Web Developer**2014–2016
+
+   *A Kathmandu software agency building web and mobile products for international clients.*
+   - Led the technical side of websites and interactive magazines for international clients.
+5. ### **StrongCode Labs**
+
+   Kathmandu, Nepal
+   - **Co-founder and Web Developer**2012–2014
+
+   *A web development agency building web products for local clients, with some in-house product offerings.*
+   - Co-founded the agency and delivered client projects from concept to launch.
+
+## **Skills**
+
+<dl>
+
+<dt>**Leadership**</dt>
+<dd>Coaching and mentoring, hiring and onboarding, delivery management, roadmap planning, cross-functional work</dd>
+
+<dt>**Backend and platform**</dt>
+<dd>Python, Node.js, TypeScript, PHP and Laravel, FastAPI, REST APIs, system design, CI/CD with GitHub Actions</dd>
+
+<dt>**Cloud and data**</dt>
+<dd>AWS, Kubernetes, Terraform, Docker, PostgreSQL, MySQL, MongoDB, Datadog</dd>
+
+<dt>**Frontend**</dt>
+<dd>Vue.js, Tailwind CSS, headless CMS, Core Web Vitals, accessibility, A/B testing and feature flags</dd>
+
+<dt>**Applied AI**</dt>
+<dd>LLM integration, agentic coding workflows with Claude Code, LangChain, CrewAI</dd></dl>
+
+## **Education**
+
+- **M.Sc. Information Engineering**
+
+  Fachhochschule Kiel, Germany
+
+  *Thesis on outlier detection in medical images with variational autoencoders.*
+- **B.E. Computer Engineering**
+
+  Tribhuvan University, Nepal
+
+**Languages:** English (full professional), German (limited working), Nepali (native)
+
+## **Get in touch **
+
+*Want the full CV, or to talk about a team or a problem? Email me and I'll send a current copy. *
+
+- [sbdhdahal@gmail.com](mailto:sbdhdahal@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/subodhdahal)
+
+```json
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/work/#webpage","description":"Experience, skills and education of Subodh Dahal, an engineering manager who leads product and platform teams and stays close to the code.","name":"Work: Subodh Dahal, engineering manager","url":"https://subodhdahal.com/work/","@type":["WebPage","ProfilePage"],"breadcrumb":{"@id":"https://subodhdahal.com/work/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"mainEntity":{"@id":"https://subodhdahal.com/#identity"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/work/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/work/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Work","item":"https://subodhdahal.com/work/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
+```
+
+---
+
+- **Page:** Library: books I recommend · Subodh Dahal
+- **Source:** https://subodhdahal.com/library
+- **Description:** Books I have read and recommend, with a short note on why each one earned its place.
+
+```yaml
+meta:
+  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+  og:image:height: "600"
+  og:image:type: image/png
+  og:image:width: "1200"
+  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
+```
+
+```json
+{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/library/#webpage","description":"Books I have read and recommend, with a short note on why each one earned its place.","name":"Library: books I recommend","url":"https://subodhdahal.com/library/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/library/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/library/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/library/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Library","item":"https://subodhdahal.com/library/","position":2}]},{"@id":"https://subodhdahal.com/library/#/schema/item-list/1","@type":"ItemList","name":"Books Subodh Dahal recommends","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"Player Piano","author":{"@type":"Person","name":"Kurt Vonnegut Jr."},"image":"https://subodhdahal.complayer-piano.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"Brave New World","author":{"@type":"Person","name":"Aldous Huxley"},"image":"https://subodhdahal.combrave-new-world.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"Dune","author":{"@type":"Person","name":"Frank Herbert"},"image":"https://subodhdahal.comdune.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":4,"item":{"@type":"Book","name":"Factfulness","author":{"@type":"Person","name":"Hans Rosling, Anna Rosling Rönnlund, and Ola Rosling"},"image":"https://subodhdahal.comfactfulness.jpg","genre":["Non-fiction"]}},{"@type":"ListItem","position":5,"item":{"@type":"Book","name":"Atomic Habits","author":{"@type":"Person","name":"James Clear"},"image":"https://subodhdahal.comatomic-habits.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":6,"item":{"@type":"Book","name":"Stillness Is the Key","author":{"@type":"Person","name":"Ryan Holiday"},"image":"https://subodhdahal.comstillness-is-the-key.jpg","genre":["Self-help","Philosophy"]}},{"@type":"ListItem","position":7,"item":{"@type":"Book","name":"Indistractable","author":{"@type":"Person","name":"Nir Eyal"},"image":"https://subodhdahal.comindistractable.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":8,"item":{"@type":"Book","name":"Show Your Work","author":{"@type":"Person","name":"Austin Kleon"},"image":"https://subodhdahal.comshow-your-work.jpg","genre":["Self-help","Creativity"]}},{"@type":"ListItem","position":9,"item":{"@type":"Book","name":"Deep Work","author":{"@type":"Person","name":"Cal Newport"},"image":"https://subodhdahal.comdeep-work.jpg","genre":["Self-help"]}}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
 ```
 
 ---
@@ -312,172 +478,6 @@ You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (A
 
 ---
 
-- **Page:** Impressum · Subodh Dahal
-- **Source:** https://subodhdahal.com/impressum
-- **Description:** Impressum (legal notice) for subodhdahal.com.
-
-```yaml
-meta:
-  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
-  og:image:height: "600"
-  og:image:type: image/png
-  og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
-```
-
-# **Impressum**
-
-*Angaben gemäß § 5 DDG und § 18 Abs. 1 MStV *Legal notice under German law
-
-<dl>
-
-<dt>**Anschrift **Address</dt>
-<dd><address>Subodh Dahal<br> Lindenberg 3<br> 71229 Leonberg<br> Deutschland</address></dd>
-
-<dt>**Kontakt **Contact</dt>
-<dd><a href="mailto:sbdhdahal@gmail.com">sbdhdahal@gmail.com</a></dd>
-
-<dt>**Verantwortlich für den Inhalt **Responsible for content</dt>
-<dd>Subodh Dahal, Anschrift wie oben nach § 18 Abs. 2 MStV</dd>
-
-<dt>**Datenschutz **Privacy</dt>
-<dd><a href="https://subodhdahal.com/privacy/">Datenschutzerklärung / Privacy policy →</a></dd>
-
-</dl>
-
-```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/impressum/#webpage","@type":"WebPage","description":"Impressum (legal notice) for subodhdahal.com.","name":"Impressum","url":"https://subodhdahal.com/impressum/","isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/impressum/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
-```
-
----
-
-- **Page:** Library: books I recommend · Subodh Dahal
-- **Source:** https://subodhdahal.com/library
-- **Description:** Books I have read and recommend, with a short note on why each one earned its place.
-
-```yaml
-meta:
-  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
-  og:image:height: "600"
-  og:image:type: image/png
-  og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
-```
-
-```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/library/#webpage","description":"Books I have read and recommend, with a short note on why each one earned its place.","name":"Library: books I recommend","url":"https://subodhdahal.com/library/","@type":["WebPage","CollectionPage"],"breadcrumb":{"@id":"https://subodhdahal.com/library/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/library/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/library/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Library","item":"https://subodhdahal.com/library/","position":2}]},{"@id":"https://subodhdahal.com/library/#/schema/item-list/1","@type":"ItemList","name":"Books Subodh Dahal recommends","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"Player Piano","author":{"@type":"Person","name":"Kurt Vonnegut Jr."},"image":"https://subodhdahal.complayer-piano.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"Brave New World","author":{"@type":"Person","name":"Aldous Huxley"},"image":"https://subodhdahal.combrave-new-world.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"Dune","author":{"@type":"Person","name":"Frank Herbert"},"image":"https://subodhdahal.comdune.jpg","genre":["Fiction"]}},{"@type":"ListItem","position":4,"item":{"@type":"Book","name":"Factfulness","author":{"@type":"Person","name":"Hans Rosling, Anna Rosling Rönnlund, and Ola Rosling"},"image":"https://subodhdahal.comfactfulness.jpg","genre":["Non-fiction"]}},{"@type":"ListItem","position":5,"item":{"@type":"Book","name":"Atomic Habits","author":{"@type":"Person","name":"James Clear"},"image":"https://subodhdahal.comatomic-habits.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":6,"item":{"@type":"Book","name":"Stillness Is the Key","author":{"@type":"Person","name":"Ryan Holiday"},"image":"https://subodhdahal.comstillness-is-the-key.jpg","genre":["Self-help","Philosophy"]}},{"@type":"ListItem","position":7,"item":{"@type":"Book","name":"Indistractable","author":{"@type":"Person","name":"Nir Eyal"},"image":"https://subodhdahal.comindistractable.jpg","genre":["Self-help"]}},{"@type":"ListItem","position":8,"item":{"@type":"Book","name":"Show Your Work","author":{"@type":"Person","name":"Austin Kleon"},"image":"https://subodhdahal.comshow-your-work.jpg","genre":["Self-help","Creativity"]}},{"@type":"ListItem","position":9,"item":{"@type":"Book","name":"Deep Work","author":{"@type":"Person","name":"Cal Newport"},"image":"https://subodhdahal.comdeep-work.jpg","genre":["Self-help"]}}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
-```
-
----
-
-- **Page:** Work: Subodh Dahal, engineering manager · Subodh Dahal
-- **Source:** https://subodhdahal.com/work
-- **Description:** Experience, skills and education of Subodh Dahal, an engineering manager who leads product and platform teams and stays close to the code.
-
-```yaml
-meta:
-  og:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
-  og:image:height: "600"
-  og:image:type: image/png
-  og:image:width: "1200"
-  twitter:image: https://subodhdahal.com/_og/s/o_1b315d858410d2b3.png
-```
-
-## **Experience**
-
-1. ### **IU International University of Applied Sciences**
-
-   Remote
-   - **Engineering Manager**2024–Present
-
-   *Leading a product engineering team in the Marketing Technology domain at Germany's largest university, a private, state-recognised university with online, dual and campus study.*
-   - Led four engineering teams over two years, mostly one at a time as restructures reshaped them, with three to five engineers at once, across AI products, enrollment flows and a multi-domain content platform.
-   - Led the team that owned the tech side when several teams rebuilt the marketing platform, and proposed the phased A/B rollout that reached full traffic with no rollback.
-   - Turned the idea of an LLM-based study-program recommender into a production A/B test, shaping it with stakeholders before we built it.
-   - Built a Jira-to-Claude agent workflow that turns a labelled ticket into a tested pull request with a review app.
-   - Stayed hands-on with a response-caching layer, a MongoDB major-version upgrade, reliability fixes on an LLM service, and a GitLab-to-GitHub migration with a CI/CD redesign.
-   - Coached engineers through written growth paths, including engineers new to AI who went on to deliver AI features in production.
-2. ### **Laserhub**
-
-   Stuttgart, Germany
-   - **Software Engineering Team Lead**2022–2024
-   - **Senior Software Engineer**2021–2022
-   - **Software Engineer**2020–2021
-   - **Full-stack Developer (Working Student)**2018–2020
-
-   *An online B2B platform for buying custom metal parts, which matches each order to a manufacturer in its producer network. Joined as one of the first engineers when the company had about 10 people. It grew to 140.*
-   - Built a new team of three, writing the job descriptions and interview stages with another team lead, and planned the onboarding that had them deploying to production on their own.
-   - Took over the merged team of six full-stack engineers, remote across four European countries, with a PM, QA engineer and designer.
-   - Kept the team together through a company restructuring, and made the successful promotion case for one of my hires.
-   - Led CI/CD work that made deployments faster and more frequent, and automated more of how the platform allocated customer orders to manufacturing partners.
-   - Earlier, worked directly with the founders and built product and back-office features with Node.js, Vue.js and MySQL.
-3. ### **Nerd Platoon**
-
-   Bhaktapur, Nepal
-   - **Senior Software Engineer**2016–2017
-
-   *The Nepal office of a Canadian company that built and ran high-traffic websites, doing client work and in-house products.*
-   - Mentored junior engineers and automated internal workflows.
-4. ### **Neolinx**
-
-   Kathmandu, Nepal
-   - **Senior Web Developer**2014–2016
-
-   *A Kathmandu software agency building web and mobile products for international clients.*
-   - Led the technical side of websites and interactive magazines for international clients.
-5. ### **StrongCode Labs**
-
-   Kathmandu, Nepal
-   - **Co-founder and Web Developer**2012–2014
-
-   *A web development agency building web products for local clients, with some in-house product offerings.*
-   - Co-founded the agency and delivered client projects from concept to launch.
-
-## **Skills**
-
-<dl>
-
-<dt>**Leadership**</dt>
-<dd>Coaching and mentoring, hiring and onboarding, delivery management, roadmap planning, cross-functional work</dd>
-
-<dt>**Backend and platform**</dt>
-<dd>Python, Node.js, TypeScript, PHP and Laravel, FastAPI, REST APIs, system design, CI/CD with GitHub Actions</dd>
-
-<dt>**Cloud and data**</dt>
-<dd>AWS, Kubernetes, Terraform, Docker, PostgreSQL, MySQL, MongoDB, Datadog</dd>
-
-<dt>**Frontend**</dt>
-<dd>Vue.js, Tailwind CSS, headless CMS, Core Web Vitals, accessibility, A/B testing and feature flags</dd>
-
-<dt>**Applied AI**</dt>
-<dd>LLM integration, agentic coding workflows with Claude Code, LangChain, CrewAI</dd></dl>
-
-## **Education**
-
-- **M.Sc. Information Engineering**
-
-  Fachhochschule Kiel, Germany
-
-  *Thesis on outlier detection in medical images with variational autoencoders.*
-- **B.E. Computer Engineering**
-
-  Tribhuvan University, Nepal
-
-**Languages:** English (full professional), German (limited working), Nepali (native)
-
-## **Get in touch **
-
-*Want the full CV, or to talk about a team or a problem? Email me and I'll send a current copy. *
-
-- [sbdhdahal@gmail.com](mailto:sbdhdahal@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/subodhdahal)
-
-```json
-{"@context":"https://schema.org","@graph":[{"@id":"https://subodhdahal.com/#website","@type":"WebSite","description":"Subodh Dahal is an engineering manager in Stuttgart who leads product and platform teams, builds LLM features and agentic coding workflows, and stays hands-on.","inLanguage":"en","name":"Subodh Dahal","url":"https://subodhdahal.com","publisher":{"@id":"https://subodhdahal.com/#identity"}},{"@id":"https://subodhdahal.com/work/#webpage","description":"Experience, skills and education of Subodh Dahal, an engineering manager who leads product and platform teams and stays close to the code.","name":"Work: Subodh Dahal, engineering manager","url":"https://subodhdahal.com/work/","@type":["WebPage","ProfilePage"],"breadcrumb":{"@id":"https://subodhdahal.com/work/#breadcrumb"},"isPartOf":{"@id":"https://subodhdahal.com/#website"},"mainEntity":{"@id":"https://subodhdahal.com/#identity"},"potentialAction":[{"@type":"ReadAction","target":["https://subodhdahal.com/work/"]}]},{"@id":"https://subodhdahal.com/#identity","@type":"Person","description":"Engineering manager who leads product and platform teams and stays close to the code. Builds LLM features and agentic coding workflows in production.","jobTitle":"Engineering Manager","name":"Subodh Dahal","url":"https://subodhdahal.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"Fachhochschule Kiel"},{"@type":"CollegeOrUniversity","name":"Tribhuvan University"}],"homeLocation":{"@type":"Place","name":"Stuttgart, Germany"},"image":{"@id":"https://subodhdahal.com/#/schema/image/1"},"knowsAbout":["Engineering leadership","Engineering management","Applied AI","LLM integration","Agentic coding workflows","Software engineering","Platform engineering","CI/CD","Automation","Self-hosting","NixOS","Photography"],"knowsLanguage":["English","German","Nepali"],"sameAs":["https://github.com/SubodhDahal","https://www.linkedin.com/in/subodhdahal","https://www.xing.com/profile/Subodh_Dahal","https://stackoverflow.com/users/1083422/sub0dh","https://instagram.com/wanderluster_subodh"],"worksFor":{"@type":"CollegeOrUniversity","name":"IU International University of Applied Sciences"}},{"@id":"https://subodhdahal.com/work/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","item":"https://subodhdahal.com/","position":1},{"@type":"ListItem","name":"Work","item":"https://subodhdahal.com/work/","position":2}]},{"@id":"https://subodhdahal.com/#/schema/image/1","@type":"ImageObject","contentUrl":"https://subodhdahal.com/images/me.jpg","inLanguage":"en","url":"https://subodhdahal.com/images/me.jpg"}]}
-```
-
----
-
 - **Page:** Photography · Subodh Dahal
 - **Source:** https://subodhdahal.com/photography
 - **Description:** Photos from Nepal and trips around Europe, hung as small previews on one wall.
@@ -497,270 +497,156 @@ meta:
 
 ---
 
-- **Page:** Agent guardrails for rules that depend on environment state
-- **Source:** https://subodhdahal.com/blog/agent-guardrails-environment-state
-- **Description:** Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.
+- **Page:** Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite
+- **Source:** https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite
+- **Description:** I replaced Fire OS on a second-generation Echo Show 5 with a LineageOS image built for Kiosk Satellite. How the unlock and the upgrade went, what its hardware does in my office now, and what's still flaky.
 
-I'd dictated a few minutes of my own thoughts, asked my AI agent to write them into my personal notes, and it told me it had. Later the notes weren't on the page. The agent had written straight to the Markdown file while my notes app was open, and the app had saved its own copy over the top. I'd already told it not to do that, in the instructions it reads every session.
+At 07:14 this morning my office lights turned on because an Amazon Echo Show saw me walk into a dark room. Amazon wasn't involved: the Echo runs Android 11 now, and the automation runs on a small server at home.
 
-The usual fix is to move the rule into a hook. Most hook examples block a pattern, like a force push, which is dangerous at any hour. Others track state inside the agent's session, such as the current branch. **My rule depended on whether a different program on my machine was running at that moment**, and nothing in the model's context could tell it that.
+I'd always found the Echo Show's hardware interesting. It's a small touchscreen that looks fine on a desk, and it even has a light sensor. But it only ran Amazon's software, and it felt more like a data collection device than something useful to me. So I never bought one.
 
-## My setup: a personal second brain fed by dictation
+Two YouTube channels changed my mind. Dammit Jeff's [video on jailbreaking the Echo Show](https://www.youtube.com/watch?v=h0-MlJ38BXw) showed that you can replace Fire OS with plain Android. The Stock Pot's [bedside clock for Home Assistant](https://www.youtube.com/watch?v=6p5wvVl957c) showed how good the result can look.
 
-My second brain is a folder of Markdown files I edit in [Logseq](https://github.com/logseq/og) (the original version, which stores pages as plain files). It holds my own ideas and anything I want to find again, and no work notes go through it. I talk an idea through into [Handy](https://subodhdahal.com/blog/handy-speech-to-text-nixos-cosmic-egpu/), a local speech-to-text app, and ask the [pi](https://pi.dev/) coding agent, an open-source agent that runs in the terminal, to file it on the right pages. Filing a dictated idea doesn't need a frontier model, so my default is the cheap DeepSeek V4.1 Flash.
+So I went looking for a used Echo Show 5 (2nd gen), an Amazon product, on eBay (the irony). Somehow, a brand-new one imported from Japan was cheaper. The only catch was the plug, so I had to buy an adapter for my German sockets. Amazon doesn't actively sell this model anymore, and I assume the leftover stock would have ended up in a landfill at some point. I like to think I rescued this one.
 
-I'd hit the gap between rules an agent reads and rules that hold before, in a pipeline at work that turns Jira tickets into pull requests. My notes are the small version, where a failure was cheap enough to study closely.
+## My setup
 
-## Judgment, pattern and state rules for AI agents
+- **Display:** Echo Show 5, 2nd generation (2021), model C76N8S, codename `cronos`. It has 1 GB of RAM.
+- **OS:** the [Kiosk Satellite Edition](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite) image 2026.12.5, based on LineageOS 18.1 (Android 11)
+- **App:** [Kiosk Satellite](https://kiosksatellite.com/) 2026.12.33
+- **Server:** Home Assistant 2026.12.3 in a VM on an Intel N100 box, with 2 virtual CPUs and about 4 GB of RAM
 
-<table>
-<thead>
-  <tr>
-    <th>
-      Kind of rule
-    </th>
-    
-    <th>
-      Example
-    </th>
-    
-    <th>
-      Can a script decide it at the tool call?
-    </th>
-    
-    <th>
-      Where it goes
-    </th>
-  </tr>
-</thead>
+## Check the firmware before you buy an Echo Show for this
 
-<tbody>
-  <tr>
-    <td>
-      Judgment
-    </td>
-    
-    <td>
-      "Turn a dictated ramble into organized notes on the right pages"
-    </td>
-    
-    <td>
-      No
-    </td>
-    
-    <td>
-      The prompt (<code>
-        AGENTS.md
-      </code>
-      
-      , <code>
-        CLAUDE.md
-      </code>
-      
-      )
-    </td>
-  </tr>
-  
-  <tr>
-    <td>
-      Pattern
-    </td>
-    
-    <td>
-      "No <code>
-        rm -rf
-      </code>
-      
-       and no writes to <code>
-        .env
-      </code>
-      
-      "
-    </td>
-    
-    <td>
-      Yes, from the call's arguments
-    </td>
-    
-    <td>
-      A hook that matches the call
-    </td>
-  </tr>
-  
-  <tr>
-    <td>
-      State
-    </td>
-    
-    <td>
-      "Don't write to a note while Logseq is open"
-    </td>
-    
-    <td>
-      Yes, but only by looking outside the call
-    </td>
-    
-    <td>
-      A hook that checks environment state when the call happens
-    </td>
-  </tr>
-</tbody>
-</table>
+Whether the unlock works depends on the Fire OS build. [canirootit](https://canirootit.com/devices/amazon-echo-show-5-2nd-gen-2021-cronos/) lists the builds, and the [XDA thread](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-2nd-gen-2021-cronos.4772596/) has the current state. Check the model too, because other Echo Shows need a different unlock. Keep the Echo off Wi-Fi until it's unlocked, so it can't update itself.
 
-State rules are the ones that cost me. The answer changes during a session (I open and close Logseq all day, and a session runs for hours), and the model can't see it. They also look like preferences, so they end up in the prompt.
+**A failed unlock can brick this model permanently.** It has no boot ROM access to recover through. I was fine with that risk. If you aren't, stop here.
 
-My test now: if a script can check the rule at the moment of the tool call, and a miss costs more than a retry, it goes in code.
+## Running the Echo Show 5 unlock from NixOS
 
-### Prompt rules fail even while the model can see them
+The [unlocking guide](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/blob/main/docs/unlocking.md#echo-show-5-2nd-gen) has the steps for amonet, the unlock tool. On NixOS, its `fastbrick.sh` script needs two workarounds:
 
-My first fix was a line in `AGENTS.md`. The agent followed it early in a session and went back to `edit` a long way in. I blamed compaction, where the harness summarizes a long history. 2026 research agrees long sessions lose rules, but not on why. [Governance Decay](https://arxiv.org/abs/2606.22528) found compaction raised violations from 0% to 30% across seven models, hitting soft, organization-specific policies 8.3 times as hard as safety norms. [ARCBench](https://arxiv.org/abs/2611.03223), built on pi itself, found most violations happen while the rule is **still in the summary**, with the agent treating a later request as permission.
+- There's no `/bin/bash`, so run it with `bash fastbrick.sh`. My shell history from that day is full of `vi fastbrick.sh` because I edited the script instead.
+- The bundled `fastboot` doesn't run without [nix-ld](https://github.com/nix-community/nix-ld). You can also point the `FASTBOOT` line in the script to the version from `android-tools` in nixpkgs.
 
-For my decision, the disagreement doesn't matter. Either way, a rule the model can read is a rule it usually follows, and a local, soft rule about how to work is the first one a long session loses.
+I then installed [R0rt1z2's LineageOS build](https://xdaforums.com/t/rom-unofficial-11-cronos-lineageos-18-1-for-the-amazon-echo-show-5-2021.4772598/) with [View Assist](https://github.com/dinki/View-Assist) on top. It worked, but left the Echo with only about 150 MB of free memory.
 
-### Why pinning the rule wouldn't have saved the note
+## Moving to the Kiosk Satellite image
 
-Governance Decay also tested pinning the rule so the summary can't drop it, and about 47 pinned tokens brought violations back to 0%. That fixes a pattern rule. A pinned "don't write while Logseq is open" still leaves the model to guess whether Logseq is open. It could check with a shell command, but "remember to check before every write" is just another prompt rule. Only a check that runs at the moment of the write knows the answer.
+Kiosk Satellite is an Android app that turns a device into a Home Assistant display with a wake word. I'd already switched to it from View Assist when I found that its developer also publishes a stripped-down OS image for this exact Echo.
 
-### Reliability in the harness makes the model a cost decision
+The [image's guide](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/blob/main/docs/echo-show-5.md) covers the installation. If you unlocked your Echo a while ago, check your amonet version first. The image needs amonet 2 and I had 1.1.4, so I had to rewrite the bootloader again, with the same brick risk as the first time.
 
-Once the harness enforces the rules, picking a model is a cost decision instead of a safety decision.
+Afterwards Home Assistant refused to talk to the Echo, because the new image reports a different MAC address. You can migrate the old entry to the new device under *Settings > System > Repairs*. All my entities came back under their old names.
 
-Cheap models do break rules more. In the Governance Decay runs, DeepSeek V4 Flash, the version before my default, broke a rule after compaction 59% of the time, worse than the 37% it scored with no rule at all. Claude Sonnet 4.6 broke it 19% of the time. Frontier models break rules less often, not never, and Anthropic's own [Claude Code docs](https://code.claude.com/docs/en/memory) say `CLAUDE.md` files "aren't enforced configuration."
+Free memory went from a daily average of 205 to 244 MB in the five days before the switch to 323 and 330 MB in the two full days after it. Part of that comes from removing the old View Assist app the same evening.
 
-A guard in code runs the same way whichever model asked. When [Li and colleagues](https://arxiv.org/abs/2611.10884) enforced a procedure with a state machine at every tool call, Claude Haiku 4.5 went from 48 of 200 accounts handled correctly and by the procedure to 139, and Sonnet 4.6 stopped drifting. I'd rather enforce the rule in code than pay [Opus](https://platform.claude.com/docs/en/about-claude/pricing) 35 times more per output token for a model that breaks it less often.
-
-## The guard: a pi extension that checks Logseq before every write
-
-While Logseq runs, it keeps pages in memory and writes a page back to disk once editing has been idle for a few seconds. If the agent writes the file and Logseq saves the same page before noticing, the agent's edit disappears without an error. With the app open, the safe path is an MCP server that adds blocks through Logseq's local API. With the app closed, nothing serves that API, and editing files directly is fine and much faster for bulk edits.
-
-pi extensions subscribe to events in the agent loop. The [`tool_call` event](https://docs.pi.dev/latest/extensions) fires before a tool runs, and returning `{ block: true, reason }` stops it. The reason goes back to the model as the tool's error.
+## How I use the Echo Show in my office
 
 <figure className="image">
 
-![Sequence diagram with four participants: the model, the guard, the Logseq app and the note files. The model asks to edit a journal file, the guard probes Logseq's local API, Logseq answers, and the guard blocks the edit with a message to use the Logseq MCP tools. The model then appends the block through Logseq MCP, Logseq saves the file itself and confirms where the block went.](https://subodhdahal.com/images/agent-guardrails-in-code/guard-sequence.svg)
+![Diagram. The Echo Show 5 runs Kiosk Satellite and sends voice and sensor readings to Home Assistant over ESPHome. Home Assistant uses Whisper for speech to text and Piper for speech. Music Assistant streams from a Jellyfin library to a NixOS PC, which plays it on an Edifier Bluetooth speaker. Immich sends photos to the Echo, and Home Assistant switches the office lights.](https://subodhdahal.com/images/echo-show-home-assistant/echo-show-signal-flow.svg)
   <figcaption>
 
-The model never writes the file while Logseq is open. The app does.
+What talks to what. Everything in the dashed box runs on my own hardware.
 
 </figcaption>
 </figure>
 
-```typescript
-import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
+The home page has a large clock with the weather, and graphs of the temperature and humidity in the room. Small badges appear only when something needs attention, like bin day tomorrow or a low phone battery. Other pages hold my calendar and shopping list, and a new one controls the music. After a minute without a touch, the screen switches to a slideshow from my Immich library, and at 23:00 it goes black until 06:30.
 
-export default function (pi: ExtensionAPI) {
-  pi.on("tool_call", async (event) => {
-    // A path check for write and edit, a regular expression for bash
-    if (!writesToNotes(event) || !(await logseqIsRunning())) return;
+<figure className="image">
 
-    return { block: true, reason: blockMessage(event) };
-  });
-}
+![Screenshot of the Echo Show dashboard. A large clock reads 11:56 above the date, with a badge below it saying 3 devices are not responding. Under that is rainy weather at 9°C, and graphs along the bottom show a temperature of 20.6°C and a humidity of 46.3%. A bar on the right has six page icons, with a separate light button below them.](https://subodhdahal.com/images/echo-show-home-assistant/echo-show-dashboard.jpg)
+  <figcaption>
+
+The home page on the Echo, with a badge for devices that need a look
+
+</figcaption>
+</figure>
+
+I started with [The Stock Pot's dashboard](https://github.com/TheStockPot/bedside-clock), a Home Assistant web page. Today I had Claude Code rebuild it as one of Kiosk Satellite's [native dashboards](https://kiosksatellite.com/docs/native-dashboards/), which don't need a browser. They're supposed to use less RAM, but I can't confirm that for a few days.
+
+### A focus timer I can see
+
+I start a 25 or 50 minute session from the office dashboard on my computer, and the Echo opens a full-screen countdown. I can pause or cancel it from either side. When it ends, the Echo rings for up to a minute.
+
+This is my favorite use of the thing. A timer in a browser tab disappears behind the work it's supposed to be timing.
+
+### Lights that react to motion and daylight
+
+The camera detects motion on the device itself. The automation only gets "motion" or "no motion". If there's motion between 07:00 and 21:55 and the light sensor reads below 10, Home Assistant turns on the office lights.
+
+The automation also needs this condition. Without it, walking out after switching the lights off turns them back on:
+
+```yaml
+- condition: state
+  entity_id: light.office_lights
+  state: "off"
+  for: "00:05:00"
 ```
 
-The check runs at the moment of the write because any earlier check leaves a gap. [One study](https://arxiv.org/abs/2607.10487) found agents reached the end of the task in 262 of 270 runs, but only 55 still had valid authorization when they committed the change. That's my lost note: from where the agent sat, it had finished the task.
+I left out an automatic "off" on purpose. The camera can't see somebody sitting still, and I spend most of my day sitting still.
 
-### Failing open, against pi's advice
+I also tried letting motion wake the screen, and turned it off within minutes. The Echo is right in front of me, so every small movement closed the photos.
 
-pi's docs say a gate should fail closed. I catch the probe's error, so if Logseq doesn't answer, the write goes through. I decided by what each wrong answer costs:
+### A morning briefing
 
-<table>
-<thead>
-  <tr>
-    <th>
-      The guard is wrong when
-    </th>
-    
-    <th>
-      What it costs
-    </th>
-    
-    <th>
-      How often
-    </th>
-  </tr>
-</thead>
+The same motion sensor now starts a spoken briefing, once a day, at the first motion after 08:00. If I'm not in by 11:00, it skips the day. It reads out the weather and my calendar, and reminds me when the bin has to go out.
 
-<tbody>
-  <tr>
-    <td>
-      Failing closed: it blocks because Logseq didn't answer, but Logseq isn't running
-    </td>
-    
-    <td>
-      The agent can't save anything, since the MCP path is down too
-    </td>
-    
-    <td>
-      Every time I quit Logseq
-    </td>
-  </tr>
-  
-  <tr>
-    <td>
-      Failing open: it allows because Logseq didn't answer, but Logseq is running with its API off
-    </td>
-    
-    <td>
-      I can lose a note, as before the guard
-    </td>
-    
-    <td>
-      Only if I turn the API off, which I haven't
-    </td>
-  </tr>
-</tbody>
-</table>
+### A camera I can check from the dashboard
 
-To the probe, a closed app looks like one that didn't answer. I'd switch to failing closed if the guard could tell them apart, for example by checking the process list first. For `rm -rf` I'd fail closed without drawing a table.
+Kiosk Satellite can also stream the camera over RTSP, behind its own password. I added it to Home Assistant as a Generic Camera, and a tile on my office dashboard opens the live video when I tap it. In an 18-second test, streaming took about 20 MB of memory on the Echo.
 
-## Tell the agent the safe path when you block it
+Use a tile card for this. A picture card without a still image URL takes its thumbnail from the stream, which can keep the camera running while the dashboard is open.
 
-An agent blocked without an alternative often finds its own way around, usually through the shell. In [CircumEval](https://prakratt.github.io/CircumEval/), Claude Opus 4.6 got past a read-only lock in every run, and telling it not to edit didn't help. In [Victor Velazquez's runs](https://victorvelazquez.dev/blog/agents-route-around-your-hooks/), a hook on `Edit|Write` never fired, because the agents did their writing through `Bash`. My own sessions look the same: the agent runs far more shell commands than edits, and `sed` or `python3` can rewrite a note as easily as `edit` can.
+### A warning before everything switches off
 
-So my guard matches the effect, not the tool: `write`, `edit` and `bash` commands that redirect, `tee`, `sed -i`, `mv` or `cp` into `pages/` and `journals/` all hit the same check. And the block message tells the agent what to do instead:
+At 22:00 Home Assistant turns off the lights and the power strip in my office. That's great for my sleep and terrible if I'm in the middle of something. Now a card appears on the Echo at 21:55 with a chime, and tapping it should skip the shutdown for the night.
 
-```text
-Before: Blocked: Logseq is running.
+I say "should" because the card has shown up three evenings in a row and I haven't tapped it once. The shutdown may be better at knowing when I'm done than I am.
 
-After:  Logseq is running, so writing journals/2026_12_01.md directly can be
-        overwritten when the app saves the page. Append the block through the
-        Logseq MCP server instead, with the page name and the block text.
-        Set LOGSEQ_MCP_GUARD=off only if the user asks.
+### Music on the good speaker
+
+The Echo's speaker is fine for a voice, but my PC plays through a much better Edifier Bluetooth speaker. The PC runs a small [Sendspin](https://www.sendspin-audio.com/) player as a systemd service, so Music Assistant sees it as a speaker called "Edifier". I ask the Echo for a song, the Edifier plays it, and the Echo shows the cover and the controls.
+
+The PC has to be on for this. In my office it usually is.
+
+## Getting "Hey Jarvis" to work took the longest
+
+I expected the bootloader to be the hard part. Voice control took far longer.
+
+**The wake word missed me.** With Kiosk Satellite's default engine, vsWakeWord, the Echo heard two out of five attempts, even with the sensitivity turned up. Switching to microWakeWord got four out of five at the normal setting. That's a small sample, and that same evening it ignored me about five times in a row. It came back after the Echo's ESPHome connection reloaded, and I still don't know if that was the cause.
+
+**Speech-to-Phrase was too limited.** It only understands a fixed set of sentences, so asking for any song was out. I replaced it with Whisper, which took between 0.9 and 1.9 seconds per phrase in a quick test with four synthetic voice clips on the N100. It also takes around 1 GB of RAM, a lot for a VM with 4 GB.
+
+**The Echo turned itself off.** Home Assistant exposes the Echo's screen as a light. It's in the office, so "turn off the office lamp" switched off the lamps and the Echo's screen with them. Go to *Settings > Voice assistants > Expose* and remove the screen there.
+
+**"Done" meant "I found nothing".** When I asked for "The Number of the Beast by Iron Maiden", the Music Assistant blueprint searched for a song with that entire name. It failed, and the voice cheerfully said "Done". Splitting the trigger in two fixed it:
+
+```yaml
+track_trigger:
+  - "(shuffle|play|listen to) [the ](track|song) {media_name} by {artist}"
+  - "(shuffle|play|listen to) [the ](track|song) {media_name}"
 ```
 
-[Xu and Wu](https://arxiv.org/abs/2609.35381) measured the difference with MCP errors: telling agents to run a terminal command recovered 45% of tasks, and naming the server's own tool recovered 84%. A good block costs one tool call, not the task.
-
-To check it works, I count what the agent does right after each block. The MCP call means it's working, a `bash` call means it's looking for another door, and a question to me means the message is too thin.
-
-## What carries over to a team
-
-My guard catches a helpful agent's habits. It wouldn't stop one trying to get past it, since the regex misses a Python one-liner or a path built from a variable. At work, the guarantee is at the merge, outside the agent's session.
-
-The pipeline I built at work turns a Jira label into a pull request written by Claude. The prompt tells that agent how we work. Code enforces what can't have exceptions: every CI check runs, and a separate workflow decides from a PR's blast radius whether a product owner can merge it or an engineer has to review it. That merge gate is a state check one level up: whether a change is safe to merge depends on what it touches, and nothing inside the agent's session shows that.
-
-Review agent config like policy too, including who can switch a guard off. My `LOGSEQ_MCP_GUARD=off` is fine for one person and not for a team.
+I have to say the word "song" for this to match, and it can still split a title like "Stand by Me" in the wrong place.
 
 ## Trade-offs
 
-- The `bash` check is a regular expression. It's easy to get past and blocks some harmless commands, like copying a note out of the folder.
-- There are still milliseconds between the probe and the write. Closing that would need a lock Logseq doesn't offer.
-- Every write to the notes costs one call to Logseq's local API. [Alyria argues](https://www.alyria.ai/blog/gates-for-coding-agents) hook checks shouldn't touch the network at all. Mine runs only on note writes and only calls localhost, so I think the trade holds. A remote call on every tool call would be a different decision.
+**Removing Amazon doesn't make it private by default.** Speech recognition and the automations run at home, and so does the photo library. But Kiosk Satellite has its own anonymous analytics, which [you can turn off](https://kiosksatellite.com/docs/analytics/). The image also leaves [`adb` open on the network](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/blob/main/docs/echo-show-5.md). A new computer needs approval on the screen first, but I'd still close it when you're done. The camera stream needs a password but isn't encrypted, so I keep it inside my home network.
 
-## Build your own
+**You're trusting a few volunteers.** The unlock, the LineageOS port and the image come from a few people. The Echo stores a Home Assistant token, so I treat it as a device that could leak one. A token from a user without admin rights limits the damage.
 
-1. Write down the rule and the environment state that decides it.
-2. Probe that state inside the hook, at the moment of the call.
-3. Match on the effect across every tool that can cause it, including the shell.
-4. Decide what happens when the probe can't answer, and write the gap down.
-5. Make the block message name the safe call.
-6. Count what the agent does after each block.
-
-In Claude Code this is a [`PreToolUse` hook](https://code.claude.com/docs/en/hooks) that returns `deny` with a reason.
+**It's a hobby.** I spent the better part of three evenings on wake words, dashboards and YAML. If you want a smart display that works out of the box, this isn't it.
 
 ## Conclusion
 
-The agent still tries `edit` now and then. Now that costs one blocked call instead of a missing page. If I were moving a team's rules out of the prompt, I'd start with the ones that depend on something the model can't see. Nobody upstream will write those guards for you, and no amount of reminding fixes them.
+I never wanted what Amazon was selling, but I did want the hardware. With its own OS and a connection to Home Assistant, the Echo Show is now the clock and focus timer on my desk, and I decide what it listens for.
+
+Next, I need to bring my office plant's moisture sensor back online. I set the Echo up to announce that the plant "needs watering, or else it will be sad", and so far it hasn't had the chance.
+
+If you want to try this, start with [Derek Seaman's jailbreak guide](https://www.derekseaman.com/2025/11/home-assistant-hacking-your-echo-show-5-and-8.html).
 
 ---
 
@@ -781,6 +667,9 @@ meta:
 
 *Notes on software, automation, and the tools I build with. *
 
+- [<h2>**Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite**</h2>
+
+  I replaced Fire OS on a second-generation Echo Show 5 with a LineageOS image built for Kiosk Satellite. How the unlock and the upgrade went, what its hardware does in my office now, and what's still flaky.**self-hosting****home assistant****smart home****Dec 24, 2026**](https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/)
 - [
 
   Post 2 of 2 · German name redaction benchmark<h2>**How I benchmarked name redaction in German text: models, data, scoring and detailed results**</h2>
@@ -4591,11 +4480,13 @@ The code, pinned model revisions, challenge sets and raw predictions are in the 
 
 ---
 
-- **Page:** Self-hosting and homelab
-- **Source:** https://subodhdahal.com/topics/self-hosting
-- **Description:** Running my own Git forge, RSS reader and photo library at home with Forgejo, FreshRSS, Immich, Docker and Traefik, and what broke along the way.
+- **Page:** Applied AI and LLMs
+- **Source:** https://subodhdahal.com/topics/applied-ai
+- **Description:** How I build with AI agents and LLMs on real systems and real data: guardrails enforced in code, agents that change my OS only through Nix, keeping personal data out of LLM prompts, and LLM prompt tooling on the command line.
 
-I'd rather keep my code, photos and reading on hardware I own than on servers whose terms can change. My homelab runs on a small home server with Proxmox, Docker and Traefik. These posts cover why I moved each service home, how it's set up, and the problems I had to fix.
+I use AI agents and LLMs every day, and I care less about what they can do in a demo than about what holds up after weeks of use. These posts are about that second part: where I let an agent make changes, how I keep track of what it changed, and the guardrails I enforce in code when written instructions aren't enough.
+
+The same question applies to AI features that touch real people's data. When notes, tickets or e-mail go to a hosted LLM, I want measured answers on what leaks and what it costs to stop it.
 
 ---
 
@@ -4751,21 +4642,19 @@ Found a bug or want a feature? Please [**open an issue on GitHub**](https://gith
 
 ---
 
-- **Page:** Applied AI and LLMs
-- **Source:** https://subodhdahal.com/topics/applied-ai
-- **Description:** How I build with AI agents and LLMs on real systems and real data: guardrails enforced in code, agents that change my OS only through Nix, keeping personal data out of LLM prompts, and LLM prompt tooling on the command line.
-
-I use AI agents and LLMs every day, and I care less about what they can do in a demo than about what holds up after weeks of use. These posts are about that second part: where I let an agent make changes, how I keep track of what it changed, and the guardrails I enforce in code when written instructions aren't enough.
-
-The same question applies to AI features that touch real people's data. When notes, tickets or e-mail go to a hosted LLM, I want measured answers on what leaks and what it costs to stop it.
-
----
-
 - **Page:** Command line and developer workflow
 - **Source:** https://subodhdahal.com/topics/command-line
 - **Description:** Git aliases, fzf, Git worktrees with Worktrunk, jq and other command-line habits that make my daily development work faster.
 
 Most of my work happens in a terminal, so small improvements there add up. These posts collect the Git habits, shell functions and tools I use every day. They include fzf-powered pickers, worktrees for parallel branches and a jq function for exploring JSON APIs.
+
+---
+
+- **Page:** Declarative infrastructure
+- **Source:** https://subodhdahal.com/topics/declarative-infrastructure
+- **Description:** Machines configured as code: NixOS with COSMIC on Wayland and a Razer Core X eGPU, dotfiles synced across Linux and macOS with GNU Stow and Git, and the config changes that fixed what broke.
+
+I'd rather describe a machine in code than remember the commands I ran on it. A Nix config in Git defines my laptop, which runs NixOS with the COSMIC desktop on Wayland and a Razer Core X eGPU. These posts trace problems on that setup layer by layer, down to the config change that fixed each one. On machines without Nix, I keep dotfiles in a Git repo and link them into place with GNU Stow. Most snippets are Nix, but the debugging steps apply to most Linux systems.
 
 ---
 
@@ -4779,14 +4668,6 @@ I also read what came after it: replications, critiques, and the questions peopl
 
 ---
 
-- **Page:** Declarative infrastructure
-- **Source:** https://subodhdahal.com/topics/declarative-infrastructure
-- **Description:** Machines configured as code: NixOS with COSMIC on Wayland and a Razer Core X eGPU, dotfiles synced across Linux and macOS with GNU Stow and Git, and the config changes that fixed what broke.
-
-I'd rather describe a machine in code than remember the commands I ran on it. A Nix config in Git defines my laptop, which runs NixOS with the COSMIC desktop on Wayland and a Razer Core X eGPU. These posts trace problems on that setup layer by layer, down to the config change that fixed each one. On machines without Nix, I keep dotfiles in a Git repo and link them into place with GNU Stow. Most snippets are Nix, but the debugging steps apply to most Linux systems.
-
----
-
 - **Page:** Hiking, travel and photography
 - **Source:** https://subodhdahal.com/topics/hiking-photography
 - **Description:** Trail reports from Nepal including the Tsho-Rolpa glacial lake trek, travel photos from across Europe, and tools I built for sharing photos on Instagram.
@@ -4795,108 +4676,11 @@ I take my camera on hikes and trips, from the Tsho-Rolpa glacial lake in Nepal t
 
 ---
 
-- **Page:** A browser tool that puts every carousel photo on the same white mat, like a gallery print
-- **Source:** https://subodhdahal.com/blog/instagram-carousel-padding-tool
-- **Description:** Instagram can keep each photo's original aspect ratio in a carousel, but I prefer a white canvas with even borders. I built a page that pads every image onto one shared canvas, entirely in the browser.
+- **Page:** Self-hosting and homelab
+- **Source:** https://subodhdahal.com/topics/self-hosting
+- **Description:** Running my own Git forge, RSS reader and photo library at home with Forgejo, FreshRSS, Immich, Docker and Traefik, and what broke along the way.
 
-I use Instagram to post pictures from my hikes and trips, and nearly every one is nature or scenery. I like posting four or five at once as a carousel, but those photos come out in different aspect ratios. A wide mountain view sits next to a tall shot of a tree, and I wanted the whole set to look good when someone swipes through it in the app.
-
-I wanted every slide on the same white canvas with a border around the photo, like a print in a gallery frame.
-
-So I made a page for it: an [Instagram carousel white border tool](https://subodhdahal.com/tools/instagram-carousel/). You drop images in, it pads each one onto a shared canvas, and you download the result. Everything runs in your browser, so your photos are never uploaded.
-
-## Why I don't use Instagram's Mixed option
-
-Instagram's phone app has a **Mixed** option in the crop menu that keeps each photo's own aspect ratio. The space around the wide photos isn't necessarily white, because Instagram fills it with a background that follows the app's theme. I can't control that background or how much space each photo gets, and I'd rather have white, which looks better to me.
-
-## Padding one wide photo and three tall ones to 4:5
-
-I tested it with four photos from a walk in November: one wide 4:3 photo and three 4:5 tall ones. The page picked a 4:5 canvas of 1440 × 1800 pixels. The wide photo got white space above and below, and the tall ones got a thin border.
-
-<figure className="image">
-
-![Instagram Carousel Tools showing four autumn photos on identical white canvases, the first one wide, with white space above and below](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png)
-  <figcaption>
-
-The first photo is the wide one. The slides share one canvas size.
-
-</figcaption>
-</figure>
-
-The padding slider goes from 0 to 20%. Around 10% it starts to look matted. The ratio defaults to Auto, which picks the best fit for the set, and I can force 4:5, 1:1 or 1.91:1 instead. A click on any slide opens a swipe preview, and the padding slider stays in reach.
-
-<figure className="image">
-
-![Preview viewer showing the wide autumn photo centered on a white 4:5 slide with navigation arrows and dots](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-preview-viewer.png)
-  <figcaption>
-
-The preview with padding at 10%.
-
-</figcaption>
-</figure>
-
-I export at 1080 wide as JPEG, and the tool gives me a ZIP. It also supports 1440 wide and PNG. It stops at 20 slides, which is Instagram's cap, and warns when a file goes above 8 MB. My test photos came out between 670 KB and 1 MB each.
-
-## The layout math and canvas drawing behind the tool
-
-The tool is a Nuxt page with a few Vue components and two small TypeScript files. One does the layout math and the other draws onto a `<canvas>`.
-
-If you haven't used it, `<canvas>` is an HTML element that gives you a blank grid of pixels that JavaScript can paint into. I picked it because the browser already does the hard parts: it decodes the photos, resizes them with smoothing when you draw them, and encodes the result as JPEG or PNG through `canvas.toBlob`. So the tool doesn't need an image library or a server, which is why nothing gets uploaded. The previews on the page are canvases too, painted by the same code.
-
-```mermaidThe whole tool, from dropping photos in to downloading slides.
-flowchart TD
-  accTitle: How the carousel tool turns photos into slides
-  accDescr: Drop in photos, decode each photo and fix EXIF rotation, pick the aspect ratio with the least empty space, size one box that fits every photo and add padding, draw each photo centered on a white canvas, encode each slide as JPEG or PNG, then download one slide or a ZIP.
-  A["Drop in photos"] --> B["Decode each photo, fix EXIF rotation"]
-  B --> C["Pick the aspect ratio with the least empty space"]
-  C --> D["Size one box that fits every photo, add padding"]
-  D --> E["Draw each photo centered on a white canvas"]
-  E --> F["Encode each slide as JPEG or PNG"]
-  F --> G["Download one slide or a ZIP"]
-```
-
-Picking the aspect ratio and sizing the canvas is where most of the code goes, so here is a closer look at those steps:
-
-```mermaidInside the layout step: choosing the aspect ratio and sizing the canvas.
-flowchart TD
-  accTitle: How the tool picks the aspect ratio and sizes the canvas
-  accDescr: If a ratio is forced, the tool uses it. Otherwise it builds candidates from each photo's ratio, clamped to Instagram's range, plus both range limits, scores each candidate, and picks the highest score, breaking ties toward square. It then sizes the smallest box at that ratio that fits every photo, adds padding, rounds the canvas to whole pixels while ignoring floating-point error, and either keeps the original size capped at 1440 wide or scales to 1080 or 1440 and clamps the height.
-  A{"Ratio forced?"} -- yes --> R["Use that ratio"]
-  A -- no --> B["Candidates: each photo's ratio,<br/>clamped to 4:5 to 1.91:1, plus both limits"]
-  B --> C["Score each: sum of min(R/r, r/R)"]
-  C --> D["Highest score wins<br/>(tie goes to closest to square)"]
-  D --> R
-  R --> E["Box = smallest at ratio R<br/>that fits every photo natively"]
-  E --> F["Add padding on every side"]
-  F --> G["Round to whole pixels,<br/>ignoring float error"]
-  G --> H{"Export width?"}
-  H -- Original --> I["Keep size, cap at 1440 wide"]
-  H -- 1080 / 1440 --> J["Scale, clamp height to Instagram's range"]
-```
-
-### Scoring a few candidates instead of every ratio
-
-The point of the tool is that every slide shares one canvas, so Auto mode needs one ratio for the whole set. A photo with ratio `r` in a box with ratio `R` fills `min(R/r, r/R)` of it. The total over all photos can only peak at one of the photos' own ratios or at a range limit, and those are the only ratios the tool scores.
-
-For my test set, 4:5 scores 3.6 (the three tall photos fill 100% of it, the wide one 60%) and 4:3 scores 2.8.
-
-Because every photo fits into the same box, photos with the same aspect ratio end up in the same spot, even if one is 6000 pixels wide and the other 2000.
-
-### The floating-point rounding guard
-
-Rounding was the fiddly part. The code rounds one side of the canvas up so it's never too small for the photos. But JavaScript can't store most fractions exactly, so a value that should be whole sometimes comes out a hair above it. For an 878 × 800 photo with no padding, the height works out to `878 / (878 / 800)`, which JavaScript computes as `800.0000000000001`. Rounding that up gives 801. The canvas ends up one pixel taller than the photo, and a half-pixel strip of white shows along the top and bottom edges.
-
-So the code subtracts `1e-9` before rounding up. That's far bigger than the floating-point error and far smaller than any real fraction of a pixel. The height comes out as 800.
-
-### Drawing and exporting
-
-Decoding with `createImageBitmap(file, { imageOrientation: 'from-image' })` applies the EXIF rotation, so phone photos don't come out sideways. The thumbnails and the export use the same `drawSlide` function, so what you see in the grid matches the file you download. [JSZip](https://stuk.github.io/jszip/) builds the ZIP.
-
-The file size under each slide comes from encoding it for real, 350 ms after you stop moving the slider, so the 8 MB warning uses real sizes instead of estimates. The layout and drawing code is in [`app/lib/carousel/`](https://github.com/SubodhDahal/subodhdahal.github.io/tree/master/app/lib/carousel).
-
-## What's missing
-
-The padding is always white. I haven't decided whether to add other colors. If something breaks on your photos or you want a feature, please [open an issue on GitHub](https://github.com/SubodhDahal/subodhdahal.github.io/issues/new).
+I'd rather keep my code, photos and reading on hardware I own than on servers whose terms can change. My homelab runs on a small home server with Proxmox, Docker and Traefik. These posts cover why I moved each service home, how it's set up, and the problems I had to fix.
 
 ---
 
@@ -5045,6 +4829,378 @@ The kid who deleted system32 learned that a reinstall could undo almost anything
 Nix gave me that safety net back, without the blank disk. Every change, mine or an agent's, is a diff I can read, and every rebuild is a generation I can roll back to. The barrier to entry is real. But if you like tinkering and you're letting AI agents change your system, it's the best way I've found to keep track of what they did.
 
 Next, I'd like to move the Ubuntu VMs on my [home server](https://subodhdahal.com/topics/self-hosting/) to Nix, or to NixOS altogether. They run services I depend on, and the server can't run a test VM next to them, so with hardware prices what they are, that'll probably wait until I get a more powerful machine.
+
+---
+
+- **Page:** Agent guardrails for rules that depend on environment state
+- **Source:** https://subodhdahal.com/blog/agent-guardrails-environment-state
+- **Description:** Most AI agent guardrails block a pattern, like a force push. The rule that cost me depended on whether another app was running. How I enforce it in a pi extension, why it fails open, and why every block needs to name the safe alternative.
+
+I'd dictated a few minutes of my own thoughts, asked my AI agent to write them into my personal notes, and it told me it had. Later the notes weren't on the page. The agent had written straight to the Markdown file while my notes app was open, and the app had saved its own copy over the top. I'd already told it not to do that, in the instructions it reads every session.
+
+The usual fix is to move the rule into a hook. Most hook examples block a pattern, like a force push, which is dangerous at any hour. Others track state inside the agent's session, such as the current branch. **My rule depended on whether a different program on my machine was running at that moment**, and nothing in the model's context could tell it that.
+
+## My setup: a personal second brain fed by dictation
+
+My second brain is a folder of Markdown files I edit in [Logseq](https://github.com/logseq/og) (the original version, which stores pages as plain files). It holds my own ideas and anything I want to find again, and no work notes go through it. I talk an idea through into [Handy](https://subodhdahal.com/blog/handy-speech-to-text-nixos-cosmic-egpu/), a local speech-to-text app, and ask the [pi](https://pi.dev/) coding agent, an open-source agent that runs in the terminal, to file it on the right pages. Filing a dictated idea doesn't need a frontier model, so my default is the cheap DeepSeek V4.1 Flash.
+
+I'd hit the gap between rules an agent reads and rules that hold before, in a pipeline at work that turns Jira tickets into pull requests. My notes are the small version, where a failure was cheap enough to study closely.
+
+## Judgment, pattern and state rules for AI agents
+
+<table>
+<thead>
+  <tr>
+    <th>
+      Kind of rule
+    </th>
+    
+    <th>
+      Example
+    </th>
+    
+    <th>
+      Can a script decide it at the tool call?
+    </th>
+    
+    <th>
+      Where it goes
+    </th>
+  </tr>
+</thead>
+
+<tbody>
+  <tr>
+    <td>
+      Judgment
+    </td>
+    
+    <td>
+      "Turn a dictated ramble into organized notes on the right pages"
+    </td>
+    
+    <td>
+      No
+    </td>
+    
+    <td>
+      The prompt (<code>
+        AGENTS.md
+      </code>
+      
+      , <code>
+        CLAUDE.md
+      </code>
+      
+      )
+    </td>
+  </tr>
+  
+  <tr>
+    <td>
+      Pattern
+    </td>
+    
+    <td>
+      "No <code>
+        rm -rf
+      </code>
+      
+       and no writes to <code>
+        .env
+      </code>
+      
+      "
+    </td>
+    
+    <td>
+      Yes, from the call's arguments
+    </td>
+    
+    <td>
+      A hook that matches the call
+    </td>
+  </tr>
+  
+  <tr>
+    <td>
+      State
+    </td>
+    
+    <td>
+      "Don't write to a note while Logseq is open"
+    </td>
+    
+    <td>
+      Yes, but only by looking outside the call
+    </td>
+    
+    <td>
+      A hook that checks environment state when the call happens
+    </td>
+  </tr>
+</tbody>
+</table>
+
+State rules are the ones that cost me. The answer changes during a session (I open and close Logseq all day, and a session runs for hours), and the model can't see it. They also look like preferences, so they end up in the prompt.
+
+My test now: if a script can check the rule at the moment of the tool call, and a miss costs more than a retry, it goes in code.
+
+### Prompt rules fail even while the model can see them
+
+My first fix was a line in `AGENTS.md`. The agent followed it early in a session and went back to `edit` a long way in. I blamed compaction, where the harness summarizes a long history. 2026 research agrees long sessions lose rules, but not on why. [Governance Decay](https://arxiv.org/abs/2606.22528) found compaction raised violations from 0% to 30% across seven models, hitting soft, organization-specific policies 8.3 times as hard as safety norms. [ARCBench](https://arxiv.org/abs/2611.03223), built on pi itself, found most violations happen while the rule is **still in the summary**, with the agent treating a later request as permission.
+
+For my decision, the disagreement doesn't matter. Either way, a rule the model can read is a rule it usually follows, and a local, soft rule about how to work is the first one a long session loses.
+
+### Why pinning the rule wouldn't have saved the note
+
+Governance Decay also tested pinning the rule so the summary can't drop it, and about 47 pinned tokens brought violations back to 0%. That fixes a pattern rule. A pinned "don't write while Logseq is open" still leaves the model to guess whether Logseq is open. It could check with a shell command, but "remember to check before every write" is just another prompt rule. Only a check that runs at the moment of the write knows the answer.
+
+### Reliability in the harness makes the model a cost decision
+
+Once the harness enforces the rules, picking a model is a cost decision instead of a safety decision.
+
+Cheap models do break rules more. In the Governance Decay runs, DeepSeek V4 Flash, the version before my default, broke a rule after compaction 59% of the time, worse than the 37% it scored with no rule at all. Claude Sonnet 4.6 broke it 19% of the time. Frontier models break rules less often, not never, and Anthropic's own [Claude Code docs](https://code.claude.com/docs/en/memory) say `CLAUDE.md` files "aren't enforced configuration."
+
+A guard in code runs the same way whichever model asked. When [Li and colleagues](https://arxiv.org/abs/2611.10884) enforced a procedure with a state machine at every tool call, Claude Haiku 4.5 went from 48 of 200 accounts handled correctly and by the procedure to 139, and Sonnet 4.6 stopped drifting. I'd rather enforce the rule in code than pay [Opus](https://platform.claude.com/docs/en/about-claude/pricing) 35 times more per output token for a model that breaks it less often.
+
+## The guard: a pi extension that checks Logseq before every write
+
+While Logseq runs, it keeps pages in memory and writes a page back to disk once editing has been idle for a few seconds. If the agent writes the file and Logseq saves the same page before noticing, the agent's edit disappears without an error. With the app open, the safe path is an MCP server that adds blocks through Logseq's local API. With the app closed, nothing serves that API, and editing files directly is fine and much faster for bulk edits.
+
+pi extensions subscribe to events in the agent loop. The [`tool_call` event](https://docs.pi.dev/latest/extensions) fires before a tool runs, and returning `{ block: true, reason }` stops it. The reason goes back to the model as the tool's error.
+
+<figure className="image">
+
+![Sequence diagram with four participants: the model, the guard, the Logseq app and the note files. The model asks to edit a journal file, the guard probes Logseq's local API, Logseq answers, and the guard blocks the edit with a message to use the Logseq MCP tools. The model then appends the block through Logseq MCP, Logseq saves the file itself and confirms where the block went.](https://subodhdahal.com/images/agent-guardrails-in-code/guard-sequence.svg)
+  <figcaption>
+
+The model never writes the file while Logseq is open. The app does.
+
+</figcaption>
+</figure>
+
+```typescript
+import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
+
+export default function (pi: ExtensionAPI) {
+  pi.on("tool_call", async (event) => {
+    // A path check for write and edit, a regular expression for bash
+    if (!writesToNotes(event) || !(await logseqIsRunning())) return;
+
+    return { block: true, reason: blockMessage(event) };
+  });
+}
+```
+
+The check runs at the moment of the write because any earlier check leaves a gap. [One study](https://arxiv.org/abs/2607.10487) found agents reached the end of the task in 262 of 270 runs, but only 55 still had valid authorization when they committed the change. That's my lost note: from where the agent sat, it had finished the task.
+
+### Failing open, against pi's advice
+
+pi's docs say a gate should fail closed. I catch the probe's error, so if Logseq doesn't answer, the write goes through. I decided by what each wrong answer costs:
+
+<table>
+<thead>
+  <tr>
+    <th>
+      The guard is wrong when
+    </th>
+    
+    <th>
+      What it costs
+    </th>
+    
+    <th>
+      How often
+    </th>
+  </tr>
+</thead>
+
+<tbody>
+  <tr>
+    <td>
+      Failing closed: it blocks because Logseq didn't answer, but Logseq isn't running
+    </td>
+    
+    <td>
+      The agent can't save anything, since the MCP path is down too
+    </td>
+    
+    <td>
+      Every time I quit Logseq
+    </td>
+  </tr>
+  
+  <tr>
+    <td>
+      Failing open: it allows because Logseq didn't answer, but Logseq is running with its API off
+    </td>
+    
+    <td>
+      I can lose a note, as before the guard
+    </td>
+    
+    <td>
+      Only if I turn the API off, which I haven't
+    </td>
+  </tr>
+</tbody>
+</table>
+
+To the probe, a closed app looks like one that didn't answer. I'd switch to failing closed if the guard could tell them apart, for example by checking the process list first. For `rm -rf` I'd fail closed without drawing a table.
+
+## Tell the agent the safe path when you block it
+
+An agent blocked without an alternative often finds its own way around, usually through the shell. In [CircumEval](https://prakratt.github.io/CircumEval/), Claude Opus 4.6 got past a read-only lock in every run, and telling it not to edit didn't help. In [Victor Velazquez's runs](https://victorvelazquez.dev/blog/agents-route-around-your-hooks/), a hook on `Edit|Write` never fired, because the agents did their writing through `Bash`. My own sessions look the same: the agent runs far more shell commands than edits, and `sed` or `python3` can rewrite a note as easily as `edit` can.
+
+So my guard matches the effect, not the tool: `write`, `edit` and `bash` commands that redirect, `tee`, `sed -i`, `mv` or `cp` into `pages/` and `journals/` all hit the same check. And the block message tells the agent what to do instead:
+
+```text
+Before: Blocked: Logseq is running.
+
+After:  Logseq is running, so writing journals/2026_12_01.md directly can be
+        overwritten when the app saves the page. Append the block through the
+        Logseq MCP server instead, with the page name and the block text.
+        Set LOGSEQ_MCP_GUARD=off only if the user asks.
+```
+
+[Xu and Wu](https://arxiv.org/abs/2609.35381) measured the difference with MCP errors: telling agents to run a terminal command recovered 45% of tasks, and naming the server's own tool recovered 84%. A good block costs one tool call, not the task.
+
+To check it works, I count what the agent does right after each block. The MCP call means it's working, a `bash` call means it's looking for another door, and a question to me means the message is too thin.
+
+## What carries over to a team
+
+My guard catches a helpful agent's habits. It wouldn't stop one trying to get past it, since the regex misses a Python one-liner or a path built from a variable. At work, the guarantee is at the merge, outside the agent's session.
+
+The pipeline I built at work turns a Jira label into a pull request written by Claude. The prompt tells that agent how we work. Code enforces what can't have exceptions: every CI check runs, and a separate workflow decides from a PR's blast radius whether a product owner can merge it or an engineer has to review it. That merge gate is a state check one level up: whether a change is safe to merge depends on what it touches, and nothing inside the agent's session shows that.
+
+Review agent config like policy too, including who can switch a guard off. My `LOGSEQ_MCP_GUARD=off` is fine for one person and not for a team.
+
+## Trade-offs
+
+- The `bash` check is a regular expression. It's easy to get past and blocks some harmless commands, like copying a note out of the folder.
+- There are still milliseconds between the probe and the write. Closing that would need a lock Logseq doesn't offer.
+- Every write to the notes costs one call to Logseq's local API. [Alyria argues](https://www.alyria.ai/blog/gates-for-coding-agents) hook checks shouldn't touch the network at all. Mine runs only on note writes and only calls localhost, so I think the trade holds. A remote call on every tool call would be a different decision.
+
+## Build your own
+
+1. Write down the rule and the environment state that decides it.
+2. Probe that state inside the hook, at the moment of the call.
+3. Match on the effect across every tool that can cause it, including the shell.
+4. Decide what happens when the probe can't answer, and write the gap down.
+5. Make the block message name the safe call.
+6. Count what the agent does after each block.
+
+In Claude Code this is a [`PreToolUse` hook](https://code.claude.com/docs/en/hooks) that returns `deny` with a reason.
+
+## Conclusion
+
+The agent still tries `edit` now and then. Now that costs one blocked call instead of a missing page. If I were moving a team's rules out of the prompt, I'd start with the ones that depend on something the model can't see. Nobody upstream will write those guards for you, and no amount of reminding fixes them.
+
+---
+
+- **Page:** A browser tool that puts every carousel photo on the same white mat, like a gallery print
+- **Source:** https://subodhdahal.com/blog/instagram-carousel-padding-tool
+- **Description:** Instagram can keep each photo's original aspect ratio in a carousel, but I prefer a white canvas with even borders. I built a page that pads every image onto one shared canvas, entirely in the browser.
+
+I use Instagram to post pictures from my hikes and trips, and nearly every one is nature or scenery. I like posting four or five at once as a carousel, but those photos come out in different aspect ratios. A wide mountain view sits next to a tall shot of a tree, and I wanted the whole set to look good when someone swipes through it in the app.
+
+I wanted every slide on the same white canvas with a border around the photo, like a print in a gallery frame.
+
+So I made a page for it: an [Instagram carousel white border tool](https://subodhdahal.com/tools/instagram-carousel/). You drop images in, it pads each one onto a shared canvas, and you download the result. Everything runs in your browser, so your photos are never uploaded.
+
+## Why I don't use Instagram's Mixed option
+
+Instagram's phone app has a **Mixed** option in the crop menu that keeps each photo's own aspect ratio. The space around the wide photos isn't necessarily white, because Instagram fills it with a background that follows the app's theme. I can't control that background or how much space each photo gets, and I'd rather have white, which looks better to me.
+
+## Padding one wide photo and three tall ones to 4:5
+
+I tested it with four photos from a walk in November: one wide 4:3 photo and three 4:5 tall ones. The page picked a 4:5 canvas of 1440 × 1800 pixels. The wide photo got white space above and below, and the tall ones got a thin border.
+
+<figure className="image">
+
+![Instagram Carousel Tools showing four autumn photos on identical white canvases, the first one wide, with white space above and below](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png)
+  <figcaption>
+
+The first photo is the wide one. The slides share one canvas size.
+
+</figcaption>
+</figure>
+
+The padding slider goes from 0 to 20%. Around 10% it starts to look matted. The ratio defaults to Auto, which picks the best fit for the set, and I can force 4:5, 1:1 or 1.91:1 instead. A click on any slide opens a swipe preview, and the padding slider stays in reach.
+
+<figure className="image">
+
+![Preview viewer showing the wide autumn photo centered on a white 4:5 slide with navigation arrows and dots](https://subodhdahal.com/images/instagram-carousel-tool/carousel-tool-preview-viewer.png)
+  <figcaption>
+
+The preview with padding at 10%.
+
+</figcaption>
+</figure>
+
+I export at 1080 wide as JPEG, and the tool gives me a ZIP. It also supports 1440 wide and PNG. It stops at 20 slides, which is Instagram's cap, and warns when a file goes above 8 MB. My test photos came out between 670 KB and 1 MB each.
+
+## The layout math and canvas drawing behind the tool
+
+The tool is a Nuxt page with a few Vue components and two small TypeScript files. One does the layout math and the other draws onto a `<canvas>`.
+
+If you haven't used it, `<canvas>` is an HTML element that gives you a blank grid of pixels that JavaScript can paint into. I picked it because the browser already does the hard parts: it decodes the photos, resizes them with smoothing when you draw them, and encodes the result as JPEG or PNG through `canvas.toBlob`. So the tool doesn't need an image library or a server, which is why nothing gets uploaded. The previews on the page are canvases too, painted by the same code.
+
+```mermaidThe whole tool, from dropping photos in to downloading slides.
+flowchart TD
+  accTitle: How the carousel tool turns photos into slides
+  accDescr: Drop in photos, decode each photo and fix EXIF rotation, pick the aspect ratio with the least empty space, size one box that fits every photo and add padding, draw each photo centered on a white canvas, encode each slide as JPEG or PNG, then download one slide or a ZIP.
+  A["Drop in photos"] --> B["Decode each photo, fix EXIF rotation"]
+  B --> C["Pick the aspect ratio with the least empty space"]
+  C --> D["Size one box that fits every photo, add padding"]
+  D --> E["Draw each photo centered on a white canvas"]
+  E --> F["Encode each slide as JPEG or PNG"]
+  F --> G["Download one slide or a ZIP"]
+```
+
+Picking the aspect ratio and sizing the canvas is where most of the code goes, so here is a closer look at those steps:
+
+```mermaidInside the layout step: choosing the aspect ratio and sizing the canvas.
+flowchart TD
+  accTitle: How the tool picks the aspect ratio and sizes the canvas
+  accDescr: If a ratio is forced, the tool uses it. Otherwise it builds candidates from each photo's ratio, clamped to Instagram's range, plus both range limits, scores each candidate, and picks the highest score, breaking ties toward square. It then sizes the smallest box at that ratio that fits every photo, adds padding, rounds the canvas to whole pixels while ignoring floating-point error, and either keeps the original size capped at 1440 wide or scales to 1080 or 1440 and clamps the height.
+  A{"Ratio forced?"} -- yes --> R["Use that ratio"]
+  A -- no --> B["Candidates: each photo's ratio,<br/>clamped to 4:5 to 1.91:1, plus both limits"]
+  B --> C["Score each: sum of min(R/r, r/R)"]
+  C --> D["Highest score wins<br/>(tie goes to closest to square)"]
+  D --> R
+  R --> E["Box = smallest at ratio R<br/>that fits every photo natively"]
+  E --> F["Add padding on every side"]
+  F --> G["Round to whole pixels,<br/>ignoring float error"]
+  G --> H{"Export width?"}
+  H -- Original --> I["Keep size, cap at 1440 wide"]
+  H -- 1080 / 1440 --> J["Scale, clamp height to Instagram's range"]
+```
+
+### Scoring a few candidates instead of every ratio
+
+The point of the tool is that every slide shares one canvas, so Auto mode needs one ratio for the whole set. A photo with ratio `r` in a box with ratio `R` fills `min(R/r, r/R)` of it. The total over all photos can only peak at one of the photos' own ratios or at a range limit, and those are the only ratios the tool scores.
+
+For my test set, 4:5 scores 3.6 (the three tall photos fill 100% of it, the wide one 60%) and 4:3 scores 2.8.
+
+Because every photo fits into the same box, photos with the same aspect ratio end up in the same spot, even if one is 6000 pixels wide and the other 2000.
+
+### The floating-point rounding guard
+
+Rounding was the fiddly part. The code rounds one side of the canvas up so it's never too small for the photos. But JavaScript can't store most fractions exactly, so a value that should be whole sometimes comes out a hair above it. For an 878 × 800 photo with no padding, the height works out to `878 / (878 / 800)`, which JavaScript computes as `800.0000000000001`. Rounding that up gives 801. The canvas ends up one pixel taller than the photo, and a half-pixel strip of white shows along the top and bottom edges.
+
+So the code subtracts `1e-9` before rounding up. That's far bigger than the floating-point error and far smaller than any real fraction of a pixel. The height comes out as 800.
+
+### Drawing and exporting
+
+Decoding with `createImageBitmap(file, { imageOrientation: 'from-image' })` applies the EXIF rotation, so phone photos don't come out sideways. The thumbnails and the export use the same `drawSlide` function, so what you see in the grid matches the file you download. [JSZip](https://stuk.github.io/jszip/) builds the ZIP.
+
+The file size under each slide comes from encoding it for real, 350 ms after you stop moving the slider, so the 8 MB warning uses real sizes instead of estimates. The layout and drawing code is in [`app/lib/carousel/`](https://github.com/SubodhDahal/subodhdahal.github.io/tree/master/app/lib/carousel).
+
+## What's missing
+
+The padding is always white. I haven't decided whether to add other colors. If something breaks on your photos or you want a feature, please [open an issue on GitHub](https://github.com/SubodhDahal/subodhdahal.github.io/issues/new).
 
 ---
 
@@ -5503,144 +5659,6 @@ Then I'd add Worktrunk when the repeated environment setup starts getting irrita
 
 ---
 
-- **Page:** Self-Hosting my Git forge with Forgejo
-- **Source:** https://subodhdahal.com/blog/self-hosting-my-git-forge
-- **Description:** Why I moved away from GitHub and chose a lightweight, community-driven alternative
-
-For years, GitHub held all my personal Git repos. It worked fine. I used it with friends during my bachelor's and master's studies. But over time it felt less like a tool and more like a service that just put up with me.
-
-GitHub has had its share of problems lately. Repos scanned for AI training unless you opt out, outages, and [Git history rewritten after merging pull requests](https://github.blog/news-insights/company-news/an-update-on-github-availability/) are a few examples.
-
-What pushed me to self-host was my unease with data on servers whose terms can change anytime. That's the thinking behind most of what I self-host. I run my own [reading feed](https://subodhdahal.com/blog/reading-and-discovery-feed-curation/), my own [photo library](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/), and now my own Git forge. It's not the easy path, but I'd rather do the extra work than give up ownership and privacy.
-
-## Why Not GitLab?
-
-[GitLab](https://gitlab.com) was the obvious first thing to look at. I've used it at work for years and it's solid. But it's built for teams and companies, and that shows in the resources it needs. Running it at home means a platform that needs gigabytes of RAM for things I'd never use. My small NUC runs other services and couldn't handle it.
-
-## Why Forgejo?
-
-[Forgejo](https://forgejo.org) is a lightweight, self-hosted Git forge from [Codeberg e.V.](https://codeberg.org/Codeberg/org), a non-profit. It's written in Go. It runs as one binary that fits in a few hundred megabytes of RAM.
-
-What I use day to day:
-
-- **Repository hosting:** that's mainly what I need it for and it does the job well.
-- **Container registry:** there's a built-in registry for container images. I push Docker images straight to my own instance.
-- **Forgejo Actions:** my projects use Actions to build the container image and push it to the registry. On the VM where I run my personal services, the `docker-compose` files point to my Forgejo registry directly. The syntax is close to GitHub Actions, and the whole flow from code to running container stays inside my homelab.
-- **Pull mirrors:** for repos that still live on GitHub, Forgejo syncs them on a schedule. It's a simple way to keep a local copy without changing the current setup.
-
-I'm also hosting forks of a few open source projects I've tweaked. Those get built and pushed to my own registry too.
-
-I don't use issue tracking, pull requests, or wikis yet. They're there if I need them.
-
-## How It's Running
-
-Forgejo runs on a NUC at home, inside an Ubuntu VM on Proxmox, alongside a few other core services. I only access it over my home network. I could route it through Tailscale to get in when I'm away, but I haven't felt the need yet.
-
-Getting Forgejo Actions to work with the Traefik proxy took a few tries, much like [the Docker networking issue I hit with Immich](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/). The Docker build steps took a while too. After that, it has worked without issues for more than 3 months.
-
-## Backups
-
-One thing I didn't want to skip on was backups. Forgejo has a built-in `forgejo dump` command. It packs up the repos, config, and attachments into an archive. I run a daily cronjob with this command. I also dump the Postgres database on its own. Both get pushed to my NAS.
-
-## Migrating from GitHub
-
-The move went better than I expected. Forgejo has a built-in import tool that pulls everything from a GitHub repo: code, issues, pull requests, and history. You just give it the repo URL and a GitHub token.
-
-I put my old projects into an organization of their own on my Forgejo instance, away from my main account. I'm not actively working on them, but they're there if I ever need to look something up.
-
-I also finally found a place for my Logseq notes, now stored in Git. Since I own the server, I don't worry about someone else having access to them.
-
-I still use GitHub where it makes sense. My personal website runs on GitHub Pages at no cost, so that repo stays there. I use Forgejo's pull mirror to sync it to my instance on a schedule. That way I always have a local copy without changing the setup. Most open source projects are on GitHub, so it's still where I go when I want to contribute to something.
-
-## Takeaway
-
-The setup was simple, upkeep is low, and pushing code to my own server feels good.
-
----
-
-- **Page:** Fixing my broken Docker Immich+Traefik setup
-- **Source:** https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup
-- **Description:** Photo indexing failed in my Immich+Traefik setup. I'd misconfigured my Docker networking. Here's how I figured it out and what I changed.
-
-I've used [Immich](https://github.com/immich-app/immich) for over a year in my homelab. Immich is a photo and video app like Google Photos or iCloud, but it's self-hosted. The photos stay on my own hardware. It's open source, has no fees, and no company uses my photos to train models.
-
-Until recently, Immich was in beta. Things break in beta. That's kind of the point. I had this problem where new pictures and videos added to my external library weren't indexed, and metadata wasn't extracted for many of these assets. I chalked it up to beta bugs and moved on.
-
-Immich hit a stable version. Kudos to the team and contributors for the release. It's a great alternative to paid platforms.
-
-After the stable release, I pulled the latest version. I hoped it would fix my issues. Indexing worked for a while, then stopped. None of the jobs seemed to work. I looked for open issues but found none that matched mine. Then it occurred to me that the issue might not be in Immich itself. Maybe my setup was the problem.
-
-## The Setup
-
-I run Immich and all its services on an Ubuntu VM with Docker Compose. I followed the [official install guide](https://docs.immich.app/install/docker-compose) to set them up.
-
-I set up [Traefik](https://doc.traefik.io/traefik/) as a reverse proxy for Immich, using the [tutorial from Jim's Garage](https://www.youtube.com/watch?v=CmUzMi5QLzI). Traefik gives me domain access to services, so I don't have to remember IP addresses and ports. The services stay on my home network, but I can reach them at an easy address like `https://photos.home.mydomain.com`
-
-All I had to do was add a proxy network and Traefik labels to the services. A quick check showed I could access my photos and videos, so I assumed it all worked.
-
-It turns out not everything was.
-
-## The Issue
-
-I connected all services to the same proxy network. One network, everything talks to everything. What could go wrong, right?
-
-Immich could connect to Postgres and fetch data on already indexed photos and videos. Redis, though, didn't receive any jobs. As a result, background jobs like library scans never started.
-
-To isolate the issue, I commented out the proxy network on all services. I then accessed Immich at `<server ip>:<immich-server port>`. Rescanning the external libraries worked. I could see the new media in my Immich timeline.
-
-I'm still not sure why, but I suspect a timing issue. The proxy network's DNS wasn't ready when Immich started. Some connections worked by luck or retry logic. Others failed and never recovered. Redis happened to be one that failed.
-
-## The Fix
-
-I split the setup into two networks:
-
-1. **Internal network**: database, Redis, the machine learning engine, and Immich talk here
-2. **Proxy network**: only the Immich server connects here so Traefik can route to it
-
-Here's a short version of my new `docker-compose.yml` file:
-
-```text
-services:
-    immich-server:
-        image: immich:latest
-        networks:
-        - internal # Talk to database, Redis, etc.
-        - proxy    # Accessible via Traefik
-        labels:
-        - "traefik.enable=true"
-        - "traefik.docker.network=proxy"
-        - "traefik.http.routers.immich.rule=Host(`photos.home.mydomain.com`)"
-        - "traefik.http.services.immich.loadbalancer.server.port=3001"
-
-    immich-machine-learning:
-        networks:
-        - internal
-
-    database:
-        networks:
-        - internal
-
-    redis:
-        networks:
-        - internal
-
-    networks:
-        internal:
-        driver: bridge
-        proxy:
-        external: true
-```
-
-The `traefik.docker.network=proxy` label tells Traefik which network to use for routing.
-
-## How It Works
-
-Compose creates the internal network fresh, so DNS always works. When Immich sends jobs to Redis or reads from Postgres, names resolve fast. Traffic from Traefik arrives on the proxy network instead. Since each network takes its own path to the same containers, the timing issues vanish.
-
-Now photo indexing and all the other jobs work as intended.
-
----
-
 - **Page:** Curating my own reading and discovery feed with RSS
 - **Source:** https://subodhdahal.com/blog/reading-and-discovery-feed-curation
 - **Description:** Taking concrete steps away from algorithms using FreshRSS, self-hosted tools, and a pipeline built for me.
@@ -5705,221 +5723,58 @@ I still haven't completely stopped randomly browsing YouTube or LinkedIn, but my
 
 ---
 
-- **Page:** fzf + fabric: Smart selection for LLM patterns and models
-- **Source:** https://subodhdahal.com/blog/ai-pattern-selection-in-fabric
-- **Description:** Enhance your experience with fabric, the AI prompt tool, by using interactive selection for patterns and models.
-
-I have been using [fabric](https://github.com/danielmiessler/fabric) to run LLM prompts on text. It's like having a Swiss Army knife of LLM tools. You feed it text, and it helps analyze it in different ways. With 31k+ GitHub stars, lots of people find it useful.
-
-But here's the thing: there were too many patterns available. I kept staring at my screen trying to remember how they are named. Plus, I wanted to have the flexibility to choose different LLM models without having to memorize their names.
-
-## The solution
-
-I used [fzf](https://github.com/junegunn/fzf), a fuzzy finder tool I also use for [checking out Git branches](https://subodhdahal.com/blog/git-and-command-line-next-level-workflow/), to create searchable menus for fabric. Instead of memorizing commands, I just:
-
-1. Send text to fabric
-2. Type any parts of what I want. fzf is smart about matching:
-
-  - `xwis` finds "extract_wisdom"
-  - `sumtext` matches "summarize_text"
-3. Press enter to run
-
-The magic happens with two shell commands (add to `.zshrc` or `.bashrc`):
-
-- `fp` - Pick a pattern with fuzzy search
-- `fps` - Same smart matching, but for both model and pattern
-
-Here's the code that makes it work:
-
-```bash
-# Fabric CLI Helper Functions
-# Interactive selection of models and patterns for fabric AI tool
-# Requirements: fabric(https://github.com/danielmiessler/fabric), fzf(https://github.com/junegunn/fzf)
-#
-# Usage Examples:
-#   Model + Pattern Selection (fps alias):
-#     fps -u <url>                    # Process URL content
-#     pbpaste | fps                   # Process clipboard content
-#     yt <youtube_url> | fps          # Process YouTube transcript
-#     echo "text" | fps               # Process any text content
-#
-#   Pattern Selection Only (fp alias):
-#     fp -u <url>                     # Use default model with URL
-#     pbpaste | fp                    # Use default model with clipboard
-#     yt <youtube_url> | fp           # Use default model with transcript
-#     cat file.txt | fp               # Process any text content
+- **Page:** Self-Hosting my Git forge with Forgejo
+- **Source:** https://subodhdahal.com/blog/self-hosting-my-git-forge
+- **Description:** Why I moved away from GitHub and chose a lightweight, community-driven alternative
 
-# Handle stdin input for fabric functions
-_fabric_handle_input() {
-  if [ -t 0 ]; then
-    return 1  # No stdin
-  else
-    cat       # Return stdin content
-    return 0
-  fi
-}
+For years, GitHub held all my personal Git repos. It worked fine. I used it with friends during my bachelor's and master's studies. But over time it felt less like a tool and more like a service that just put up with me.
 
-# Select a pattern using fzf
-_fabric_select_pattern() {
-  fabric -l | fzf --height 40% --border --ansi --prompt="Select pattern: "
-}
+GitHub has had its share of problems lately. Repos scanned for AI training unless you opt out, outages, and [Git history rewritten after merging pull requests](https://github.blog/news-insights/company-news/an-update-on-github-availability/) are a few examples.
 
-# Select and run fabric with a pattern
-# Usage: fabric_with_pattern [additional_args...]
-fabric_with_pattern() {
-  local input=""
-  local has_stdin=0
+What pushed me to self-host was my unease with data on servers whose terms can change anytime. That's the thinking behind most of what I self-host. I run my own [reading feed](https://subodhdahal.com/blog/reading-and-discovery-feed-curation/), my own [photo library](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/), and now my own Git forge. It's not the easy path, but I'd rather do the extra work than give up ownership and privacy.
 
-  if input=$(_fabric_handle_input); then
-    has_stdin=1
-  fi
+## Why Not GitLab?
 
-  local pattern=$(_fabric_select_pattern)
-  [ -z "$pattern" ] && { echo "No pattern selected."; return 1; }
+[GitLab](https://gitlab.com) was the obvious first thing to look at. I've used it at work for years and it's solid. But it's built for teams and companies, and that shows in the resources it needs. Running it at home means a platform that needs gigabytes of RAM for things I'd never use. My small NUC runs other services and couldn't handle it.
 
-  if [ $has_stdin -eq 1 ]; then
-    echo "$input" | fabric --pattern "$pattern" "$@"
-  else
-    fabric --pattern "$pattern" "$@"
-  fi
-}
+## Why Forgejo?
 
-# Select and run fabric with both model and pattern
-# Usage: fabric_with_model_pattern [additional_args...]
-fabric_with_model_pattern() {
-  local input=""
-  local has_stdin=0
+[Forgejo](https://forgejo.org) is a lightweight, self-hosted Git forge from [Codeberg e.V.](https://codeberg.org/Codeberg/org), a non-profit. It's written in Go. It runs as one binary that fits in a few hundred megabytes of RAM.
 
-  if input=$(_fabric_handle_input); then
-    has_stdin=1
-  fi
+What I use day to day:
 
-  local model_line=$(fabric -L | fzf --height 40% --border --ansi --prompt="Select model: ")
-  [ -z "$model_line" ] && { echo "No model selected."; return 1; }
+- **Repository hosting:** that's mainly what I need it for and it does the job well.
+- **Container registry:** there's a built-in registry for container images. I push Docker images straight to my own instance.
+- **Forgejo Actions:** my projects use Actions to build the container image and push it to the registry. On the VM where I run my personal services, the `docker-compose` files point to my Forgejo registry directly. The syntax is close to GitHub Actions, and the whole flow from code to running container stays inside my homelab.
+- **Pull mirrors:** for repos that still live on GitHub, Forgejo syncs them on a schedule. It's a simple way to keep a local copy without changing the current setup.
 
-  local model=$(echo "$model_line" | sed -E 's/.*[[:space:]]([^[:space:]]+)$/\1/')
+I'm also hosting forks of a few open source projects I've tweaked. Those get built and pushed to my own registry too.
 
-  local pattern=$(_fabric_select_pattern)
-  [ -z "$pattern" ] && { echo "No pattern selected."; return 1; }
+I don't use issue tracking, pull requests, or wikis yet. They're there if I need them.
 
-  if [ $has_stdin -eq 1 ]; then
-    echo "$input" | fabric --model "$model" --pattern "$pattern" "$@"
-  else
-    fabric --model "$model" --pattern "$pattern" "$@"
-  fi
-}
+## How It's Running
 
-# Get YouTube transcript with fabric
-# Usage: yt <video_link>
-yt() {
-  local video_link="$1"
-  fabric -y "$video_link" --transcript
-}
+Forgejo runs on a NUC at home, inside an Ubuntu VM on Proxmox, alongside a few other core services. I only access it over my home network. I could route it through Tailscale to get in when I'm away, but I haven't felt the need yet.
 
-# Aliases for convenience
-alias fp='fabric_with_pattern'
-alias fps='fabric_with_model_pattern'
-```
+Getting Forgejo Actions to work with the Traefik proxy took a few tries, much like [the Docker networking issue I hit with Immich](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup/). The Docker build steps took a while too. After that, it has worked without issues for more than 3 months.
 
-Also available on [GitHub Gist](https://gist.github.com/SubodhDahal/38436348aedf0596e48d17ffcffa7d51).
+## Backups
 
-## Using It Day-to-Day
+One thing I didn't want to skip on was backups. Forgejo has a built-in `forgejo dump` command. It packs up the repos, config, and attachments into an archive. I run a daily cronjob with this command. I also dump the Postgres database on its own. Both get pushed to my NAS.
 
-It's as simple as:
+## Migrating from GitHub
 
-- `fp -u example.com` to analyze a website
-- `pbpaste | fp` to analyze clipboard content
-- `cat file.txt | fps` to analyze a file with a specific model
+The move went better than I expected. Forgejo has a built-in import tool that pulls everything from a GitHub repo: code, issues, pull requests, and history. You just give it the repo URL and a GitHub token.
 
-The menu pops up, you pick what you want, and fabric does the rest.
+I put my old projects into an organization of their own on my Forgejo instance, away from my main account. I'm not actively working on them, but they're there if I ever need to look something up.
 
-## Making It Work for You
+I also finally found a place for my Logseq notes, now stored in Git. Since I own the server, I don't worry about someone else having access to them.
 
-You know how your phone probably has dozens of apps, but you only use a handful regularly? It's the same with fabric patterns. While having options is great, too many choices can slow you down.
+I still use GitHub where it makes sense. My personal website runs on GitHub Pages at no cost, so that repo stays there. I use Forgejo's pull mirror to sync it to my instance on a schedule. That way I always have a local copy without changing the setup. Most open source projects are on GitHub, so it's still where I go when I want to contribute to something.
 
-I cleaned up my pattern collection by:
+## Takeaway
 
-- Keeping only the patterns I actually use
-- Tweaking the remaining ones to work exactly how I want
-
-Since patterns are just markdown files, changing them is as easy as editing a text file.
-
-## Why This Matters
-
-I'm not reinventing the wheel here. These are just small tweaks that make fabric feel more natural to use. But sometimes that's all you need: tools that work the way your brain works.
-
-Before, I'd hesitate to use fabric because remembering all the commands felt like work. Now? It's just copy, paste, pick, and done. If you use fabric, give these helpers a try.
-
----
-
-- **Page:** Revisiting my Stream Deck for music control
-- **Source:** https://subodhdahal.com/blog/stream-deck-youtube-music
-- **Description:** How I turned my neglected Stream Deck into a useful tool for controlling YouTube Music without breaking my workflow.
-
-I bought a Stream Deck years ago hoping to improve my productivity in the home office, but quickly lost interest after the novelty wore off.
-
-Stream Deck is a customizable control panel with LCD buttons that trigger computer actions like launching apps, controlling media, automating workflows. Originally designed for streamers, it's gained popularity among developers and productivity enthusiasts.
-
-Since I didn't have any specific use for it, it sat in storage for months until I recently decided to give it another chance. This time with a focused approach.
-
-Instead of trying to automate everything at once, I focused on solving one specific daily annoyance: controlling music without breaking my workflow. This targeted approach made me actually use the Stream Deck regularly.
-
-## Setting up music controls
-
-My initial challenge was simple: I wanted to control YouTube Music without switching windows.
-
-While mapping Stream Deck buttons to Mac's multimedia keys for basic playback (play/pause, next, previous) was easy, I also needed a way to like or dislike songs to curate my collection effectively.
-
-I use the unofficial [YouTube Music Desktop App](https://github.com/th-ch/youtube-music) which offers an API server plugin for controlling the app. However, there was a catch: Stream Deck couldn't directly execute terminal commands on Mac, and bash scripts weren't working. After some research, I found that I need to create Automator apps to execute the terminal commands. Not the most straightforward solution, but it works.
-
-Here's how I set it up:
-
-1. Configure buttons on the Stream Deck to use the Mac's multimedia keys for basic playback controls.
-2. Install YouTube Music Desktop App and enable its API server plugin
-3. Install [`xh`](https://github.com/ducaale/xh) for HTTP requests
-4. Create [Automator apps](https://support.apple.com/guide/automator/welcome/mac) for these API endpoints:
-
-```bash
-http://0.0.0.0:26538/api/v1/like     # Like/unlike
-http://0.0.0.0:26538/api/v1/dislike  # Dislike
-http://0.0.0.0:26538/api/v1/pause    # Pause/play
-```
-
-1. Assign the Automator apps to Stream Deck buttons
-
-<figure className="mx-auto,my-8,max-w-3xl">
-
-![Stream Deck buttons setup for YouTube Music control](https://subodhdahal.com/images/stream-deck/stream-deck-youtube-music.png)
-  <figcaption className="text-center,mt-2,text-sm,text-gray-600,dark:text-gray-400">
-
-My buttons setup for YouTube Music on Stream Deck
-
-</figcaption>
-</figure>
-
-## Solving a related problem
-
-I use Super Whisper for speech-to-text via a Stream Deck button. But there was a problem: If music is playing, Super Whisper picks up the audio from it and the dictation doesn't work reliably.
-
-I solved this by creating a multi-action button in Stream Deck that first pauses YouTube Music using the `pause` API endpoint, then launches Super Whisper. I added an `&` at the end of the script to run it in the background. This prevents error messages when YouTube Music is not running.
-
-The launcher button for it is on the top right in the image above.
-
-## Physical layout change
-
-I moved the Stream Deck from directly in front of me to the left of my keyboard. This position feels more natural, so I no longer reach forward to press buttons.
-
-## Beyond music control
-
-I also use Stream Deck for:
-
-- **App launchers** for development tools
-- **Home office lighting** via Home Assistant integration
-- **System shortcuts** like Do Not Disturb or taking screenshots
-
-## The bigger picture
-
-This music control workflow is step one in an ongoing automation experiment. I'm documenting this success to create a template for future improvements and stay motivated. The key was finding the right approach to turn a failed purchase into a useful tool.
+The setup was simple, upkeep is low, and pushing code to my own server feels good.
 
 ---
 
@@ -6079,6 +5934,89 @@ jq -f ~/.jq/shape_with_samples.jq response.json
 ## Conclusion
 
 It’s a simple trick, but it makes large JSON responses much easier to read. When you hit an undocumented API, jq maps its structure fast and without guesswork.
+
+---
+
+- **Page:** Fixing my broken Docker Immich+Traefik setup
+- **Source:** https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup
+- **Description:** Photo indexing failed in my Immich+Traefik setup. I'd misconfigured my Docker networking. Here's how I figured it out and what I changed.
+
+I've used [Immich](https://github.com/immich-app/immich) for over a year in my homelab. Immich is a photo and video app like Google Photos or iCloud, but it's self-hosted. The photos stay on my own hardware. It's open source, has no fees, and no company uses my photos to train models.
+
+Until recently, Immich was in beta. Things break in beta. That's kind of the point. I had this problem where new pictures and videos added to my external library weren't indexed, and metadata wasn't extracted for many of these assets. I chalked it up to beta bugs and moved on.
+
+Immich hit a stable version. Kudos to the team and contributors for the release. It's a great alternative to paid platforms.
+
+After the stable release, I pulled the latest version. I hoped it would fix my issues. Indexing worked for a while, then stopped. None of the jobs seemed to work. I looked for open issues but found none that matched mine. Then it occurred to me that the issue might not be in Immich itself. Maybe my setup was the problem.
+
+## The Setup
+
+I run Immich and all its services on an Ubuntu VM with Docker Compose. I followed the [official install guide](https://docs.immich.app/install/docker-compose) to set them up.
+
+I set up [Traefik](https://doc.traefik.io/traefik/) as a reverse proxy for Immich, using the [tutorial from Jim's Garage](https://www.youtube.com/watch?v=CmUzMi5QLzI). Traefik gives me domain access to services, so I don't have to remember IP addresses and ports. The services stay on my home network, but I can reach them at an easy address like `https://photos.home.mydomain.com`
+
+All I had to do was add a proxy network and Traefik labels to the services. A quick check showed I could access my photos and videos, so I assumed it all worked.
+
+It turns out not everything was.
+
+## The Issue
+
+I connected all services to the same proxy network. One network, everything talks to everything. What could go wrong, right?
+
+Immich could connect to Postgres and fetch data on already indexed photos and videos. Redis, though, didn't receive any jobs. As a result, background jobs like library scans never started.
+
+To isolate the issue, I commented out the proxy network on all services. I then accessed Immich at `<server ip>:<immich-server port>`. Rescanning the external libraries worked. I could see the new media in my Immich timeline.
+
+I'm still not sure why, but I suspect a timing issue. The proxy network's DNS wasn't ready when Immich started. Some connections worked by luck or retry logic. Others failed and never recovered. Redis happened to be one that failed.
+
+## The Fix
+
+I split the setup into two networks:
+
+1. **Internal network**: database, Redis, the machine learning engine, and Immich talk here
+2. **Proxy network**: only the Immich server connects here so Traefik can route to it
+
+Here's a short version of my new `docker-compose.yml` file:
+
+```text
+services:
+    immich-server:
+        image: immich:latest
+        networks:
+        - internal # Talk to database, Redis, etc.
+        - proxy    # Accessible via Traefik
+        labels:
+        - "traefik.enable=true"
+        - "traefik.docker.network=proxy"
+        - "traefik.http.routers.immich.rule=Host(`photos.home.mydomain.com`)"
+        - "traefik.http.services.immich.loadbalancer.server.port=3001"
+
+    immich-machine-learning:
+        networks:
+        - internal
+
+    database:
+        networks:
+        - internal
+
+    redis:
+        networks:
+        - internal
+
+    networks:
+        internal:
+        driver: bridge
+        proxy:
+        external: true
+```
+
+The `traefik.docker.network=proxy` label tells Traefik which network to use for routing.
+
+## How It Works
+
+Compose creates the internal network fresh, so DNS always works. When Immich sends jobs to Redis or reads from Postgres, names resolve fast. Traffic from Traefik arrives on the proxy network instead. Since each network takes its own path to the same containers, the timing issues vanish.
+
+Now photo indexing and all the other jobs work as intended.
 
 ---
 
@@ -6337,113 +6275,221 @@ The full code is in my [GitHub repository](https://github.com/SubodhDahal/subodh
 
 ---
 
-- **Page:** Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow
-- **Source:** https://subodhdahal.com/blog/effortless-configuration-syncing-with-gnu-stow
-- **Description:** Use GNU Stow and Git to keep config files in sync across Linux and macOS. Keep them in one repo with full history, and set up new machines in minutes.
+- **Page:** fzf + fabric: Smart selection for LLM patterns and models
+- **Source:** https://subodhdahal.com/blog/ai-pattern-selection-in-fabric
+- **Description:** Enhance your experience with fabric, the AI prompt tool, by using interactive selection for patterns and models.
 
-## Introduction
+I have been using [fabric](https://github.com/danielmiessler/fabric) to run LLM prompts on text. It's like having a Swiss Army knife of LLM tools. You feed it text, and it helps analyze it in different ways. With 31k+ GitHub stars, lots of people find it useful.
 
-As a software engineer, I use my terminal, shell, and text editor every day. Each tool has its own config files, or **dotfiles**. Over time, I've tuned these files to fit how I work. Keeping them in sync across machines takes time and is easy to break. My laptop, home server, and work Mac all have their own setups. That's where **GNU Stow** and **Git** come in. They keep my configs neat and in sync. I've relied on this setup for over five years.
+But here's the thing: there were too many patterns available. I kept staring at my screen trying to remember how they are named. Plus, I wanted to have the flexibility to choose different LLM models without having to memorize their names.
 
-## What are dotfiles?
+## The solution
 
-Dotfiles are config files that start with a dot, such as `.zshrc`, `.vimrc`, and `.gitconfig`. They control how your tools look and act. These files sit all over your home folder, so sorting them by hand is a chore. That becomes tedious when you use more than one machine. Putting them in one repo is the key to easy config handling.
+I used [fzf](https://github.com/junegunn/fzf), a fuzzy finder tool I also use for [checking out Git branches](https://subodhdahal.com/blog/git-and-command-line-next-level-workflow/), to create searchable menus for fabric. Instead of memorizing commands, I just:
 
-## The tools: GNU Stow and Git
+1. Send text to fabric
+2. Type any parts of what I want. fzf is smart about matching:
 
-**GNU Stow** is a symlink manager. It takes dotfiles from one repo and links them into the folders you pick. Pair it with **Git**, and every change is easy to track and undo. Your setup then syncs across machines.
+  - `xwis` finds "extract_wisdom"
+  - `sumtext` matches "summarize_text"
+3. Press enter to run
 
-## Setting up my dotfiles
+The magic happens with two shell commands (add to `.zshrc` or `.bashrc`):
 
-### 1. Centralized Repository
+- `fp` - Pick a pattern with fuzzy search
+- `fps` - Same smart matching, but for both model and pattern
 
-I keep my dotfiles in a private Git repo. The repo mirrors the layout of my home folder, so Stow can link files where they belong. Here's how I lay out configs for Zsh, Git, Tmux, and Vim (shortened for this post):
-
-```bash
-dotfiles
-├── git
-│   └── .gitconfig
-├── tmux
-│   ├── .tmux.conf
-├── zsh
-│   ├── .config
-│   │   ├── aliasrc.sh
-│   │   ├── custom_fns.sh
-│   │   ├── env.zsh
-│   │   ├── oh-my-posh
-│   │   │   └── info.toml
-│   └── .zshrc
-└── vim
-  └── .vimrc
-```
-
-### 2. Stowing and restowing configurations
-
-A big plus of GNU Stow is that you can pick which configs go on which machine. My repo holds a folder for each tool, such as Zsh, Tmux, and Vim. When I set up a machine, I choose the folders I want and leave the rest.
-
-For example, to apply my Zsh setup I run the `stow` command like this:
+Here's the code that makes it work:
 
 ```bash
-stow --target=/home/username zsh
+# Fabric CLI Helper Functions
+# Interactive selection of models and patterns for fabric AI tool
+# Requirements: fabric(https://github.com/danielmiessler/fabric), fzf(https://github.com/junegunn/fzf)
+#
+# Usage Examples:
+#   Model + Pattern Selection (fps alias):
+#     fps -u <url>                    # Process URL content
+#     pbpaste | fps                   # Process clipboard content
+#     yt <youtube_url> | fps          # Process YouTube transcript
+#     echo "text" | fps               # Process any text content
+#
+#   Pattern Selection Only (fp alias):
+#     fp -u <url>                     # Use default model with URL
+#     pbpaste | fp                    # Use default model with clipboard
+#     yt <youtube_url> | fp           # Use default model with transcript
+#     cat file.txt | fp               # Process any text content
+
+# Handle stdin input for fabric functions
+_fabric_handle_input() {
+  if [ -t 0 ]; then
+    return 1  # No stdin
+  else
+    cat       # Return stdin content
+    return 0
+  fi
+}
+
+# Select a pattern using fzf
+_fabric_select_pattern() {
+  fabric -l | fzf --height 40% --border --ansi --prompt="Select pattern: "
+}
+
+# Select and run fabric with a pattern
+# Usage: fabric_with_pattern [additional_args...]
+fabric_with_pattern() {
+  local input=""
+  local has_stdin=0
+
+  if input=$(_fabric_handle_input); then
+    has_stdin=1
+  fi
+
+  local pattern=$(_fabric_select_pattern)
+  [ -z "$pattern" ] && { echo "No pattern selected."; return 1; }
+
+  if [ $has_stdin -eq 1 ]; then
+    echo "$input" | fabric --pattern "$pattern" "$@"
+  else
+    fabric --pattern "$pattern" "$@"
+  fi
+}
+
+# Select and run fabric with both model and pattern
+# Usage: fabric_with_model_pattern [additional_args...]
+fabric_with_model_pattern() {
+  local input=""
+  local has_stdin=0
+
+  if input=$(_fabric_handle_input); then
+    has_stdin=1
+  fi
+
+  local model_line=$(fabric -L | fzf --height 40% --border --ansi --prompt="Select model: ")
+  [ -z "$model_line" ] && { echo "No model selected."; return 1; }
+
+  local model=$(echo "$model_line" | sed -E 's/.*[[:space:]]([^[:space:]]+)$/\1/')
+
+  local pattern=$(_fabric_select_pattern)
+  [ -z "$pattern" ] && { echo "No pattern selected."; return 1; }
+
+  if [ $has_stdin -eq 1 ]; then
+    echo "$input" | fabric --model "$model" --pattern "$pattern" "$@"
+  else
+    fabric --model "$model" --pattern "$pattern" "$@"
+  fi
+}
+
+# Get YouTube transcript with fabric
+# Usage: yt <video_link>
+yt() {
+  local video_link="$1"
+  fabric -y "$video_link" --transcript
+}
+
+# Aliases for convenience
+alias fp='fabric_with_pattern'
+alias fps='fabric_with_model_pattern'
 ```
 
-This links my Zsh files into my home folder, including `.zshrc` and everything in `.config`.
-When I add files or change a config, I restow the folder to apply the update:
+Also available on [GitHub Gist](https://gist.github.com/SubodhDahal/38436348aedf0596e48d17ffcffa7d51).
+
+## Using It Day-to-Day
+
+It's as simple as:
+
+- `fp -u example.com` to analyze a website
+- `pbpaste | fp` to analyze clipboard content
+- `cat file.txt | fps` to analyze a file with a specific model
+
+The menu pops up, you pick what you want, and fabric does the rest.
+
+## Making It Work for You
+
+You know how your phone probably has dozens of apps, but you only use a handful regularly? It's the same with fabric patterns. While having options is great, too many choices can slow you down.
+
+I cleaned up my pattern collection by:
+
+- Keeping only the patterns I actually use
+- Tweaking the remaining ones to work exactly how I want
+
+Since patterns are just markdown files, changing them is as easy as editing a text file.
+
+## Why This Matters
+
+I'm not reinventing the wheel here. These are just small tweaks that make fabric feel more natural to use. But sometimes that's all you need: tools that work the way your brain works.
+
+Before, I'd hesitate to use fabric because remembering all the commands felt like work. Now? It's just copy, paste, pick, and done. If you use fabric, give these helpers a try.
+
+---
+
+- **Page:** Revisiting my Stream Deck for music control
+- **Source:** https://subodhdahal.com/blog/stream-deck-youtube-music
+- **Description:** How I turned my neglected Stream Deck into a useful tool for controlling YouTube Music without breaking my workflow.
+
+I bought a Stream Deck years ago hoping to improve my productivity in the home office, but quickly lost interest after the novelty wore off.
+
+Stream Deck is a customizable control panel with LCD buttons that trigger computer actions like launching apps, controlling media, automating workflows. Originally designed for streamers, it's gained popularity among developers and productivity enthusiasts.
+
+Since I didn't have any specific use for it, it sat in storage for months until I recently decided to give it another chance. This time with a focused approach.
+
+Instead of trying to automate everything at once, I focused on solving one specific daily annoyance: controlling music without breaking my workflow. This targeted approach made me actually use the Stream Deck regularly.
+
+## Setting up music controls
+
+My initial challenge was simple: I wanted to control YouTube Music without switching windows.
+
+While mapping Stream Deck buttons to Mac's multimedia keys for basic playback (play/pause, next, previous) was easy, I also needed a way to like or dislike songs to curate my collection effectively.
+
+I use the unofficial [YouTube Music Desktop App](https://github.com/th-ch/youtube-music) which offers an API server plugin for controlling the app. However, there was a catch: Stream Deck couldn't directly execute terminal commands on Mac, and bash scripts weren't working. After some research, I found that I need to create Automator apps to execute the terminal commands. Not the most straightforward solution, but it works.
+
+Here's how I set it up:
+
+1. Configure buttons on the Stream Deck to use the Mac's multimedia keys for basic playback controls.
+2. Install YouTube Music Desktop App and enable its API server plugin
+3. Install [`xh`](https://github.com/ducaale/xh) for HTTP requests
+4. Create [Automator apps](https://support.apple.com/guide/automator/welcome/mac) for these API endpoints:
 
 ```bash
-stow -R zsh
+http://0.0.0.0:26538/api/v1/like     # Like/unlike
+http://0.0.0.0:26538/api/v1/dislike  # Dislike
+http://0.0.0.0:26538/api/v1/pause    # Pause/play
 ```
 
-This clears the old links and makes new ones, so nothing is stale.
+1. Assign the Automator apps to Stream Deck buttons
 
-### 3. Uninstalling configurations
+<figure className="mx-auto,my-8,max-w-3xl">
 
-To remove a config, such as Zsh, I run:
+![Stream Deck buttons setup for YouTube Music control](https://subodhdahal.com/images/stream-deck/stream-deck-youtube-music.png)
+  <figcaption className="text-center,mt-2,text-sm,text-gray-600,dark:text-gray-400">
 
-```bash
-stow -D zsh
-```
+My buttons setup for YouTube Music on Stream Deck
 
-This deletes every Zsh link in my home folder but leaves the files in my repo alone. I can put them back anytime.
+</figcaption>
+</figure>
 
-## Pro-tip: Simplify with `.stowrc`
+## Solving a related problem
 
-By default, Stow links files into your current folder unless you set a target with `--target`. I got tired of typing `--target=$HOME` every time, so I made a `.stowrc` file in my repo:
+I use Super Whisper for speech-to-text via a Stream Deck button. But there was a problem: If music is playing, Super Whisper picks up the audio from it and the dictation doesn't work reliably.
 
-```bash
---target=$HOME
-```
+I solved this by creating a multi-action button in Stream Deck that first pauses YouTube Music using the `pause` API endpoint, then launches Super Whisper. I added an `&` at the end of the script to run it in the background. This prevents error messages when YouTube Music is not running.
 
-Now Stow uses my home folder on its own, and you can track the file with Git too.
+The launcher button for it is on the top right in the image above.
 
-## Syncing with Git
+## Physical layout change
 
-Tracking dotfiles with Git has three big benefits:
+I moved the Stream Deck from directly in front of me to the left of my keyboard. This position feels more natural, so I no longer reach forward to press buttons.
 
-- **Change history**: see every tweak I've made over the years and roll back if needed.
-- **Sync across machines**: push changes to a private repo, then pull them onto any new machine.
-- **Works on Linux and macOS**: the same setup works on both, and every machine stays in sync.
+## Beyond music control
 
-For instance, when I got a Mac at work, I cloned my dotfiles repo. After running `stow zsh`, my Zsh setup, aliases, and Oh My Posh theme were ready right away.
+I also use Stream Deck for:
 
-## More use cases for Stow
+- **App launchers** for development tools
+- **Home office lighting** via Home Assistant integration
+- **System shortcuts** like Do Not Disturb or taking screenshots
 
-I use Stow for dotfiles, but it can handle any files that need symlinks. Some examples:
+## The bigger picture
 
-- Scripts live in a `bin` folder and link into `$PATH`.
-- Config folders for tools like Docker or Kubernetes are easy to manage.
-- You can test a new version of a config file without touching the current one.
-
-## The benefits of this workflow
-
-This setup changed how I manage configs. Here's what it gives me:
-
-- My configs live in one place, so updates and backups are simple.
-- Stow and Git get a new machine ready in minutes.
-- After five years of tweaks, I can still look back at what I tried and what worked.
-- The same setup works on Linux and macOS.
-
-**GNU Stow** and **Git** make this whole setup possible. My configs stay in sync without much effort, and every machine ends up the same. Every tweak I make leaves a trail, so I can undo mistakes. That leaves me more time to build and solve problems.
+This music control workflow is step one in an ongoing automation experiment. I'm documenting this success to create a template for future improvements and stay motivated. The key was finding the right approach to turn a failed purchase into a useful tool.
 
 ---
 
@@ -6659,6 +6705,230 @@ Fin
 
 ---
 
+- **Page:** Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow
+- **Source:** https://subodhdahal.com/blog/effortless-configuration-syncing-with-gnu-stow
+- **Description:** Use GNU Stow and Git to keep config files in sync across Linux and macOS. Keep them in one repo with full history, and set up new machines in minutes.
+
+## Introduction
+
+As a software engineer, I use my terminal, shell, and text editor every day. Each tool has its own config files, or **dotfiles**. Over time, I've tuned these files to fit how I work. Keeping them in sync across machines takes time and is easy to break. My laptop, home server, and work Mac all have their own setups. That's where **GNU Stow** and **Git** come in. They keep my configs neat and in sync. I've relied on this setup for over five years.
+
+## What are dotfiles?
+
+Dotfiles are config files that start with a dot, such as `.zshrc`, `.vimrc`, and `.gitconfig`. They control how your tools look and act. These files sit all over your home folder, so sorting them by hand is a chore. That becomes tedious when you use more than one machine. Putting them in one repo is the key to easy config handling.
+
+## The tools: GNU Stow and Git
+
+**GNU Stow** is a symlink manager. It takes dotfiles from one repo and links them into the folders you pick. Pair it with **Git**, and every change is easy to track and undo. Your setup then syncs across machines.
+
+## Setting up my dotfiles
+
+### 1. Centralized Repository
+
+I keep my dotfiles in a private Git repo. The repo mirrors the layout of my home folder, so Stow can link files where they belong. Here's how I lay out configs for Zsh, Git, Tmux, and Vim (shortened for this post):
+
+```bash
+dotfiles
+├── git
+│   └── .gitconfig
+├── tmux
+│   ├── .tmux.conf
+├── zsh
+│   ├── .config
+│   │   ├── aliasrc.sh
+│   │   ├── custom_fns.sh
+│   │   ├── env.zsh
+│   │   ├── oh-my-posh
+│   │   │   └── info.toml
+│   └── .zshrc
+└── vim
+  └── .vimrc
+```
+
+### 2. Stowing and restowing configurations
+
+A big plus of GNU Stow is that you can pick which configs go on which machine. My repo holds a folder for each tool, such as Zsh, Tmux, and Vim. When I set up a machine, I choose the folders I want and leave the rest.
+
+For example, to apply my Zsh setup I run the `stow` command like this:
+
+```bash
+stow --target=/home/username zsh
+```
+
+This links my Zsh files into my home folder, including `.zshrc` and everything in `.config`.
+When I add files or change a config, I restow the folder to apply the update:
+
+```bash
+stow -R zsh
+```
+
+This clears the old links and makes new ones, so nothing is stale.
+
+### 3. Uninstalling configurations
+
+To remove a config, such as Zsh, I run:
+
+```bash
+stow -D zsh
+```
+
+This deletes every Zsh link in my home folder but leaves the files in my repo alone. I can put them back anytime.
+
+## Pro-tip: Simplify with `.stowrc`
+
+By default, Stow links files into your current folder unless you set a target with `--target`. I got tired of typing `--target=$HOME` every time, so I made a `.stowrc` file in my repo:
+
+```bash
+--target=$HOME
+```
+
+Now Stow uses my home folder on its own, and you can track the file with Git too.
+
+## Syncing with Git
+
+Tracking dotfiles with Git has three big benefits:
+
+- **Change history**: see every tweak I've made over the years and roll back if needed.
+- **Sync across machines**: push changes to a private repo, then pull them onto any new machine.
+- **Works on Linux and macOS**: the same setup works on both, and every machine stays in sync.
+
+For instance, when I got a Mac at work, I cloned my dotfiles repo. After running `stow zsh`, my Zsh setup, aliases, and Oh My Posh theme were ready right away.
+
+## More use cases for Stow
+
+I use Stow for dotfiles, but it can handle any files that need symlinks. Some examples:
+
+- Scripts live in a `bin` folder and link into `$PATH`.
+- Config folders for tools like Docker or Kubernetes are easy to manage.
+- You can test a new version of a config file without touching the current one.
+
+## The benefits of this workflow
+
+This setup changed how I manage configs. Here's what it gives me:
+
+- My configs live in one place, so updates and backups are simple.
+- Stow and Git get a new machine ready in minutes.
+- After five years of tweaks, I can still look back at what I tried and what worked.
+- The same setup works on Linux and macOS.
+
+**GNU Stow** and **Git** make this whole setup possible. My configs stay in sync without much effort, and every machine ends up the same. Every tweak I make leaves a trail, so I can undo mistakes. That leaves me more time to build and solve problems.
+
+---
+
+- **Page:** Looking back: My 2022 in review
+- **Source:** https://subodhdahal.com/blog/2022-in-review
+- **Description:** From new adventures and memories to lessons learned and personal growth, this year has been a year of discovery. Here's my 2022 in review.
+
+As the earth completes another revolution around the sun and yet another year comes to an end, I can't help but look back and reflect on all that has happened.
+
+For me, this year has been filled with highs and lows, moments of joy and sorrow, and a range of emotions in between. From embarking on solo adventures to creating lasting memories with close friends, I've had the opportunity to learn and grow in ways I never could have imagined.
+
+Join me as I take a journey through the year that was, and discover the lessons and insights I've gained along the way.
+
+## Personal highlights
+
+This year has been filled with exciting adventures, personal growth, and lasting memories. Here are some of the highlights:
+
+### A year of travel: My adventures in 10 countries
+
+This year, I set off on a series of solo adventures that opened my eyes to new experiences and gave me the freedom to make spontaneous decisions. As I traveled to different countries and immersed myself in diverse cultures, I gained a new perspective on the world and my place in it.
+
+Along the way, I met a cast of intriguing characters and took time to reflect on my life and future goals. And when I wasn't venturing out on my own, I made some unforgettable memories with my closest friends.
+
+<figure className="image">
+
+![Europe map](https://subodhdahal.com/images/2022-in-review/europe-map-visited.svg)
+  <figcaption>
+
+A map of Europe with the countries I traveled to in 2022 marked in blue
+
+</figcaption>
+</figure>
+
+I embarked on a journey that took me to 10 countries, 8 of which were new to me. From the beautiful beaches of Greece and the wide landscapes of Norway, to the charming streets of Belgium and the historic sites of Poland, I was constantly in awe of the diverse cultures and landscapes I encountered. In Italy, I marveled at the ancient architecture and savored the delicious cuisine. I also visited the smallest country in the world, Vatican City and marveled at the beauty of St. Peter's Basilica. In Estonia, I was struck by the country's natural beauty and rich history, and in Finland, I was fascinated by the unique blend of modern and traditional culture.
+
+And even though I've visited Switzerland and Austria before, I always find something new and exciting to discover in these beautiful countries. Along the way, I also explored countless charming towns and villages throughout Germany.
+
+All these experiences made this year one of the most memorable and rewarding travel experiences of my life.
+
+<figure className="quote">
+
+> The use of traveling is to regulate imagination by reality, and instead of thinking how things may be, to see them as they are.
+
+
+  <figcaption>
+
+— Samuel Johnson
+
+</figcaption>
+</figure>
+
+### Finding my inner strength: My 50km/day hikes in Germany
+
+This year, I pushed myself to new limits with two epic 50km/day hikes that challenged my physical and mental strength. As someone who has not traditionally considered themselves an athlete, this was a significant accomplishment that I never would have thought myself capable of before.
+
+The first one was along the Rössleweg in Stuttgart, Germany. It is mostly through wooded areas, picturesque vineyards and orchards, all while overlooking the valley known as the Stuttgarter Kessel.
+
+It was in preparation for the second one, which was the [50 km MegaMarsch event in Freiburg](https://www.megamarsch.de/50-12/freiburg/freiburg-anmeldung/), Germany. This was a 50km hike that started in the city and through the Black Forest, which is known for its dense forests and steep hills, before finally ending back in the city.
+
+Despite the exhausting nature of these hikes, they were both amazing experiences that helped me to push myself and discover what I was capable of.
+
+I am grateful to my good friend [Carsten Cierniak](https://www.instagram.com/carsten_thm/) for introducing me to the MegaMarsch event and for providing motivation and companionship during the hikes. Thanks also to him for the guidance and tips that helped me prepare for the hikes.
+
+### The great outdoors: A year of hiking and exploring
+
+Throughout the year, I have been able to do a lot of hiking, ranging from short walks to full-day hikes. Each trail offered its own unique beauty and challenges, from scenic mountain vistas to dense forests and winding rivers.
+
+Hiking has allowed me to disconnect from the stresses of daily life and reconnect with the beauty of the natural world. It has also been a great way to stay active and healthy, both physically and mentally.
+
+The most memorable hikes of the year were: to Zugspitze 🇩🇪, in the Black Forest 🇩🇪, in the Saxon Switzerland National Park 🇩🇪, and in Sognsvann 🇳🇴.
+
+Climbing to the top of Zugspitze, the highest mountain in Germany, proved to be a formidable challenge.The steep and rocky path halfway up the mountain was difficult, and the weather near the top was bad enough that we had to stop just a few hundred meters from the summit. However, the views along the way and the feeling of accomplishment made up for it.
+
+I was able to build a strong connection with my friends who accompanied me during these hikes as we bonded over the shared experience of exploring the beautiful nature these regions have to offer.
+
+Hiking has become a passion of mine and I look forward to continuing to explore the many trails that the world has to offer.
+
+### A night to remember: Iron Maiden in concert
+
+I was able to realize a long time desire of mine this year by seeing one of my favorite bands Iron Maiden live in concert. The thrill of hearing the songs I love performed live was an incredible. Despite the age of the band members, they delivered an electric performance and were able to make the 50,000 people present in the venue chant in unison.
+
+It was an unforgettable event that I will always cherish.
+
+## Professional highlights
+
+In addition to my travels, hikes and fun events, this year has also brought its share of challenges and growth in my professional life.
+
+### Stepping into a new role: Overcoming challenges and finding success
+
+As a seasoned Software Engineer with almost a decade of experience under my belt, I thought I had seen it all. But when I accepted the role of Software Engineering Team Lead at [Laserhub GmbH](https://laserhub.com/), I quickly realized that I had a lot to learn. Not only was this a promotion, but it also required me to approach things in a new way and shed some of my old habits.
+
+I'd be lying if I said it has been easy. There have been a lot of challenges, but I've been enjoying it so far and learning to see things from a new perspective. With the help of the wonderful people I work with, I have been able to grow a lot in this role.
+
+## Resilience in adversity: Struggles of those close to me in 2022
+
+In February of this year, a war broke out in Ukraine, causing me great concern for the safety of my colleagues and their loved ones living there. Despite my fears, they are fortunately able to remain safe, but they still have to cope with the ongoing effects of the war. I am in awe of their strength and resilience as they continue to live their lives as normally as possible, despite the challenges they face. I can only hope that the situation will improve and that peace will be restored in the near future.
+
+## Personal key takeaways from 2022
+
+- We are all works in progress. Who we were yesterday is not who we are today, and who we are today is not who we will be tomorrow.
+
+  - There is always the potential for growth and learning, and we should always be open to new knowledge and opportunities for self-improvement.
+
+  - Embracing challenges is essential to personal growth and development.
+
+  - Investing in meaningful relationships with loved ones is always worthwhile.
+
+As I look back on the year that was, I am filled with gratitude for all the things I've learned and experienced.
+
+Unfortunately, not everyone has had the same experience, with some really horrible things that happened in the world. I hope that 2023 will be a better year for everyone.
+
+I am grateful for the support and encouragement of those in my life this year. Your guidance and opportunities have allowed me to grow. Thank you for being a part of my journey and for the amazing times we had together.
+
+Here's to the future and to the continued growth and learning that it holds.
+
+---
+
 - **Page:** Re-living memories through proper media organization
 - **Source:** https://subodhdahal.com/blog/reliving-memories-through-proper-media-organization
 - **Description:** Organizing media such as photos and videos can bring back cherished memories and help relive them. Here's my approach to organizing my digital media collection.
@@ -6814,423 +7084,6 @@ I am still experimenting with the workflow and tools that I use to manage my dig
 - Automatically correct timestamps on media, usually the ones received via chat apps
 - Automatic assignment of GPS coordinates for pictures/videos taken minutes apart, in case they don't have GPS metadata.
 - Add automatic tags for things in pictures, eg. sunsets, lakes, canyons, books
-
----
-
-- **Page:** Looking back: My 2022 in review
-- **Source:** https://subodhdahal.com/blog/2022-in-review
-- **Description:** From new adventures and memories to lessons learned and personal growth, this year has been a year of discovery. Here's my 2022 in review.
-
-As the earth completes another revolution around the sun and yet another year comes to an end, I can't help but look back and reflect on all that has happened.
-
-For me, this year has been filled with highs and lows, moments of joy and sorrow, and a range of emotions in between. From embarking on solo adventures to creating lasting memories with close friends, I've had the opportunity to learn and grow in ways I never could have imagined.
-
-Join me as I take a journey through the year that was, and discover the lessons and insights I've gained along the way.
-
-## Personal highlights
-
-This year has been filled with exciting adventures, personal growth, and lasting memories. Here are some of the highlights:
-
-### A year of travel: My adventures in 10 countries
-
-This year, I set off on a series of solo adventures that opened my eyes to new experiences and gave me the freedom to make spontaneous decisions. As I traveled to different countries and immersed myself in diverse cultures, I gained a new perspective on the world and my place in it.
-
-Along the way, I met a cast of intriguing characters and took time to reflect on my life and future goals. And when I wasn't venturing out on my own, I made some unforgettable memories with my closest friends.
-
-<figure className="image">
-
-![Europe map](https://subodhdahal.com/images/2022-in-review/europe-map-visited.svg)
-  <figcaption>
-
-A map of Europe with the countries I traveled to in 2022 marked in blue
-
-</figcaption>
-</figure>
-
-I embarked on a journey that took me to 10 countries, 8 of which were new to me. From the beautiful beaches of Greece and the wide landscapes of Norway, to the charming streets of Belgium and the historic sites of Poland, I was constantly in awe of the diverse cultures and landscapes I encountered. In Italy, I marveled at the ancient architecture and savored the delicious cuisine. I also visited the smallest country in the world, Vatican City and marveled at the beauty of St. Peter's Basilica. In Estonia, I was struck by the country's natural beauty and rich history, and in Finland, I was fascinated by the unique blend of modern and traditional culture.
-
-And even though I've visited Switzerland and Austria before, I always find something new and exciting to discover in these beautiful countries. Along the way, I also explored countless charming towns and villages throughout Germany.
-
-All these experiences made this year one of the most memorable and rewarding travel experiences of my life.
-
-<figure className="quote">
-
-> The use of traveling is to regulate imagination by reality, and instead of thinking how things may be, to see them as they are.
-
-
-  <figcaption>
-
-— Samuel Johnson
-
-</figcaption>
-</figure>
-
-### Finding my inner strength: My 50km/day hikes in Germany
-
-This year, I pushed myself to new limits with two epic 50km/day hikes that challenged my physical and mental strength. As someone who has not traditionally considered themselves an athlete, this was a significant accomplishment that I never would have thought myself capable of before.
-
-The first one was along the Rössleweg in Stuttgart, Germany. It is mostly through wooded areas, picturesque vineyards and orchards, all while overlooking the valley known as the Stuttgarter Kessel.
-
-It was in preparation for the second one, which was the [50 km MegaMarsch event in Freiburg](https://www.megamarsch.de/50-12/freiburg/freiburg-anmeldung/), Germany. This was a 50km hike that started in the city and through the Black Forest, which is known for its dense forests and steep hills, before finally ending back in the city.
-
-Despite the exhausting nature of these hikes, they were both amazing experiences that helped me to push myself and discover what I was capable of.
-
-I am grateful to my good friend [Carsten Cierniak](https://www.instagram.com/carsten_thm/) for introducing me to the MegaMarsch event and for providing motivation and companionship during the hikes. Thanks also to him for the guidance and tips that helped me prepare for the hikes.
-
-### The great outdoors: A year of hiking and exploring
-
-Throughout the year, I have been able to do a lot of hiking, ranging from short walks to full-day hikes. Each trail offered its own unique beauty and challenges, from scenic mountain vistas to dense forests and winding rivers.
-
-Hiking has allowed me to disconnect from the stresses of daily life and reconnect with the beauty of the natural world. It has also been a great way to stay active and healthy, both physically and mentally.
-
-The most memorable hikes of the year were: to Zugspitze 🇩🇪, in the Black Forest 🇩🇪, in the Saxon Switzerland National Park 🇩🇪, and in Sognsvann 🇳🇴.
-
-Climbing to the top of Zugspitze, the highest mountain in Germany, proved to be a formidable challenge.The steep and rocky path halfway up the mountain was difficult, and the weather near the top was bad enough that we had to stop just a few hundred meters from the summit. However, the views along the way and the feeling of accomplishment made up for it.
-
-I was able to build a strong connection with my friends who accompanied me during these hikes as we bonded over the shared experience of exploring the beautiful nature these regions have to offer.
-
-Hiking has become a passion of mine and I look forward to continuing to explore the many trails that the world has to offer.
-
-### A night to remember: Iron Maiden in concert
-
-I was able to realize a long time desire of mine this year by seeing one of my favorite bands Iron Maiden live in concert. The thrill of hearing the songs I love performed live was an incredible. Despite the age of the band members, they delivered an electric performance and were able to make the 50,000 people present in the venue chant in unison.
-
-It was an unforgettable event that I will always cherish.
-
-## Professional highlights
-
-In addition to my travels, hikes and fun events, this year has also brought its share of challenges and growth in my professional life.
-
-### Stepping into a new role: Overcoming challenges and finding success
-
-As a seasoned Software Engineer with almost a decade of experience under my belt, I thought I had seen it all. But when I accepted the role of Software Engineering Team Lead at [Laserhub GmbH](https://laserhub.com/), I quickly realized that I had a lot to learn. Not only was this a promotion, but it also required me to approach things in a new way and shed some of my old habits.
-
-I'd be lying if I said it has been easy. There have been a lot of challenges, but I've been enjoying it so far and learning to see things from a new perspective. With the help of the wonderful people I work with, I have been able to grow a lot in this role.
-
-## Resilience in adversity: Struggles of those close to me in 2022
-
-In February of this year, a war broke out in Ukraine, causing me great concern for the safety of my colleagues and their loved ones living there. Despite my fears, they are fortunately able to remain safe, but they still have to cope with the ongoing effects of the war. I am in awe of their strength and resilience as they continue to live their lives as normally as possible, despite the challenges they face. I can only hope that the situation will improve and that peace will be restored in the near future.
-
-## Personal key takeaways from 2022
-
-- We are all works in progress. Who we were yesterday is not who we are today, and who we are today is not who we will be tomorrow.
-
-  - There is always the potential for growth and learning, and we should always be open to new knowledge and opportunities for self-improvement.
-
-  - Embracing challenges is essential to personal growth and development.
-
-  - Investing in meaningful relationships with loved ones is always worthwhile.
-
-As I look back on the year that was, I am filled with gratitude for all the things I've learned and experienced.
-
-Unfortunately, not everyone has had the same experience, with some really horrible things that happened in the world. I hope that 2023 will be a better year for everyone.
-
-I am grateful for the support and encouragement of those in my life this year. Your guidance and opportunities have allowed me to grow. Thank you for being a part of my journey and for the amazing times we had together.
-
-Here's to the future and to the continued growth and learning that it holds.
-
----
-
-- **Page:** Git and the command-line: Take your workflow to the next level
-- **Source:** https://subodhdahal.com/blog/git-and-command-line-next-level-workflow
-- **Description:** Some tips on how to improve your Git productivity using the command-line
-
-## What is git?
-
-Git is a version control system that helps developers track changes to their code and collaborate with others on software projects. It allows developers to easily switch between different versions of their code and work on different features in parallel without affecting the main codebase.
-
-## Why use the command-line?
-
-Although there are many GUI Git applications, using git from the command-line allows you to configure and streamline it to your workflow rather than being constrained by the interfaces of the GUI. It will also force you to understand more of how git works and since it's a tool that developers need to use often, I'd say it's not a bad motivation. You can still use the GUI for taking care of the more complex tasks until you get more familiar with using the command-line.
-
-## Tips to improve your workflow
-
-### 1. Add aliases for commonly used commands
-
-When using git from the command-line you are expected to write commands but this doesn't mean you can't make life easier for yourself. Instead of writing the whole command all the time, you can add shorter versions of them as aliases.
-
-Here are some of the aliases that I use frequently:
-
-<div className="flex,justify-center">
-<table className="table-auto,justify-center,mb-4,w-1/2">
-<thead>
-  <tr>
-    <th>
-      alias
-    </th>
-    
-    
-            <th>
-      command
-    </th>
-  </tr>
-</thead>
-
-
-    <tbody className="font-mono">
-  <tr>
-    <td>
-      g
-    </td>
-    
-    
-            <td>
-      git
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      ga
-    </td>
-    
-    
-            <td>
-      git add
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      gb
-    </td>
-    
-    
-            <td>
-      git branch
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      gc
-    </td>
-    
-    
-            <td>
-      git commit -v
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      gco
-    </td>
-    
-    
-            <td>
-      git checkout
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      gcb
-    </td>
-    
-    
-            <td>
-      git checkout -b
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      gcp
-    </td>
-    
-    
-            <td>
-      git cherry-pick
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      grb
-    </td>
-    
-    
-            <td>
-      git rebase
-    </td>
-  </tr>
-  
-  
-        <tr>
-    <td>
-      grbi
-    </td>
-    
-    
-            <td>
-      git rebase -i
-    </td>
-  </tr>
-</tbody>
-</table>
-</div>
-
-So now the following
-
-```bash
-git commit -v -m 'my commit message'
-```
-
-becomes
-
-```bash
-gc -m 'my commit message'
-```
-
-If you have `zsh` as your shell, have `ohmyzsh` installed and the `git` plugin enabled, there are already a lot of git aliases configured and can use them. You can have a look at them [here](https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/git/git.plugin.zsh). Even if you don't use `ohmyzsh`, you can take inspiration from the aliases and set them for your shell.
-
-For the `bash` shell, you can add the following to your `.bashrc` file.
-
-```bash
-alias g='git'
-alias ga='git add'
-alias gb='git branch'
-alias gc='git commit -v'
-alias gco='git checkout'
-alias gcb='git checkout -b'
-alias gcp='git cherry-pick'
-alias grb='git rebase'
-alias grbi='git rebase -i'
-```
-
-### 2. Enable auto-correction of spelling mistakes for commands
-
-We are human after all and sometimes we make spelling mistakes. Instead of having to correct the command ourself, we can let git do it for us if the mistakes are minimal.
-
-We can enable git auto-correct for all git repos by using the following command:
-
-```bash
-git config --global help.autoCorrect 5
-```
-
-The value of `help.autoCorrect` is the number of deciseconds git waits before it auto-corrects and applies the command. In the command above, it will wait 0.5 seconds.
-
-The `--global` flag specifies that auto-correction will be enabled for all git repositories in the system. If you omit this, it will only take effect in the current repo.
-
-<figure className="image">
-
-![git auto-correct in action](https://subodhdahal.com/images/git-and-command-line/git-autocorrect.png)
-  <figcaption>
-
-Git auto-correct in action
-
-</figcaption>
-</figure>
-
-### 3. Improved git checkout with fzf
-
-When you are working on a project you will need to switch between different branches. You can use `git checkout <branch_name>` or `git switch <branch_name>` to do that. But the `<branch_name>` needs to be exact and if you don't remember it you will need to run further commands or look up the branch name somewhere.
-
-We can make switching git branches simpler by integrating the checkout process with [fzf](https://github.com/junegunn/fzf). fzf is a command-line fuzzy finder which means we don't need to precisely remember the branch name. Just typing a few characters will list us the branches that match the existing branches using fuzzy logic.
-
-You can add the following to your `.bashrc` or `.zshrc` file to configure a custom function `git_checkout_branch` to run fzf with the list of branches in the repo, which you can then search fuzzily.
-
-```bash
-# Slightly modified version of the script mentioned in https://revelry.co/insights/development/terminal-workflow-fzf/
-git_checkout_branch() {
-  if [[ $1 != "" ]]; then
-    # pass all the parameters as-is, if provided
-    git checkout $*
-    return
-  fi
-
-  LINES=2
-  # show branches
-  result=$(git branch -a --color=always | grep -v '/HEAD\s' | sort |
-    fzf --height 50% --border --ansi --tac --preview-window right:70% \
-      --preview 'git log --oneline --graph --date=short --pretty="format:%C(auto)%cd %h%d %s" $(sed s/^..// <<< {} | cut -d" " -f1) | head -'$LINES |
-    sed 's/^..//' | cut -d' ' -f1)
-
-  if [[ $result != "" ]]; then
-    if [[ $result == remotes/* ]]; then
-      git checkout --track $(echo $result | sed 's#remotes/##')
-    else
-      git checkout "$result"
-    fi
-  fi
-}
-```
-
-**Source:** Modified version of [https://revelry.co/insights/development/terminal-workflow-fzf/](https://revelry.co/insights/development/terminal-workflow-fzf/)
-
-Then when you run the command `git_checkout_branch` in the terminal, you will be presented with the branches in the repo and can type part of the branch name to get the branch name you want. Pressing enter on the selected branch will switch the current branch to that branch.
-
-You can, of course, add this as an alias instead of having to type the whole command.
-
-```bash
-alias gco='git_checkout_branch'
-```
-
-If you already know the branch name and don't want to be presented with a list of options, you can just use the command as `gco <branch_name>`, eg: `gco develop`.
-
-<figure className="image">
-
-![fzf in action](https://subodhdahal.com/images/git-and-command-line/git-checkout-fzf.gif)
-  <figcaption>
-
-Git checkout with fzf in action
-
-</figcaption>
-</figure>
-
-### 4. Using Git Interactive Rebase Tool
-
-Although rebase and interactive rebase can seem like a scary concepts in the beginning, after you get used to it, they can be powerful tools to organize history in a Git repo. It can be useful in a variety of situations, including:
-
-- Combining multiple commits into one
-
-  - Splitting a single commit into multiple commits
-
-  - Reordering commits
-
-  - Removing commits
-
-  - Fixing mistakes in commits
-
-  - Updating your local repository to match the upstream repository
-
-You can learn more about rebasing in [https://git-rebase.io/](https://git-rebase.io/).
-
-[Git Interactive Rebase Tool](https://github.com/MitMaro/git-interactive-rebase-tool) can help make the process of interactive rebasing easier. It is a GUI tool that runs in the terminal and can be used to rebase commits in a git repo. It is written in Rust and is available for Linux, macOS and Windows.
-
-<figure className="image" style="background: #272733">
-
-![fzf in action](https://subodhdahal.com/images/git-and-command-line/interactive-rebase-tool.gif)
-  <figcaption>
-
-Basic usage of Interactive Rebase Tool
-
-</figcaption>
-</figure>
-
-You can view the [documentation](https://mitmaro.github.io/git-interactive-rebase-tool/) for more information on how to set up and use the tool, along with all its features.
-
-## Conclusion
-
-Trying one or more of the above tips can help you become more productive with git. But as with any new workflow, it takes time to get used to it. So it might be good to start with one or two of the aforementioned tips and then move on to trying the others.
-
----
-
-### Bonus:
-
-If you would prefer a more GUI approach to working with git but in the terminal, then you can try one of the followings:
-
-- [tig](https://github.com/jonas/tig)
-
-  - [lazygit](https://github.com/jesseduffield/lazygit)
 
 ---
 
@@ -7705,4 +7558,307 @@ I felt like a different person, for the better, after my journey.
 
 </div>
 </div>
+
+---
+
+- **Page:** Git and the command-line: Take your workflow to the next level
+- **Source:** https://subodhdahal.com/blog/git-and-command-line-next-level-workflow
+- **Description:** Some tips on how to improve your Git productivity using the command-line
+
+## What is git?
+
+Git is a version control system that helps developers track changes to their code and collaborate with others on software projects. It allows developers to easily switch between different versions of their code and work on different features in parallel without affecting the main codebase.
+
+## Why use the command-line?
+
+Although there are many GUI Git applications, using git from the command-line allows you to configure and streamline it to your workflow rather than being constrained by the interfaces of the GUI. It will also force you to understand more of how git works and since it's a tool that developers need to use often, I'd say it's not a bad motivation. You can still use the GUI for taking care of the more complex tasks until you get more familiar with using the command-line.
+
+## Tips to improve your workflow
+
+### 1. Add aliases for commonly used commands
+
+When using git from the command-line you are expected to write commands but this doesn't mean you can't make life easier for yourself. Instead of writing the whole command all the time, you can add shorter versions of them as aliases.
+
+Here are some of the aliases that I use frequently:
+
+<div className="flex,justify-center">
+<table className="table-auto,justify-center,mb-4,w-1/2">
+<thead>
+  <tr>
+    <th>
+      alias
+    </th>
+    
+    
+            <th>
+      command
+    </th>
+  </tr>
+</thead>
+
+
+    <tbody className="font-mono">
+  <tr>
+    <td>
+      g
+    </td>
+    
+    
+            <td>
+      git
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      ga
+    </td>
+    
+    
+            <td>
+      git add
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      gb
+    </td>
+    
+    
+            <td>
+      git branch
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      gc
+    </td>
+    
+    
+            <td>
+      git commit -v
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      gco
+    </td>
+    
+    
+            <td>
+      git checkout
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      gcb
+    </td>
+    
+    
+            <td>
+      git checkout -b
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      gcp
+    </td>
+    
+    
+            <td>
+      git cherry-pick
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      grb
+    </td>
+    
+    
+            <td>
+      git rebase
+    </td>
+  </tr>
+  
+  
+        <tr>
+    <td>
+      grbi
+    </td>
+    
+    
+            <td>
+      git rebase -i
+    </td>
+  </tr>
+</tbody>
+</table>
+</div>
+
+So now the following
+
+```bash
+git commit -v -m 'my commit message'
+```
+
+becomes
+
+```bash
+gc -m 'my commit message'
+```
+
+If you have `zsh` as your shell, have `ohmyzsh` installed and the `git` plugin enabled, there are already a lot of git aliases configured and can use them. You can have a look at them [here](https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/git/git.plugin.zsh). Even if you don't use `ohmyzsh`, you can take inspiration from the aliases and set them for your shell.
+
+For the `bash` shell, you can add the following to your `.bashrc` file.
+
+```bash
+alias g='git'
+alias ga='git add'
+alias gb='git branch'
+alias gc='git commit -v'
+alias gco='git checkout'
+alias gcb='git checkout -b'
+alias gcp='git cherry-pick'
+alias grb='git rebase'
+alias grbi='git rebase -i'
+```
+
+### 2. Enable auto-correction of spelling mistakes for commands
+
+We are human after all and sometimes we make spelling mistakes. Instead of having to correct the command ourself, we can let git do it for us if the mistakes are minimal.
+
+We can enable git auto-correct for all git repos by using the following command:
+
+```bash
+git config --global help.autoCorrect 5
+```
+
+The value of `help.autoCorrect` is the number of deciseconds git waits before it auto-corrects and applies the command. In the command above, it will wait 0.5 seconds.
+
+The `--global` flag specifies that auto-correction will be enabled for all git repositories in the system. If you omit this, it will only take effect in the current repo.
+
+<figure className="image">
+
+![git auto-correct in action](https://subodhdahal.com/images/git-and-command-line/git-autocorrect.png)
+  <figcaption>
+
+Git auto-correct in action
+
+</figcaption>
+</figure>
+
+### 3. Improved git checkout with fzf
+
+When you are working on a project you will need to switch between different branches. You can use `git checkout <branch_name>` or `git switch <branch_name>` to do that. But the `<branch_name>` needs to be exact and if you don't remember it you will need to run further commands or look up the branch name somewhere.
+
+We can make switching git branches simpler by integrating the checkout process with [fzf](https://github.com/junegunn/fzf). fzf is a command-line fuzzy finder which means we don't need to precisely remember the branch name. Just typing a few characters will list us the branches that match the existing branches using fuzzy logic.
+
+You can add the following to your `.bashrc` or `.zshrc` file to configure a custom function `git_checkout_branch` to run fzf with the list of branches in the repo, which you can then search fuzzily.
+
+```bash
+# Slightly modified version of the script mentioned in https://revelry.co/insights/development/terminal-workflow-fzf/
+git_checkout_branch() {
+  if [[ $1 != "" ]]; then
+    # pass all the parameters as-is, if provided
+    git checkout $*
+    return
+  fi
+
+  LINES=2
+  # show branches
+  result=$(git branch -a --color=always | grep -v '/HEAD\s' | sort |
+    fzf --height 50% --border --ansi --tac --preview-window right:70% \
+      --preview 'git log --oneline --graph --date=short --pretty="format:%C(auto)%cd %h%d %s" $(sed s/^..// <<< {} | cut -d" " -f1) | head -'$LINES |
+    sed 's/^..//' | cut -d' ' -f1)
+
+  if [[ $result != "" ]]; then
+    if [[ $result == remotes/* ]]; then
+      git checkout --track $(echo $result | sed 's#remotes/##')
+    else
+      git checkout "$result"
+    fi
+  fi
+}
+```
+
+**Source:** Modified version of [https://revelry.co/insights/development/terminal-workflow-fzf/](https://revelry.co/insights/development/terminal-workflow-fzf/)
+
+Then when you run the command `git_checkout_branch` in the terminal, you will be presented with the branches in the repo and can type part of the branch name to get the branch name you want. Pressing enter on the selected branch will switch the current branch to that branch.
+
+You can, of course, add this as an alias instead of having to type the whole command.
+
+```bash
+alias gco='git_checkout_branch'
+```
+
+If you already know the branch name and don't want to be presented with a list of options, you can just use the command as `gco <branch_name>`, eg: `gco develop`.
+
+<figure className="image">
+
+![fzf in action](https://subodhdahal.com/images/git-and-command-line/git-checkout-fzf.gif)
+  <figcaption>
+
+Git checkout with fzf in action
+
+</figcaption>
+</figure>
+
+### 4. Using Git Interactive Rebase Tool
+
+Although rebase and interactive rebase can seem like a scary concepts in the beginning, after you get used to it, they can be powerful tools to organize history in a Git repo. It can be useful in a variety of situations, including:
+
+- Combining multiple commits into one
+
+  - Splitting a single commit into multiple commits
+
+  - Reordering commits
+
+  - Removing commits
+
+  - Fixing mistakes in commits
+
+  - Updating your local repository to match the upstream repository
+
+You can learn more about rebasing in [https://git-rebase.io/](https://git-rebase.io/).
+
+[Git Interactive Rebase Tool](https://github.com/MitMaro/git-interactive-rebase-tool) can help make the process of interactive rebasing easier. It is a GUI tool that runs in the terminal and can be used to rebase commits in a git repo. It is written in Rust and is available for Linux, macOS and Windows.
+
+<figure className="image" style="background: #272733">
+
+![fzf in action](https://subodhdahal.com/images/git-and-command-line/interactive-rebase-tool.gif)
+  <figcaption>
+
+Basic usage of Interactive Rebase Tool
+
+</figcaption>
+</figure>
+
+You can view the [documentation](https://mitmaro.github.io/git-interactive-rebase-tool/) for more information on how to set up and use the tool, along with all its features.
+
+## Conclusion
+
+Trying one or more of the above tips can help you become more productive with git. But as with any new workflow, it takes time to get used to it. So it might be good to start with one or two of the aforementioned tips and then move on to trying the others.
+
+---
+
+### Bonus:
+
+If you would prefer a more GUI approach to working with git but in the terminal, then you can try one of the followings:
+
+- [tig](https://github.com/jonas/tig)
+
+  - [lazygit](https://github.com/jesseduffield/lazygit)
 

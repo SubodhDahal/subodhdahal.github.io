@@ -77,13 +77,13 @@ From Bhaktapur·Based in Stuttgart
 
 ## **Recent writing **
 
+- [<h2>**Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite**</h2>**self-hosting****home assistant****smart home****Dec 24, 2026**](https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/)
 - [
 
   Post 2 of 2 · German name redaction benchmark<h2>**How I benchmarked name redaction in German text: models, data, scoring and detailed results**</h2>**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark-method/)
 - [
 
   Post 1 of 2 · German name redaction benchmark<h2>**Keeping names in German text out of LLM prompts: an independent test of 14 open models, and the pair I'd run**</h2>**applied ai****privacy****pii****ner****benchmark****Dec 7, 2026**](https://subodhdahal.com/blog/german-name-redaction-benchmark/)
-- [<h2>**Agent guardrails for rules that depend on environment state**</h2>**applied ai****developer productivity****automation****Dec 1, 2026**](https://subodhdahal.com/blog/agent-guardrails-environment-state/)
 
 [All articles →](https://subodhdahal.com/blog/)
 

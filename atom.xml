@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://subodhdahal.com</id>
     <title>Subodh Dahal</title>
-    <updated>2026-12-20T05:19:17.521Z</updated>
+    <updated>2026-12-24T11:08:50.234Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Subodh Dahal</name>
@@ -12,6 +12,22 @@
     <link rel="self" href="https://subodhdahal.com/atom.xml"/>
     <subtitle>Personal website and blog of Subodh Dahal</subtitle>
     <rights>Copyright 2026 Subodh Dahal</rights>
+    <entry>
+        <title type="html"><![CDATA[Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite]]></title>
+        <id>https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/</id>
+        <link href="https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/"/>
+        <updated>2026-12-24T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I replaced Fire OS on a second-generation Echo Show 5 with a LineageOS image built for Kiosk Satellite. How the unlock and the upgrade went, what its hardware does in my office now, and what's still flaky.]]></summary>
+        <content type="html"><![CDATA[<p>I replaced Fire OS on a second-generation Echo Show 5 with a LineageOS image built for Kiosk Satellite. How the unlock and the upgrade went, what its hardware does in my office now, and what's still flaky.</p>
+<p><a href="https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/">Read the full post on subodhdahal.com →</a></p>]]></content>
+        <author>
+            <name>Subodh Dahal</name>
+            <uri>https://subodhdahal.com/</uri>
+        </author>
+        <category label="self-hosting"/>
+        <category label="home assistant"/>
+        <category label="smart home"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How I benchmarked name redaction in German text: models, data, scoring and detailed results]]></title>
         <id>https://subodhdahal.com/blog/german-name-redaction-benchmark-method/</id>

@@ -12,6 +12,7 @@ All pages in Markdown format.
 - [Agent guardrails for rules that depend on environment state](https://subodhdahal.com/blog/agent-guardrails-environment-state.md)
 - [fzf + fabric: Smart selection for LLM patterns and models](https://subodhdahal.com/blog/ai-pattern-selection-in-fabric.md)
 - [Why I let AI agents change my OS only through Nix](https://subodhdahal.com/blog/configuring-my-os-with-nix-in-the-age-of-ai.md)
+- [Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite](https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite.md)
 - [Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow](https://subodhdahal.com/blog/effortless-configuration-syncing-with-gnu-stow.md)
 - [Fixing my broken Docker Immich+Traefik setup](https://subodhdahal.com/blog/fixing-docker-immich-traefik-setup.md)
 - [Keeping names in German text out of LLM prompts: an independent test of 14 open models, and the pair I'd run](https://subodhdahal.com/blog/german-name-redaction-benchmark.md)

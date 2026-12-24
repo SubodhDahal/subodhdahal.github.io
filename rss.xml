@@ -4,12 +4,25 @@
         <title>Subodh Dahal</title>
         <link>https://subodhdahal.com/</link>
         <description>Personal website and blog of Subodh Dahal</description>
-        <lastBuildDate>Sun, 20 Dec 2026 05:19:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:08:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Copyright 2026 Subodh Dahal</copyright>
         <atom:link href="https://subodhdahal.com/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Turning an Amazon Echo Show 5 into a Home Assistant display with LineageOS and Kiosk Satellite]]></title>
+            <link>https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/</link>
+            <guid isPermaLink="false">https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[I replaced Fire OS on a second-generation Echo Show 5 with a LineageOS image built for Kiosk Satellite. How the unlock and the upgrade went, what its hardware does in my office now, and what's still flaky.]]></description>
+            <content:encoded><![CDATA[<p>I replaced Fire OS on a second-generation Echo Show 5 with a LineageOS image built for Kiosk Satellite. How the unlock and the upgrade went, what its hardware does in my office now, and what's still flaky.</p>
+<p><a href="https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/">Read the full post on subodhdahal.com →</a></p>]]></content:encoded>
+            <author>Subodh Dahal</author>
+            <category>self-hosting</category>
+            <category>home assistant</category>
+            <category>smart home</category>
+        </item>
         <item>
             <title><![CDATA[How I benchmarked name redaction in German text: models, data, scoring and detailed results]]></title>
             <link>https://subodhdahal.com/blog/german-name-redaction-benchmark-method/</link>

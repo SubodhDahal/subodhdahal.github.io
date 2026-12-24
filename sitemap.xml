@@ -134,7 +134,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/2022-in-review/looking-back.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/2022-in-review/looking-back.png</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/2022-in-review/europe-map-visited.svg</image:loc>
@@ -335,7 +335,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/agent-guardrails-in-code/cover.webp</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/agent-guardrails-in-code/cover.webp</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/agent-guardrails-in-code/guard-sequence.svg</image:loc>
@@ -347,7 +347,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/fabric-ai-pattern-selection.webp</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/fabric-ai-pattern-selection.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -356,7 +356,22 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/nix-declarative-os-config.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/nix-declarative-os-config.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://subodhdahal.com/blog/echo-show-home-assistant-kiosk-satellite/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/echo-show-home-assistant/echo-show-cover.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://subodhdahal.com/_ipx/_/images/echo-show-home-assistant/echo-show-signal-flow.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://subodhdahal.com/_ipx/w_960/images/echo-show-home-assistant/echo-show-dashboard.jpg</image:loc>
         </image:image>
     </url>
     <url>
@@ -365,7 +380,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/configuration-management-across-os.jpg</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/configuration-management-across-os.jpg</image:loc>
         </image:image>
     </url>
     <url>
@@ -374,7 +389,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/docker-broken-network.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/docker-broken-network.png</image:loc>
         </image:image>
     </url>
     <url>
@@ -383,7 +398,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/german-name-redaction-benchmark/benchmark-workbench-cover.jpg</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/german-name-redaction-benchmark/benchmark-workbench-cover.jpg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/german-name-redaction-benchmark/german-business-text-leak-free-recall.png</image:loc>
@@ -401,7 +416,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/german-name-redaction-benchmark/redaction-inspectors-cover.jpg</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/german-name-redaction-benchmark/redaction-inspectors-cover.jpg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/german-name-redaction-benchmark/vendor-models-home-vs-germeval.png</image:loc>
@@ -419,7 +434,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/git-and-command-line/programmer.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/git-and-command-line/programmer.png</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/git-and-command-line/git-autocorrect.png</image:loc>
@@ -437,7 +452,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/handy-speech-to-text-issue.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/handy-speech-to-text-issue.png</image:loc>
         </image:image>
     </url>
     <url>
@@ -446,7 +461,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/tsho-rolpa/lake-view.jpg</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/tsho-rolpa/lake-view.jpg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/w_1200/images/tsho-rolpa/elevation-change-graph.png</image:loc>
@@ -506,7 +521,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/instagram-carousel-tool/carousel-tool-four-photos-loaded.png</image:loc>
@@ -521,7 +536,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/jq-json-structure.webp</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/jq-json-structure.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -530,7 +545,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/egpu-nixos-laptop-enclosure.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/egpu-nixos-laptop-enclosure.png</image:loc>
         </image:image>
     </url>
     <url>
@@ -539,7 +554,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/reading-feed-curation.webp</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/reading-feed-curation.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -548,7 +563,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/digital-media-2023/image-collection.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/digital-media-2023/image-collection.png</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/digital-media-2023/digikam-red-flags.png</image:loc>
@@ -566,7 +581,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/self-hosting-git-forge.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/self-hosting-git-forge.png</image:loc>
         </image:image>
     </url>
     <url>
@@ -575,7 +590,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/rss-atom-feed.jpg</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/rss-atom-feed.jpg</image:loc>
         </image:image>
     </url>
     <url>
@@ -584,7 +599,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/stream-deck/stream-deck-bg.png</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/stream-deck/stream-deck-bg.png</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://subodhdahal.com/_ipx/_/images/stream-deck/stream-deck-youtube-music.png</image:loc>
@@ -596,7 +611,7 @@
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x400/images/git-worktrees.webp</image:loc>
+            <image:loc>https://subodhdahal.com/_ipx/f_webp&amp;s_800x450/images/git-worktrees.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -635,4 +650,4 @@
         <priority>0.8</priority>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v9.1.0 at 2026-12-20T05:19:29.667Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v9.1.0 at 2026-12-24T11:09:02.941Z -->
