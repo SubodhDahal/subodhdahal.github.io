@@ -214,6 +214,7 @@ BARs
 dmesg
 udev
 Vulkan
+ggml('s)?
 XWayland
 eGPU's
 Logitech
