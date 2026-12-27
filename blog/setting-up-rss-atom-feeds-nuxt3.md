@@ -18,7 +18,7 @@ In the early days, RSS was everywhere. Blogs and news sites all used it, and pod
 
 Then social platforms came along. They promised to show us content based on our interests using recommendation algorithms. When Google Reader (a prominent feed reader at the time) shut down in 2013, it marked a shift in how we read online. Like many others, I switched to getting my news and updates from social media.
 
-After seeing how social media algorithms favor engagement over user interests, some of us started going back to RSS. While it's not perfect, I prefer the straightforward approach of choosing what I want to read rather than having it chosen for me.
+After seeing how social media algorithms favor engagement over user interests, some of us started going back to RSS. While it's not perfect, I prefer choosing what I want to read over having it chosen for me.
 
 ## Adding feeds to my blog
 

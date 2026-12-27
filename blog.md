@@ -47,7 +47,7 @@ meta:
   Handy's shortcut did nothing, and after I fixed that, nothing got typed. A Wayland shortcut, a microphone, the paste method and an autostart file caused it, and the GPU did not.**troubleshooting****nixos****cosmic****wayland****speech-to-text****egpu****Nov 19, 2026**](https://subodhdahal.com/blog/handy-speech-to-text-nixos-cosmic-egpu/)
 - [<h2>**Getting a Razer Core X eGPU to work after login on NixOS, without timing the boot**</h2>
 
-  My Razer Core X eGPU only worked if I timed it against boot. On NixOS the NVIDIA driver rejected the hotplugged card; PCI kernel parameters and a device node fixed it.**troubleshooting****nixos****egpu****thunderbolt****nvidia****linux****Nov 18, 2026**](https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/)
+  My Razer Core X eGPU only worked if I timed it against boot. On NixOS the NVIDIA driver rejected the hotplugged card. PCI kernel parameters and a device node fixed it.**troubleshooting****nixos****egpu****thunderbolt****nvidia****linux****Nov 18, 2026**](https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/)
 - [<h2>**Stop stashing half-finished work: use Git worktrees and Worktrunk**</h2>
 
   Git worktrees keep separate branches checked out at once. Worktrunk automates per-worktree setup. The same isolation also works for parallel AI agents.**git****worktrees****worktrunk****developer productivity****command line****workflow****Aug 16, 2026**](https://subodhdahal.com/blog/worktrees-with-worktrunk/)
@@ -71,7 +71,7 @@ meta:
   How I turned my neglected Stream Deck into a useful tool for controlling YouTube Music without breaking my workflow.**productivity****developer productivity****automation****home-office****Jun 7, 2025**](https://subodhdahal.com/blog/stream-deck-youtube-music/)
 - [<h2>**fzf + fabric: Smart selection for LLM patterns and models**</h2>
 
-  Enhance your experience with fabric, the AI prompt tool, by using interactive selection for patterns and models.**developer productivity****May 24, 2025**](https://subodhdahal.com/blog/ai-pattern-selection-in-fabric/)
+  Pick patterns and models for fabric, the AI prompt tool, from an interactive fzf menu instead of memorizing their names.**developer productivity****May 24, 2025**](https://subodhdahal.com/blog/ai-pattern-selection-in-fabric/)
 - [<h2>**Effortless configuration syncing with GNU Stow and Git: a software engineer's workflow**</h2>
 
   Use GNU Stow and Git to keep config files in sync across Linux and macOS. Keep them in one repo with full history, and set up new machines in minutes.**developer productivity****Jan 12, 2025**](https://subodhdahal.com/blog/effortless-configuration-syncing-with-gnu-stow/)

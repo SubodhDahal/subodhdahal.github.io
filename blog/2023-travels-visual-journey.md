@@ -8,7 +8,7 @@ canonical_url: "https://subodhdahal.com/blog/2023-travels-visual-journey/"
 
 ## My 2023 travels: A visual journey
 
-Yet another year has passed. I've been lucky enough to travel to some amazing places, meet some amazing people and make wonderful memories. Here are some of my favourite pictures from my travels in 2023.
+Yet another year has passed. I've been lucky enough to travel to some amazing places, meet great people and make wonderful memories. Here are some of my favorite pictures from my travels in 2023.
 
 ## Nepal 🇳🇵
 

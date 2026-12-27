@@ -4,7 +4,7 @@
         <title>Subodh Dahal</title>
         <link>https://subodhdahal.com/</link>
         <description>Personal website and blog of Subodh Dahal</description>
-        <lastBuildDate>Thu, 24 Dec 2026 11:08:50 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 15:46:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -115,8 +115,8 @@
             <link>https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/</link>
             <guid isPermaLink="false">https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/</guid>
             <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[My Razer Core X eGPU only worked if I timed it against boot. On NixOS the NVIDIA driver rejected the hotplugged card; PCI kernel parameters and a device node fixed it.]]></description>
-            <content:encoded><![CDATA[<p>My Razer Core X eGPU only worked if I timed it against boot. On NixOS the NVIDIA driver rejected the hotplugged card; PCI kernel parameters and a device node fixed it.</p>
+            <description><![CDATA[My Razer Core X eGPU only worked if I timed it against boot. On NixOS the NVIDIA driver rejected the hotplugged card. PCI kernel parameters and a device node fixed it.]]></description>
+            <content:encoded><![CDATA[<p>My Razer Core X eGPU only worked if I timed it against boot. On NixOS the NVIDIA driver rejected the hotplugged card. PCI kernel parameters and a device node fixed it.</p>
 <p><a href="https://subodhdahal.com/blog/razer-core-x-egpu-hotplug-nixos/">Read the full post on subodhdahal.com →</a></p>]]></content:encoded>
             <author>Subodh Dahal</author>
             <category>troubleshooting</category>
@@ -229,8 +229,8 @@
             <link>https://subodhdahal.com/blog/ai-pattern-selection-in-fabric/</link>
             <guid isPermaLink="false">https://subodhdahal.com/blog/ai-pattern-selection-in-fabric/</guid>
             <pubDate>Sat, 24 May 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enhance your experience with fabric, the AI prompt tool, by using interactive selection for patterns and models.]]></description>
-            <content:encoded><![CDATA[<p>Enhance your experience with fabric, the AI prompt tool, by using interactive selection for patterns and models.</p>
+            <description><![CDATA[Pick patterns and models for fabric, the AI prompt tool, from an interactive fzf menu instead of memorizing their names.]]></description>
+            <content:encoded><![CDATA[<p>Pick patterns and models for fabric, the AI prompt tool, from an interactive fzf menu instead of memorizing their names.</p>
 <p><a href="https://subodhdahal.com/blog/ai-pattern-selection-in-fabric/">Read the full post on subodhdahal.com →</a></p>]]></content:encoded>
             <author>Subodh Dahal</author>
             <category>developer productivity</category>

@@ -1,6 +1,6 @@
 ---
 title: "fzf + fabric: Smart selection for LLM patterns and models"
-description: "Enhance your experience with fabric, the AI prompt tool, by using interactive selection for patterns and models."
+description: "Pick patterns and models for fabric, the AI prompt tool, from an interactive fzf menu instead of memorizing their names."
 canonical_url: "https://subodhdahal.com/blog/ai-pattern-selection-in-fabric/"
 ---
 
@@ -8,7 +8,7 @@ canonical_url: "https://subodhdahal.com/blog/ai-pattern-selection-in-fabric/"
 
 I have been using [fabric](https://github.com/danielmiessler/fabric) to run LLM prompts on text. It's like having a Swiss Army knife of LLM tools. You feed it text, and it helps analyze it in different ways. With 31k+ GitHub stars, lots of people find it useful.
 
-But here's the thing: there were too many patterns available. I kept staring at my screen trying to remember how they are named. Plus, I wanted to have the flexibility to choose different LLM models without having to memorize their names.
+But there were too many patterns available. I kept staring at my screen trying to remember how they are named. Plus, I wanted to have the flexibility to choose different LLM models without having to memorize their names.
 
 ## The solution
 
@@ -136,12 +136,12 @@ You know how your phone probably has dozens of apps, but you only use a handful 
 
 I cleaned up my pattern collection by:
 
-- Keeping only the patterns I actually use
+- Keeping only the patterns I use
 - Tweaking the remaining ones to work exactly how I want
 
 Since patterns are just markdown files, changing them is as easy as editing a text file.
 
-## Why This Matters
+## Less to remember
 
 I'm not reinventing the wheel here. These are just small tweaks that make fabric feel more natural to use. But sometimes that's all you need: tools that work the way your brain works.
 

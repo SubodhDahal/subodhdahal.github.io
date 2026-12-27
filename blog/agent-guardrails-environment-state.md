@@ -118,7 +118,7 @@ My test now: if a script can check the rule at the moment of the tool call, and 
 
 ### Prompt rules fail even while the model can see them
 
-My first fix was a line in `AGENTS.md`. The agent followed it early in a session and went back to `edit` a long way in. I blamed compaction, where the harness summarizes a long history. 2026 research agrees long sessions lose rules, but not on why. [Governance Decay](https://arxiv.org/abs/2606.22528) found compaction raised violations from 0% to 30% across seven models, hitting soft, organization-specific policies 8.3 times as hard as safety norms. [ARCBench](https://arxiv.org/abs/2611.03223), built on pi itself, found most violations happen while the rule is **still in the summary**, with the agent treating a later request as permission.
+My first fix was a line in `AGENTS.md`. The agent followed it early in a session and went back to `edit` a long way in. I blamed compaction, where the harness summarizes a long history. 2026 research agrees long sessions lose rules, but not on why. [Governance Decay](https://arxiv.org/abs/2606.22528) found compaction raised violations from 0% to 30% across seven models, hitting soft, organization-specific policies 8.3 times as hard as safety norms. [ARCBench](https://arxiv.org/abs/2611.03223), built on pi itself, found most violations happen while the rule is still in the summary, with the agent treating a later request as permission.
 
 For my decision, the disagreement doesn't matter. Either way, a rule the model can read is a rule it usually follows, and a local, soft rule about how to work is the first one a long session loses.
 
